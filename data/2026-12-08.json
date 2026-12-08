@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T08:00:00+01:00",
+ "sections": [
+  {
+   "id": "biz",
+   "title": "Für mein Geschäft",
+   "dek": "Breitband, Ansiedlungen, Konjunktur und Kammer",
+   "items": [
+    {
+     "tag": "Breitband",
+     "date": "",
+     "dateLabel": "Stand Juni 2026",
+     "hl": "Nur 39 Prozent der Haushalte in Elbe-Elster können Glasfaser bekommen",
+     "facts": [
+      "Laut Breitbandatlas der Bundesnetzagentur (Stand Juni 2026) liegt Elbe-Elster bei 39 Prozent Glasfaser-Verfügbarkeit, Brandenburg bei 51, Deutschland bei 52 Prozent.",
+      "Der geförderte Ausbau soll bis Ende 2028 über 25.000 Adressen im Kreis anschließen; zwei Anbieter teilen sich die Gebiete.",
+      "epcan baut im Norden und Osten, darunter Finsterwalde; GlasfaserPlus im Süden und Westen."
+     ],
+     "why": "Viele Gewerbekunden bekommen in den nächsten zwei Jahren erstmals Glasfaser. Wer jetzt Tarife, Hausverkabelung und Router-Tausch anbietet, ist beim Umstieg dabei.",
+     "caveat": "Die 39-Prozent-Zahl stammt aus einer Zweitquelle, die den Breitbandatlas zitiert. Der Baustand von epcan (rund 75 Prozent) ist vom Frühjahr 2026.",
+     "src": "dslregional.de",
+     "url": "https://www.dslregional.de/landkreis/elbe-elster-2/"
+    },
+    {
+     "tag": "Ansiedlung",
+     "date": "",
+     "dateLabel": "Bericht ca. Sept. 2026",
+     "hl": "AWS-Rechenzentrum in Massen: Fundamente vorbereitet, Betrieb ab 2027 geplant",
+     "facts": [
+      "Amazon Web Services baut im Gewerbe- und Industriepark Massen bei Finsterwalde ein Rechenzentrum für die „European Sovereign Cloud“; die Baugenehmigung kam nach rund vier Monaten.",
+      "Ein späterer Bericht meldet die Erdarbeiten für die Fundamente als abgeschlossen, auf dem Gelände steht ein Containerdorf für Bauarbeiter.",
+      "Laut einer Rechenzentrums-Datenbank ist der Betrieb ab 2027 geplant, mit Erweiterungen bis 2030."
+     ],
+     "why": "Bauphase und Betrieb bringen Arbeitskräfte, Zuzug und Subunternehmer in die Region, also neue Kunden für Mobilfunk, Internet und IT-Service.",
+     "caveat": "Die Quellen widersprechen sich beim Baufortschritt; ein offizieller Stand von AWS fehlt.",
+     "src": "DataCenter-Insider",
+     "url": "https://www.datacenter-insider.de/aws-baut-rechenzentrum-bei-finsterwalde-im-gewerbegebiet-massen-a-4d9b9567a4bcf8f12f5307d6d5a95b57/"
+    },
+    {
+     "tag": "Region",
+     "date": "2026-12-07",
+     "hl": "Zukunftsindex: Elbe-Elster bekommt die Gesamtnote 4,2",
+     "facts": [
+      "Eine neue Studie des Berlin-Instituts sieht Elbe-Elster und Oberspreewald-Lausitz unter den Kreisen mit den schlechtesten Zukunftsnoten in Brandenburg.",
+      "Bei der wirtschaftlichen Entwicklung schneidet der Kreis mit 3,0 besser ab, bei der Demografie mit 5,2 deutlich schlechter.",
+      "Die Ergebnisse werden heute, am 8. Dezember, an der BTU Cottbus vorgestellt."
+     ],
+     "why": "Der Kundenstamm altert und schrumpft langfristig. Für Personalplanung und Nachfolge in Kundenbetrieben ist das ein wichtiger Hintergrund.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/335773/elbe-elster-oberspreewald-lausitz-berlin-institut-demografische-lage-der-nation-2026-btu-workshop.html"
+    },
+    {
+     "tag": "Konjunktur",
+     "date": "2026-11-10",
+     "hl": "Lausitzer Firmen sehen ihre Lage besser, fast die Hälfte investiert aber nicht",
+     "facts": [
+      "Laut Konjunkturbericht für die Lausitz bewerten Unternehmen ihre aktuelle Geschäftslage wieder besser.",
+      "46 Prozent der befragten Firmen investieren derzeit gar nicht."
+     ],
+     "why": "Bei Geschäftskunden sind große Einmal-Investitionen schwer zu verkaufen. Miet-, Leasing- und Monatsmodelle für IT und Kameratechnik passen besser zur Stimmung.",
+     "src": "seenluft24.de",
+     "url": "https://seenluft24.de/konjunkturreport-lausitz-lage-verbessert-investitionen-bleiben-schwach-%F0%9F%8E%9E%EF%B8%8F/"
+    },
+    {
+     "tag": "Kammer",
+     "date": "2026-12-02",
+     "hl": "IHK Cottbus sucht Kandidaten für die Vollversammlung",
+     "facts": [
+      "Die IHK Cottbus wählt 2027 ihre Vollversammlung neu, es gibt 45 Sitze.",
+      "Bewerbungen sind bis zum 22. Februar möglich, gewählt wird im Mai und Juni."
+     ],
+     "why": "Eine Kandidatur bringt Mitsprache bei Themen wie Breitband und Fachkräften und Kontakte zu anderen Unternehmern der Region.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/cottbus/335170/cottbus-ihk-vollversammlung-wahl-2027-kandidaten-gesucht.html"
+    },
+    {
+     "tag": "Verkehr",
+     "date": "",
+     "dateLabel": "IHK-Mitteilung",
+     "hl": "Bahnstrecke Cottbus–Lübbenau ab 13. Dezember ein Jahr voll gesperrt",
+     "facts": [
+      "Für das zweite Gleis zwischen Cottbus und Lübbenau beginnt am 13. Dezember die Hauptbauphase mit einer einjährigen Vollsperrung.",
+      "Die IHK Cottbus wertet den Ausbau als Gewinn für den Standort; täglich profitieren danach über 10.000 Fahrgäste."
+     ],
+     "why": "Dienstreisen und Termine über Cottbus Richtung Lübbenau und Berlin brauchen im kommenden Jahr mehr Zeit oder einen anderen Weg.",
+     "src": "IHK Cottbus",
+     "url": "https://www.ihk.de/cottbus/presse/pressemitteilungen/zweites-gleis-staerkt-wirtschaftsstandort-lausitz-7200000"
+    }
+   ]
+  },
+  {
+   "id": "city",
+   "title": "Stadt und Region",
+   "dek": "Was in Finsterwalde gerade passiert",
+   "items": [
+    {
+     "tag": "Termin",
+     "date": "2026-12-08",
+     "dateLabel": "",
+     "hl": "Weihnachtsmarkt vom 11. bis 13. Dezember, Wochenmarkt fällt am Samstag aus",
+     "facts": [
+      "Der Weihnachtsmarkt läuft von Freitag bis Sonntag auf dem Marktplatz, mit Bühnenprogramm und Kinderangeboten.",
+      "Der Wochenmarkt am Samstag, 12. Dezember, entfällt; er kommt ab Mittwoch, 16. Dezember, wieder."
+     ],
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/335353/finsterwalde-wochenmarkt-faellt-am-12-dezember-aus.html"
+    },
+    {
+     "tag": "Stadtwerke",
+     "date": "",
+     "dateLabel": "Anfang Dez.",
+     "hl": "Stadtwerke nehmen Heizungssperre für Wohnhaus zurück",
+     "facts": [
+      "Die angekündigte Einstellung der Wärmeversorgung in der Geschwister-Scholl-Straße 12 ist aufgehoben.",
+      "Der Vermieter hat den Großteil seiner Schulden bei den Stadtwerken beglichen."
+     ],
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/335245/finsterwalde-stadtwerke-waermeversorgung-geschwister-scholl-strasse-bleibt.html"
+    },
+    {
+     "tag": "Stadtpolitik",
+     "date": "2026-11-25",
+     "hl": "Haushalt 2027 mit 2,65 Millionen Euro Minus, Freibad-Sanierung für 11 Millionen",
+     "facts": [
+      "Auf der Tagesordnung der Stadtverordneten am 25. November standen der Haushalt 2027 mit einem Fehlbetrag von 2,65 Millionen Euro und der Nachtragshaushalt 2026.",
+      "Das Freibad soll für rund 11 Millionen Euro saniert werden."
+     ],
+     "why": "Ein knapper Haushalt kann städtische Aufträge und Ausschreibungen, etwa für IT oder Technik in Schulen, verschieben.",
+     "caveat": "Ob der Haushalt beschlossen wurde, war noch nicht zu finden.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/333899/finsterwalde-freibad-sanierung-11-millionen-haushalt-2027-svv.html"
+    },
+    {
+     "tag": "Polizei",
+     "date": "2026-12-07",
+     "hl": "Graffiti-Schmierereien und Glätteunfall in Finsterwalde",
+     "facts": [
+      "Die Polizei meldet eine Sachbeschädigung durch Graffiti in Finsterwalde.",
+      "Außerdem rutschte ein Auto auf eisglatter Straße weg."
+     ],
+     "src": "news.de",
+     "url": "https://www.news.de/lokales/860251099/polizei-einsatz-brandenburg-elbe-elster-autounfall-heute-07-12-2026/1/"
+    },
+    {
+     "tag": "Kultur",
+     "date": "",
+     "dateLabel": "Anfang Dez.",
+     "hl": "Vorverkauf für das Kammermusik-Festival 2027 hat begonnen",
+     "facts": [
+      "Das 17. Finsterwalder Kammermusik Festival bringt sechs Konzerte in die Kulturweberei.",
+      "Karten gibt es ab sofort, auch als Geschenkidee zu Weihnachten."
+     ],
+     "src": "Stadt Finsterwalde",
+     "url": "https://www.finsterwalde.de/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+name: Veröffentlichen
+
+# Die tägliche Claude-Routine pusht auf einen claude/…-Branch.
+# Dieser Workflow übernimmt den Stand nach main und veröffentlicht die Seite auf GitHub Pages.
+on:
+  push:
+    branches: [main, "claude/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Daten prüfen
+        run: python3 scripts/build.py "$(ls data/20*.json | sort | tail -1)"
+
+      - name: Nach main übernehmen
+        if: github.ref != 'refs/heads/main'
+        run: |
+          git config user.name "morgenlage-bot"
+          git config user.email "morgenlage-bot@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main origin/main
+          git merge --no-edit "$GITHUB_SHA"
+          python3 scripts/build.py "$(ls data/20*.json | sort | tail -1)"
+          git add -A
+          git diff --cached --quiet || git commit -m "Archiv aktualisiert"
+          git push origin main
+          git push origin --delete "${GITHUB_REF#refs/heads/}" || true
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
