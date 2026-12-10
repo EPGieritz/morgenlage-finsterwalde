@@ -43,7 +43,7 @@ Fachrubriken mindestens heise, golem, BSI, teltarif und Born's Tech.
 
 ## Rubriken
 
-**biz – „Für mein Geschäft“** (zuerst):
+**biz – „Für mein Geschäft“**:
 - Neugründungen, Ansiedlungen, Erweiterungen, Umzüge, Geschäftsführerwechsel in
   Finsterwalde und Elbe-Elster (neue mögliche Kunden)
 - Insolvenzen und Geschäftsaufgaben in der Region (Forderungsrisiko)
@@ -55,7 +55,7 @@ Fachrubriken mindestens heise, golem, BSI, teltarif und Born's Tech.
 - Gewerbegebiete (z. B. Massen), große Projekte wie das AWS-Rechenzentrum
 - Verkehr, der Geschäftsreisen betrifft (B96, Bahnsperrungen)
 
-**it – „IT-Sicherheit und Störungen“** (Fachrubrik, gleich nach „biz“):
+**it – „IT-Sicherheit und Störungen“** (Fachrubrik):
 - Aktiv ausgenutzte Sicherheitslücken und dringende Updates in Produkten, die kleine
   Firmen und Praxen nutzen: Windows, Microsoft 365/Exchange/Outlook, FRITZ!Box und andere
   Router, Firewalls/VPN (Sophos, Fortinet, Lancom), NAS (Synology, QNAP), Kameras und
@@ -98,11 +98,11 @@ Fachrubriken mindestens heise, golem, BSI, teltarif und Born's Tech.
   keine Bewertung, ob sich etwas lohnt.
 - `why` weglassen.
 
-**city – „Stadt und Region“** (nach den Fachrubriken „it“, danach „mobil“, „ki“, „ce“):
+**city – „Stadt und Region“**:
 - Stadtverordnetenversammlung, Haushalt, Bauvorhaben, Straßensperrungen
 - Stadtwerke, Veranstaltungen, Polizeimeldungen mit Ortsbezug, Kultur
 
-Reihenfolge der Rubriken in der Datei: biz, it, city, mobil, ki, ce, btc.
+Reihenfolge der Rubriken in der Datei: city, biz, it, mobil, ce, ki, btc.
 
 ## Quellen (zuerst prüfen)
 

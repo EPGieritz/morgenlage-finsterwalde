@@ -62,6 +62,8 @@ def main():
     if src.stem != day["date"]:
         fail(f"Dateiname {src.name} passt nicht zu date={day['date']}")
 
+    order = ["city","biz","it","mobil","ce","ki","btc"]
+    day["sections"].sort(key=lambda s: order.index(s["id"]) if s["id"] in order else 99)
     (DATA / "latest.json").write_text(json.dumps(day, ensure_ascii=False, indent=1), encoding="utf-8")
 
     dates = sorted((p.stem for p in DATA.glob("*.json") if DATE_RE.match(p.stem)), reverse=True)
