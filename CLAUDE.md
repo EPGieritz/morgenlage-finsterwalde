@@ -91,11 +91,18 @@ Fachrubriken mindestens heise, golem, BSI, teltarif und Born's Tech.
 - Neue Gesetze für Händler (Recht auf Reparatur, Elektroschrott-Rücknahme, Kennzeichnung)
 - `why`: wenn es den Ladenverkauf oder Kundenfragen betrifft.
 
+**btc – „Bitcoin“** (Fachrubrik, Quelle: blocktrainer.de):
+- Die wichtigsten Nachrichten von blocktrainer.de (Startseite und News-Bereich) der letzten
+  48 Stunden, 1–4 Meldungen. Andere Quellen nur zur Bestätigung.
+- Nur Nachrichten zusammenfassen: keine Kursprognosen, keine Kauf- oder Verkaufsempfehlungen,
+  keine Bewertung, ob sich etwas lohnt.
+- `why` weglassen.
+
 **city – „Stadt und Region“** (nach den Fachrubriken „it“, danach „mobil“, „ki“, „ce“):
 - Stadtverordnetenversammlung, Haushalt, Bauvorhaben, Straßensperrungen
 - Stadtwerke, Veranstaltungen, Polizeimeldungen mit Ortsbezug, Kultur
 
-Reihenfolge der Rubriken in der Datei: biz, it, city, mobil, ki, ce.
+Reihenfolge der Rubriken in der Datei: biz, it, city, mobil, ki, ce, btc.
 
 ## Quellen (zuerst prüfen)
 
@@ -119,6 +126,7 @@ Fachrubriken:
 - KI: heise.de, golem.de, t3n.de, the-decoder.de
 - Unterhaltungselektronik: computerbase.de, caschys Blog (stadt-bremerhaven.de),
   digitalfernsehen.de, heise.de
+- Bitcoin: blocktrainer.de
 - Bei Hersteller-Warnungen möglichst die Originalmeldung (Hersteller oder BSI) als Quelle.
 
 ## Wenn eine Seite nicht erreichbar ist
@@ -165,7 +173,8 @@ Fachrubriken:
   {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": []},
   {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": []},
   {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": []},
-  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": []}
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": []},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": []}
  ]
 }
 ```
@@ -174,7 +183,7 @@ Fachrubriken:
   und dann `dateLabel` setzen (z. B. „Bericht ca. Sept. 2026“).
 - `tag`: ein Wort, z. B. Breitband, Ansiedlung, Insolvenz, Ausschreibung, Förderung, Kammer,
   Konjunktur, Verkehr, Stadtpolitik, Stadtwerke, Polizei, Termin, Kultur, Sicherheitslücke,
-  Update, Störung, Phishing, Tarif, Netz, Regulierung, KI, Markt, Empfang, Rückruf.
+  Update, Störung, Phishing, Tarif, Netz, Regulierung, KI, Markt, Empfang, Rückruf, Bitcoin.
 - Leere Felder (`why`, `caveat`, `dateLabel`) dürfen weggelassen werden.
 
 ## Nicht tun
