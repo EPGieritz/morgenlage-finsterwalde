@@ -1,9 +1,12 @@
 # Morgenlage Finsterwalde – Anleitung für den täglichen Lauf
 
-Du erstellst jeden Morgen die „Morgenlage“: einen lokalen Nachrichtenüberblick für einen
+Du erstellst jeden Morgen die „Morgenlage“: einen Nachrichtenüberblick für einen
 Unternehmer in Finsterwalde (Landkreis Elbe-Elster, Brandenburg). Sein Unternehmen:
 Unterhaltungselektronik, Mobilfunk, Internetanschlüsse, IT-Lösungen und Kameratechnik,
 viele Geschäftskunden in der Region.
+
+Die Ausgabe hat zwei lokale Rubriken (Finsterwalde/Elbe-Elster) und vier Fachrubriken
+(bundesweit, aber ausgewählt danach, was dieses Geschäft und seine Kunden betrifft).
 
 Die Seite (`index.html`) ist fertig und wird **nicht** verändert. Du schreibst nur die
 Tagesdatei und lässt das Build-Skript laufen.
@@ -15,9 +18,15 @@ Tagesdatei und lässt das Build-Skript laufen.
 3. Recherchieren (WebSearch und WebFetch), siehe Quellen unten.
 4. `data/HEUTE.json` im Format unten schreiben.
 5. `python3 scripts/build.py data/HEUTE.json` ausführen. Bei FEHLER korrigieren und wiederholen.
-6. Committen und pushen: `git add -A && git commit -m "Morgenlage HEUTE" && git push`.
+6. Committen und pushen. Falls kein Branch ausgecheckt ist (losgelöster HEAD), zuerst
+   `git checkout -b claude/morgenlage-HEUTE`. Dann
+   `git add -A && git commit -m "Morgenlage HEUTE" && git push -u origin HEAD`.
    Der Push auf einen `claude/…`-Branch reicht; ein GitHub-Workflow übernimmt ihn
    automatisch nach `main` und veröffentlicht die Seite.
+
+Arbeite jede Rubrik einzeln ab und nimm dir dafür Zeit. Prüfe für die lokalen Rubriken
+mindestens niederlausitz-aktuell, lr-online, finsterwalde.de, lkee.de und rbb24; für die
+Fachrubriken mindestens heise, golem, BSI, teltarif und Born's Tech.
 
 ## Zeitraum und Auswahl
 
@@ -27,7 +36,10 @@ Tagesdatei und lässt das Build-Skript laufen.
 - Höchstens 2 ältere Hintergrundmeldungen pro Ausgabe, und nur, wenn sie für das
   Geschäft wichtig sind. Ihr Datum muss stimmen.
 - Lieber 5 gute Meldungen als 12 mittelmäßige. An ruhigen Tagen ist eine kurze Ausgabe richtig.
-- Ziel: 4–8 Meldungen in „Für mein Geschäft“, 3–7 in „Stadt und Region“.
+- Ziel: 4–8 Meldungen in „Für mein Geschäft“, 3–7 in „Stadt und Region“,
+  2–5 je Fachrubrik. Eine Fachrubrik darf an ruhigen Tagen leer bleiben (`"items": []`).
+- Fachrubriken: nur, was ein Händler und IT-Dienstleister für kleine und mittlere
+  Geschäftskunden wissen muss. Keine Gerüchte, keine reinen Testberichte, keine Börsennachrichten.
 
 ## Rubriken
 
@@ -43,9 +55,47 @@ Tagesdatei und lässt das Build-Skript laufen.
 - Gewerbegebiete (z. B. Massen), große Projekte wie das AWS-Rechenzentrum
 - Verkehr, der Geschäftsreisen betrifft (B96, Bahnsperrungen)
 
-**city – „Stadt und Region“**:
+**it – „IT-Sicherheit und Störungen“** (Fachrubrik, gleich nach „biz“):
+- Aktiv ausgenutzte Sicherheitslücken und dringende Updates in Produkten, die kleine
+  Firmen und Praxen nutzen: Windows, Microsoft 365/Exchange/Outlook, FRITZ!Box und andere
+  Router, Firewalls/VPN (Sophos, Fortinet, Lancom), NAS (Synology, QNAP), Kameras und
+  Rekorder (Hikvision, Dahua, Reolink, Axis), Kassensysteme, Drucker
+- Fehlerhafte Updates, die Rechner, Drucker oder Netzwerke lahmlegen
+- Großstörungen bei Telekom, Vodafone, O2, 1&1, Microsoft 365, DATEV, Kartenzahlung
+- Aktuelle Phishing- und Betrugswellen gegen Firmen (falsche Rechnungen, CEO-Betrug,
+  gefälschte Paket- oder Bank-Mails)
+- Support-Ende von Software und Geräten, neue Pflichten (NIS2, E-Rechnung, Datenschutz)
+- `why`: Pflicht. Welche Kunden betroffen sein könnten und was zu tun ist (z. B. Update
+  einspielen, Kunden informieren).
+
+**mobil – „Mobilfunk und Netze“** (Fachrubrik):
+- Tarif- und Preisänderungen bei Telekom, Vodafone, O2, 1&1 und Discountern, besonders
+  Geschäftskundentarife; Vertragsbedingungen, Händlerprovisionen soweit öffentlich
+- Netzabschaltungen, Netzausbau, 5G, Festnetz/Glasfaser-Angebote, DSL-Abschaltung
+- Bundesnetzagentur: Regeln, Frequenzen, Verbraucherschutz
+- Neue Smartphones und Tablets nur bei Marktstart oder Preisänderung, die Kunden fragen werden
+- `why`: wenn es Beratung oder Verkauf betrifft.
+
+**ki – „Künstliche Intelligenz“** (Fachrubrik):
+- Neue KI-Werkzeuge und Funktionen, die für kleine Firmen sofort nutzbar sind
+  (Microsoft Copilot, ChatGPT, Claude, Gemini, KI in Smartphones)
+- EU-KI-Verordnung und Datenschutz: was Firmen beachten müssen, Fristen
+- Betrug mit KI (gefälschte Stimmen, Deepfakes) als Risiko für Kunden
+- Keine Forschungsmeldungen ohne praktischen Nutzen.
+- `why`: wenn sich daraus eine Beratungs- oder Verkaufsfrage ergibt.
+
+**ce – „Unterhaltungselektronik“** (Fachrubrik):
+- Markt und Handel: Preisentwicklung, Lieferengpässe, Hersteller-Rückzüge, Garantie- und
+  Rückrufaktionen (TV, Audio, Haushaltselektronik, Smart Home)
+- TV-Empfang: DVB-T2, Kabel, Sat, Streaming-Dienste und Preisänderungen, Abschaltungen
+- Neue Gesetze für Händler (Recht auf Reparatur, Elektroschrott-Rücknahme, Kennzeichnung)
+- `why`: wenn es den Ladenverkauf oder Kundenfragen betrifft.
+
+**city – „Stadt und Region“** (nach den Fachrubriken „it“, danach „mobil“, „ki“, „ce“):
 - Stadtverordnetenversammlung, Haushalt, Bauvorhaben, Straßensperrungen
 - Stadtwerke, Veranstaltungen, Polizeimeldungen mit Ortsbezug, Kultur
+
+Reihenfolge der Rubriken in der Datei: biz, it, city, mobil, ki, ce.
 
 ## Quellen (zuerst prüfen)
 
@@ -59,6 +109,17 @@ Tagesdatei und lässt das Build-Skript laufen.
 - Ausschreibungen: vergabemarktplatz.brandenburg.de, service.bund.de, evergabe-online
 - danach freie Suche: „Finsterwalde“, „Elbe-Elster“, „Sonnewalde“, „Doberlug-Kirchhain“,
   „Massen-Niederlausitz“, jeweils mit Wirtschaft, Firma, Insolvenz, Glasfaser, Ausschreibung
+
+Fachrubriken:
+- IT-Sicherheit: heise.de (heise Security), bsi.bund.de (Warnungen, Cyber-Sicherheitswarnungen),
+  borncity.com (Born's Tech and Windows World: Update-Probleme), golem.de,
+  verbraucherzentrale.de (Phishing-Radar), allestoerungen.de (Störungen)
+- Mobilfunk: teltarif.de, inside-digital.de, areamobile.de, bundesnetzagentur.de,
+  Pressebereiche von telekom.com, vodafone.de, telefonica.de
+- KI: heise.de, golem.de, t3n.de, the-decoder.de
+- Unterhaltungselektronik: computerbase.de, caschys Blog (stadt-bremerhaven.de),
+  digitalfernsehen.de, heise.de
+- Bei Hersteller-Warnungen möglichst die Originalmeldung (Hersteller oder BSI) als Quelle.
 
 ## Wenn eine Seite nicht erreichbar ist
 
@@ -78,7 +139,7 @@ Tagesdatei und lässt das Build-Skript laufen.
   Namen, Alter oder Adressen von Betroffenen.
 - Schlagzeile: Aussage statt Thema, höchstens ca. 90 Zeichen, kein Punkt am Ende.
 - `facts`: 2–3 kurze Sätze, je ein Fakt.
-- `why` (nur in „biz“, sonst nur wenn wirklich relevant): ein Satz, was das konkret für ein
+- `why` (in „biz“ und „it“ immer, sonst nur wenn wirklich relevant): ein Satz, was das konkret für ein
   Elektronik-, Mobilfunk- und IT-Geschäft mit Geschäftskunden bedeutet. Nüchtern, kein Verkaufston.
 - Deutsch, sachlich, ohne Ausrufezeichen.
 
@@ -100,7 +161,11 @@ Tagesdatei und lässt das Build-Skript laufen.
     "src": "Niederlausitz aktuell",
     "url": "https://…"}
   ]},
-  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": []}
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": []},
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": []},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": []},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": []},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": []}
  ]
 }
 ```
@@ -108,7 +173,8 @@ Tagesdatei und lässt das Build-Skript laufen.
 - `date` der Meldung: Erscheinungsdatum der Quelle (JJJJ-MM-TT); leer lassen, wenn unbekannt,
   und dann `dateLabel` setzen (z. B. „Bericht ca. Sept. 2026“).
 - `tag`: ein Wort, z. B. Breitband, Ansiedlung, Insolvenz, Ausschreibung, Förderung, Kammer,
-  Konjunktur, Verkehr, Stadtpolitik, Stadtwerke, Polizei, Termin, Kultur.
+  Konjunktur, Verkehr, Stadtpolitik, Stadtwerke, Polizei, Termin, Kultur, Sicherheitslücke,
+  Update, Störung, Phishing, Tarif, Netz, Regulierung, KI, Markt, Empfang, Rückruf.
 - Leere Felder (`why`, `caveat`, `dateLabel`) dürfen weggelassen werden.
 
 ## Nicht tun
