@@ -1,49 +1,245 @@
 {
  "date": "2026-12-10",
- "generated": "2026-12-10T06:00:00+01:00",
+ "generated": "2026-12-10T06:30:00+01:00",
  "sections": [
-  {"id": "biz", "title": "Für mein Geschäft", "dek": "Konjunktur, Verkehr und Netzschäden", "items": [
-   {"tag": "Konjunktur", "date": "2026-12-07",
-    "hl": "Industrie in Elbe-Elster setzt im September 100,6 Millionen Euro um",
-    "facts": ["Das sind 17 Prozent mehr als im August; erfasst sind Betriebe mit mindestens 50 Beschäftigten.", "Die Zahlen sind vorläufig und stammen vom Amt für Statistik Berlin-Brandenburg."],
-    "why": "Ein Monatsplus bei den Industriekunden ist ein erstes gutes Zeichen, ersetzt aber keinen Trend; Investitionen in IT und Technik bleiben vorsichtig zu planen.",
-    "caveat": "Nur ein Monatswert, vorläufig.",
-    "src": "Niederlausitz aktuell",
-    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/335783/spree-neisse-elbe-elster-industrieumsatz-september-2026-investitionen-brandenburg-2024.html"},
-   {"tag": "Verkehr", "date": "2026-12-08",
-    "hl": "Fahrplanwechsel am 13. Dezember: neue Direktzüge ab Elsterwerda-Biehla nach Dresden",
-    "facts": ["Die S6 fährt zwischen Elsterwerda-Biehla und Dresden täglich stündlich und ersetzt die RB31; der RE13 wird mit ihr verknüpft.", "Der RE4 verkehrt stündlich bis Falkenberg/Elster, wegen Bauarbeiten an der Lehrter Bahn zunächst mit Einschränkungen und Ersatzbussen."],
-    "why": "Für Termine bei Kunden im Süden des Kreises und in Richtung Dresden ändern sich Fahrzeiten und Verbindungen.",
-    "caveat": "Finsterwalde wird im Artikel nicht erwähnt.",
-    "src": "Niederlausitz aktuell",
-    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/335919/lausitz-fahrplanwechsel-13-dezember-2026-lauchhammer-dresden-re4-falkenberg-rb93-cottbusverkehr.html"},
-   {"tag": "Störung", "date": "2026-12-09",
-    "hl": "Lkw beschädigt bei Marxdorf Masten mit Kommunikationsleitungen, B183 war gesperrt",
-    "facts": ["Der Lkw kam am 8. Dezember wegen eines technischen Defekts von der B183 ab und beschädigte drei Masten; der Schaden liegt bei rund 3.000 Euro.", "Die Straße war etwa fünf Stunden voll gesperrt."],
-    "why": "Beschädigte Leitungsmasten können Anschlüsse von Kunden in der Gegend stören; bei Störungsmeldungen aus Marxdorf und Umgebung ist das ein möglicher Grund.",
-    "caveat": "Ob es zu Ausfällen kam, steht nicht in der Meldung.",
-    "src": "Niederlausitz aktuell",
-    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/uebigau-wahrenbrueck/marxdorf/336096/vollsperrung-beschaedigte-masten-lkw-kommt-bei-marxdorf-von-b183-ab.html"}
-  ]},
-  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": [
-   {"tag": "Gesundheit", "date": "2026-12-08",
-    "hl": "Kreistag beschließt Zentralklinikum bei Bad Liebenwerda, nicht in Finsterwalde",
-    "facts": ["Der Kreistag stimmte am 7. Dezember mit 28 zu 16 Stimmen bei zwei Enthaltungen für den Standort Bad Liebenwerda-Nord.", "Die Häuser in Elsterwerda, Finsterwalde und Herzberg sollen zu Gesundheitszentren mit ambulanten Angeboten werden.", "Beantragt sind laut einer Kreistagsfraktion rund 307 Millionen Euro Förderung; ein Bautermin ist nicht genannt."],
-    "why": "Langfristig fallen Aufträge für IT, Netz und Sicherheitstechnik in der Klinikplanung an, aber vor allem bei einem Neubau außerhalb von Finsterwalde.",
-    "caveat": "Förderhöhe noch nicht entschieden; Angaben zur Summe stammen von der Fraktion UBEE.",
-    "src": "Niederlausitz aktuell",
-    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/335902/zentralklinikum-elbe-elster-soll-bei-bad-liebenwerda-entstehen.html"},
-   {"tag": "Verkehr", "date": "2026-12-07",
-    "hl": "Dresdener Straße (L 62) nach Trinkwasserarbeiten wieder frei",
-    "facts": ["Die Straße wurde am 7. Dezember nach der Sanierung von Trinkwasserleitungen für den Verkehr freigegeben."],
-    "src": "Stadt Finsterwalde",
-    "url": "https://www.finsterwalde.de"},
-   {"tag": "Kultur", "date": "",
-    "dateLabel": "Termin 10. Dezember",
-    "hl": "Michael-Jackson-Tribute-Show heute Abend in der Kulturweberei",
-    "facts": ["Beginn ist um 19.30 Uhr.", "Am Samstag, 12. Dezember, gibt es um 14 Uhr eine Weihnachtsbastelei beim SoVD in Finsterwalde."],
-    "src": "Stadt Finsterwalde",
-    "url": "https://www.finsterwalde.de"}
-  ]}
+  {
+   "id": "biz",
+   "title": "Für mein Geschäft",
+   "dek": "Konjunktur, Verkehr, Netzschäden und Kassenpflicht",
+   "items": [
+    {
+     "tag": "Konjunktur",
+     "date": "2026-12-07",
+     "hl": "Industrie in Elbe-Elster setzt im September 100,6 Millionen Euro um",
+     "facts": [
+      "Das sind 17 Prozent mehr als im August; erfasst sind Betriebe mit mindestens 50 Beschäftigten.",
+      "Die Zahlen sind vorläufig und stammen vom Amt für Statistik Berlin-Brandenburg."
+     ],
+     "why": "Ein Monatsplus bei den Industriekunden ist ein erstes gutes Zeichen, ersetzt aber keinen Trend; Investitionen in IT und Technik bleiben vorsichtig zu planen.",
+     "caveat": "Nur ein Monatswert, vorläufig.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/335783/spree-neisse-elbe-elster-industrieumsatz-september-2026-investitionen-brandenburg-2024.html"
+    },
+    {
+     "tag": "Verkehr",
+     "date": "2026-12-08",
+     "hl": "Fahrplanwechsel am 13. Dezember: neue Direktzüge ab Elsterwerda-Biehla nach Dresden",
+     "facts": [
+      "Die S6 fährt zwischen Elsterwerda-Biehla und Dresden täglich stündlich und ersetzt die RB31; der RE13 wird mit ihr verknüpft.",
+      "Der RE4 verkehrt stündlich bis Falkenberg/Elster, wegen Bauarbeiten an der Lehrter Bahn zunächst mit Einschränkungen und Ersatzbussen."
+     ],
+     "why": "Für Termine bei Kunden im Süden des Kreises und in Richtung Dresden ändern sich Fahrzeiten und Verbindungen.",
+     "caveat": "Finsterwalde wird im Artikel nicht erwähnt.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/335919/lausitz-fahrplanwechsel-13-dezember-2026-lauchhammer-dresden-re4-falkenberg-rb93-cottbusverkehr.html"
+    },
+    {
+     "tag": "Störung",
+     "date": "2026-12-09",
+     "hl": "Lkw beschädigt bei Marxdorf Masten mit Kommunikationsleitungen, B183 war gesperrt",
+     "facts": [
+      "Der Lkw kam am 8. Dezember wegen eines technischen Defekts von der B183 ab und beschädigte drei Masten; der Schaden liegt bei rund 3.000 Euro.",
+      "Die Straße war etwa fünf Stunden voll gesperrt."
+     ],
+     "why": "Beschädigte Leitungsmasten können Anschlüsse von Kunden in der Gegend stören; bei Störungsmeldungen aus Marxdorf und Umgebung ist das ein möglicher Grund.",
+     "caveat": "Ob es zu Ausfällen kam, steht nicht in der Meldung.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/uebigau-wahrenbrueck/marxdorf/336096/vollsperrung-beschaedigte-masten-lkw-kommt-bei-marxdorf-von-b183-ab.html"
+    },
+    {
+     "tag": "Recht",
+     "date": "2026-12-10",
+     "hl": "Digitale Belegpflicht ab 2028: Bundestag setzt Abstimmung vom 11. Dezember ab",
+     "facts": [
+      "Der Regierungsentwurf will die Belegausgabe durch eine elektronische Bereitstellungspflicht ersetzen, etwa per QR-Code oder Link.",
+      "Der Bundesrat wollte Papierbelege weiter erlauben, die Regierung lehnte das ab; die Koalitionsfraktionen schlagen Wahlfreiheit vor.",
+      "Einen neuen Abstimmungstermin gibt es nicht, bis dahin gilt die bisherige Regelung."
+     ],
+     "why": "Händler mit Kassensystemen sollten die Entwicklung beobachten; Beratungs- und Umrüstbedarf bei Kassen entsteht frühestens 2028.",
+     "caveat": "Gesetz noch nicht beschlossen, Inhalt kann sich ändern.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/bundesrat-digital-kassenbon-pflicht-2028-kassensysteme/news/106311.html"
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "title": "IT-Sicherheit und Störungen",
+   "dek": "Was Ihre Kunden betreffen kann",
+   "items": [
+    {
+     "tag": "Sicherheitslücke",
+     "date": "2026-12-09",
+     "hl": "Exchange-Lücke im Outlook im Web wird angegriffen, Patch fehlt noch",
+     "facts": [
+      "Eine kritische Lücke in Exchange (OWA) wird aktiv ausgenutzt: Ein präparierte Mail genügt, damit Angreifer Mails im Namen des Opfers lesen und senden können.",
+      "Einen Patch gibt es noch nicht; Microsoft bietet eine Schutzmaßnahme über den Emergency Mitigation Service oder das Tool EOMT an.",
+      "Zum Patchday kamen außerdem kritische Lücken in Windows OLE und SharePoint hinzu."
+     ],
+     "why": "Kunden mit eigenem Exchange-Server sollten sofort die Schutzmaßnahme einspielen und die Dezember-Updates für Windows und SharePoint zeitnah installieren.",
+     "caveat": "Die Schutzmaßnahme greift nicht im Internet-Explorer-Modus von Edge.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html"
+    },
+    {
+     "tag": "Sicherheitslücke",
+     "date": "2026-12-09",
+     "hl": "Angriffe auf Palo-Alto-Firewalls mit SAML-Anmeldung beobachtet",
+     "facts": [
+      "Betroffen ist PAN-OS, wenn ein SAML-Profil etwa für GlobalProtect oder die Verwaltung genutzt wird.",
+      "Angreifer können Abstürze und Neustarts auslösen sowie unerlaubte Anfragen an interne Dienste veranlassen.",
+      "Gepatchte Versionen liegen vor, weitere Hotfixes sind für den 16. Dezember angekündigt."
+     ],
+     "why": "Bei Kunden mit Palo-Alto-Firewalls Patchstand prüfen; sonst Verwaltungszugang auf vertrauenswürdige Adressen beschränken.",
+     "caveat": "Verbreitung der Angriffe unbekannt; konkrete Versionsnummern stehen im Hersteller-Advisory.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Jetzt-patchen-Attacken-auf-Firewalls-von-Palo-Alto-beobachtet-11555870.html"
+    },
+    {
+     "tag": "Störung",
+     "date": "2026-12-08",
+     "hl": "Cyberangriff auf Ionos trifft auch Strato und weitere Konzernteile",
+     "facts": [
+      "Angreifer erhielten Zugang zu Zugangs- und Konfigurationsdaten; Ionos schränkte Cloud-, Bare-Metal- und VPS-Funktionen ein.",
+      "Betroffen sind laut heise auch Strato, InterNetX und SchlundTech; bei manchen Kunden wurden DNS-Einträge verändert.",
+      "Der Angriff begann wohl Ende Oktober und wurde in der zweiten Novemberhälfte entdeckt."
+     ],
+     "why": "Kunden mit Webhosting, Domains oder Cloud bei Ionos/Strato sollten Zugangsdaten ändern und DNS-Einträge prüfen.",
+     "caveat": "Ob Kundendaten abgeflossen sind, ist unklar; die Zahl von bis zu 169 Kubernetes-Clustern ist unbestätigt.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html"
+    }
+   ]
+  },
+  {
+   "id": "city",
+   "title": "Stadt und Region",
+   "dek": "Was in Finsterwalde gerade passiert",
+   "items": [
+    {
+     "tag": "Gesundheit",
+     "date": "2026-12-08",
+     "hl": "Kreistag beschließt Zentralklinikum bei Bad Liebenwerda, nicht in Finsterwalde",
+     "facts": [
+      "Der Kreistag stimmte am 7. Dezember mit 28 zu 16 Stimmen bei zwei Enthaltungen für den Standort Bad Liebenwerda-Nord.",
+      "Die Häuser in Elsterwerda, Finsterwalde und Herzberg sollen zu Gesundheitszentren mit ambulanten Angeboten werden.",
+      "Beantragt sind laut einer Kreistagsfraktion rund 307 Millionen Euro Förderung; ein Bautermin ist nicht genannt."
+     ],
+     "why": "Langfristig fallen Aufträge für IT, Netz und Sicherheitstechnik in der Klinikplanung an, aber vor allem bei einem Neubau außerhalb von Finsterwalde.",
+     "caveat": "Förderhöhe noch nicht entschieden; Angaben zur Summe stammen von der Fraktion UBEE.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/335902/zentralklinikum-elbe-elster-soll-bei-bad-liebenwerda-entstehen.html"
+    },
+    {
+     "tag": "Verkehr",
+     "date": "2026-12-07",
+     "hl": "Dresdener Straße (L 62) nach Trinkwasserarbeiten wieder frei",
+     "facts": [
+      "Die Straße wurde am 7. Dezember nach der Sanierung von Trinkwasserleitungen für den Verkehr freigegeben."
+     ],
+     "src": "Stadt Finsterwalde",
+     "url": "https://www.finsterwalde.de"
+    },
+    {
+     "tag": "Kultur",
+     "date": "",
+     "dateLabel": "Termin 10. Dezember",
+     "hl": "Michael-Jackson-Tribute-Show heute Abend in der Kulturweberei",
+     "facts": [
+      "Beginn ist um 19.30 Uhr.",
+      "Am Samstag, 12. Dezember, gibt es um 14 Uhr eine Weihnachtsbastelei beim SoVD in Finsterwalde."
+     ],
+     "src": "Stadt Finsterwalde",
+     "url": "https://www.finsterwalde.de"
+    }
+   ]
+  },
+  {
+   "id": "mobil",
+   "title": "Mobilfunk und Netze",
+   "dek": "Tarife, Netze, Regeln",
+   "items": [
+    {
+     "tag": "Tarif",
+     "date": "2026-12-09",
+     "hl": "Vodafone startet Zusatzkarten mit Flatrate-Option, Handel ab 16. Dezember",
+     "facts": [
+      "Die Zusatzkarten ersetzen für Neukunden die FamilyCards; eine Zusatzkarte Plus kostet 14,95 Euro, eine Kinderkarte ab 6 Jahren ist günstiger.",
+      "Mit Festnetzvertrag und Mobil S gibt es in der Aktion bis 27. Januar 2027 unbegrenztes Datenvolumen auf allen Karten bei 24 Monaten Laufzeit.",
+      "Bestehende FamilyCards und Red+ Karten bleiben kombinierbar, eine automatische Umstellung gibt es nicht."
+     ],
+     "why": "Für Familien- und Mitarbeiterkarten bei Vodafone-Kunden ergibt sich ein neues Beratungsargument; Händler können die Karten ab 16. Dezember verkaufen.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/vodafone-zusatzkarten-verfuegbarkeit-flatrate-unlimited/news/108097.html"
+    },
+    {
+     "tag": "Regulierung",
+     "date": "2026-11-23",
+     "hl": "Bundesnetzagentur: Konkurrenten sollen Leerrohre von Telekom-Glasfaser-Gemeinschaftsfirmen nutzen können",
+     "facts": [
+      "Zwei Entscheidungsentwürfe betreffen GlasfaserPlus und Glasfaser NordWest; Stellungnahmen sind bis 23. Dezember möglich.",
+      "Vorgesehen sind quartalsweise Angaben zu freien Leerrohren und 2.000 Euro Vertragsstrafe je Trasse bei unberechtigter Ablehnung."
+     ],
+     "why": "Langfristig kann mehr Wettbewerb bei Glasfaseranschlüssen entstehen, auch für Angebote an Geschäftskunden.",
+     "caveat": "Entwürfe, noch nicht endgültig; Meldung ist älter als 48 Stunden.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/glasfaser-glasfaserplus-glasfasernordwest-leerrohre-bundesnetzagentur/news/108397.html"
+    }
+   ]
+  },
+  {
+   "id": "ki",
+   "title": "Künstliche Intelligenz",
+   "dek": "Was für kleine Firmen zählt",
+   "items": [
+    {
+     "tag": "KI",
+     "date": "2026-12-09",
+     "hl": "Anthropic untersagt Claude, gängige Verschlüsselung zu knacken",
+     "facts": [
+      "Die Nutzungsregeln verbieten es ausdrücklich, mit Claude neue Methoden zum Brechen weit verbreiteter Kryptografie zu entwickeln.",
+      "Alltägliche Verschlüsselung in Anwendungen oder das Suchen von Fehlern in Kryptocode bleibt erlaubt."
+     ],
+     "caveat": "Für normale Firmenanwender ohne praktische Folgen.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html"
+    }
+   ]
+  },
+  {
+   "id": "ce",
+   "title": "Unterhaltungselektronik",
+   "dek": "Markt, Empfang, Handel",
+   "items": []
+  },
+  {
+   "id": "btc",
+   "title": "Bitcoin",
+   "dek": "Nachrichten von Blocktrainer",
+   "items": [
+    {
+     "tag": "Bitcoin",
+     "date": "2026-12-09",
+     "hl": "GameStop hat seine gesamte Bitcoin-Position verkauft",
+     "facts": [
+      "Laut Quartalsbericht hielt GameStop zum 31. Oktober keine Bitcoin mehr.",
+      "Rund 3.858 BTC wurden für etwa 328,7 Millionen US-Dollar verkauft; der Verlust liegt bei etwa 150 Millionen US-Dollar."
+     ],
+     "src": "Blocktrainer",
+     "url": "https://www.blocktrainer.de/blog/gamestop-hat-bitcoin-verkauft"
+    },
+    {
+     "tag": "Bitcoin",
+     "date": "2026-12-08",
+     "hl": "Bitcoin-Entwickler legen ersten Entwurf für Kryptografie-Upgrade vor",
+     "facts": [
+      "Der Entwurf sieht einen neuen Ausgabetyp mit der Kurve P-521 und der hashbasierten Signatur SHRINCS vor.",
+      "Bestehende Adresstypen werden nicht abgeschaltet; es ist noch kein formaler BIP."
+     ],
+     "src": "Blocktrainer",
+     "url": "https://www.blocktrainer.de/blog/erster-konkreter-entwurf-fuer-ein-umfassendes-kryptografie-upgrade"
+    }
+   ]
+  }
  ]
 }

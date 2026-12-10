@@ -1,10 +1,23 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Donnerstag, 10. Dezember 2026. 6 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Donnerstag, 10. Dezember 2026. 15 Meldungen.
 Für mein Geschäft.
 Industrie in Elbe-Elster setzt im September 100,6 Millionen Euro um.
 Fahrplanwechsel am 13. Dezember: neue Direktzüge ab Elsterwerda-Biehla nach Dresden.
 Lkw beschädigt bei Marxdorf Masten mit Kommunikationsleitungen, B183 war gesperrt.
+Digitale Belegpflicht ab 2028: Bundestag setzt Abstimmung vom 11. Dezember ab.
+IT-Sicherheit und Störungen.
+Exchange-Lücke im Outlook im Web wird angegriffen, Patch fehlt noch.
+Angriffe auf Palo-Alto-Firewalls mit SAML-Anmeldung beobachtet.
+Cyberangriff auf Ionos trifft auch Strato und weitere Konzernteile.
 Stadt und Region.
 Kreistag beschließt Zentralklinikum bei Bad Liebenwerda, nicht in Finsterwalde.
 Dresdener Straße (L 62) nach Trinkwasserarbeiten wieder frei.
 Michael-Jackson-Tribute-Show heute Abend in der Kulturweberei.
+Mobilfunk und Netze.
+Vodafone startet Zusatzkarten mit Flatrate-Option, Handel ab 16. Dezember.
+Bundesnetzagentur: Konkurrenten sollen Leerrohre von Telekom-Glasfaser-Gemeinschaftsfirmen nutzen können.
+Künstliche Intelligenz.
+Anthropic untersagt Claude, gängige Verschlüsselung zu knacken.
+Bitcoin.
+GameStop hat seine gesamte Bitcoin-Position verkauft.
+Bitcoin-Entwickler legen ersten Entwurf für Kryptografie-Upgrade vor.
 Details stehen auf der Seite.
