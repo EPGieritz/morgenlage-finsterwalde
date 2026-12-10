@@ -60,6 +60,13 @@ Tagesdatei und lässt das Build-Skript laufen.
 - danach freie Suche: „Finsterwalde“, „Elbe-Elster“, „Sonnewalde“, „Doberlug-Kirchhain“,
   „Massen-Niederlausitz“, jeweils mit Wirtschaft, Firma, Insolvenz, Glasfaser, Ausschreibung
 
+## Wenn eine Seite nicht erreichbar ist
+
+- Einzelne Quellen können gesperrt oder offline sein. Dann mit den übrigen Quellen und der
+  Websuche weitermachen, nicht abbrechen.
+- Eine Ausgabe wird veröffentlicht, sobald mindestens 3 geprüfte Meldungen da sind.
+- Nicht erreichbare Quellen in der Abschlussmeldung nennen.
+
 ## Regeln für den Inhalt
 
 - **Nichts erfinden.** Jede Meldung braucht eine echte, aufgerufene Quelle mit funktionierender
