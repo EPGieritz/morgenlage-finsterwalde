@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-10",
+ "generated": "2026-12-10T06:00:00+01:00",
+ "sections": [
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Konjunktur, Verkehr und Netzschäden", "items": [
+   {"tag": "Konjunktur", "date": "2026-12-07",
+    "hl": "Industrie in Elbe-Elster setzt im September 100,6 Millionen Euro um",
+    "facts": ["Das sind 17 Prozent mehr als im August; erfasst sind Betriebe mit mindestens 50 Beschäftigten.", "Die Zahlen sind vorläufig und stammen vom Amt für Statistik Berlin-Brandenburg."],
+    "why": "Ein Monatsplus bei den Industriekunden ist ein erstes gutes Zeichen, ersetzt aber keinen Trend; Investitionen in IT und Technik bleiben vorsichtig zu planen.",
+    "caveat": "Nur ein Monatswert, vorläufig.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/335783/spree-neisse-elbe-elster-industrieumsatz-september-2026-investitionen-brandenburg-2024.html"},
+   {"tag": "Verkehr", "date": "2026-12-08",
+    "hl": "Fahrplanwechsel am 13. Dezember: neue Direktzüge ab Elsterwerda-Biehla nach Dresden",
+    "facts": ["Die S6 fährt zwischen Elsterwerda-Biehla und Dresden täglich stündlich und ersetzt die RB31; der RE13 wird mit ihr verknüpft.", "Der RE4 verkehrt stündlich bis Falkenberg/Elster, wegen Bauarbeiten an der Lehrter Bahn zunächst mit Einschränkungen und Ersatzbussen."],
+    "why": "Für Termine bei Kunden im Süden des Kreises und in Richtung Dresden ändern sich Fahrzeiten und Verbindungen.",
+    "caveat": "Finsterwalde wird im Artikel nicht erwähnt.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/335919/lausitz-fahrplanwechsel-13-dezember-2026-lauchhammer-dresden-re4-falkenberg-rb93-cottbusverkehr.html"},
+   {"tag": "Störung", "date": "2026-12-09",
+    "hl": "Lkw beschädigt bei Marxdorf Masten mit Kommunikationsleitungen, B183 war gesperrt",
+    "facts": ["Der Lkw kam am 8. Dezember wegen eines technischen Defekts von der B183 ab und beschädigte drei Masten; der Schaden liegt bei rund 3.000 Euro.", "Die Straße war etwa fünf Stunden voll gesperrt."],
+    "why": "Beschädigte Leitungsmasten können Anschlüsse von Kunden in der Gegend stören; bei Störungsmeldungen aus Marxdorf und Umgebung ist das ein möglicher Grund.",
+    "caveat": "Ob es zu Ausfällen kam, steht nicht in der Meldung.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/uebigau-wahrenbrueck/marxdorf/336096/vollsperrung-beschaedigte-masten-lkw-kommt-bei-marxdorf-von-b183-ab.html"}
+  ]},
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": [
+   {"tag": "Gesundheit", "date": "2026-12-08",
+    "hl": "Kreistag beschließt Zentralklinikum bei Bad Liebenwerda, nicht in Finsterwalde",
+    "facts": ["Der Kreistag stimmte am 7. Dezember mit 28 zu 16 Stimmen bei zwei Enthaltungen für den Standort Bad Liebenwerda-Nord.", "Die Häuser in Elsterwerda, Finsterwalde und Herzberg sollen zu Gesundheitszentren mit ambulanten Angeboten werden.", "Beantragt sind laut einer Kreistagsfraktion rund 307 Millionen Euro Förderung; ein Bautermin ist nicht genannt."],
+    "why": "Langfristig fallen Aufträge für IT, Netz und Sicherheitstechnik in der Klinikplanung an, aber vor allem bei einem Neubau außerhalb von Finsterwalde.",
+    "caveat": "Förderhöhe noch nicht entschieden; Angaben zur Summe stammen von der Fraktion UBEE.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/335902/zentralklinikum-elbe-elster-soll-bei-bad-liebenwerda-entstehen.html"},
+   {"tag": "Verkehr", "date": "2026-12-07",
+    "hl": "Dresdener Straße (L 62) nach Trinkwasserarbeiten wieder frei",
+    "facts": ["Die Straße wurde am 7. Dezember nach der Sanierung von Trinkwasserleitungen für den Verkehr freigegeben."],
+    "src": "Stadt Finsterwalde",
+    "url": "https://www.finsterwalde.de"},
+   {"tag": "Kultur", "date": "",
+    "dateLabel": "Termin 10. Dezember",
+    "hl": "Michael-Jackson-Tribute-Show heute Abend in der Kulturweberei",
+    "facts": ["Beginn ist um 19.30 Uhr.", "Am Samstag, 12. Dezember, gibt es um 14 Uhr eine Weihnachtsbastelei beim SoVD in Finsterwalde."],
+    "src": "Stadt Finsterwalde",
+    "url": "https://www.finsterwalde.de"}
+  ]}
+ ]
+}
