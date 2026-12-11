@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T05:45:00+01:00",
+ "sections": [
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": [
+   {"tag": "Stadtpolitik", "date": "2026-12-10",
+    "hl": "Landrat weist Kritik an Klinikstandort zurück: Jetzt geht es an die Umsetzung",
+    "facts": ["Der Landkreis hat am 10. Dezember eine Stellungnahme des Landrats zum Kreistagsbeschluss veröffentlicht.", "Der Landrat verteidigt darin die Entscheidung für den Standort Bad Liebenwerda-Nord."],
+    "caveat": "Nur die Überschrift der Pressemitteilung war abrufbar, Details fehlen.",
+    "src": "Landkreis Elbe-Elster", "url": "https://www.lkee.de/index.php?object=tx,2112.1&ModID=7&FID=2112.6254.1"},
+   {"tag": "Kultur", "date": "2026-12-10",
+    "hl": "Tourismuskonzept Elbe-Elster: über 40 Beteiligte beraten die Umsetzung",
+    "facts": ["Mehr als 40 Akteure aus dem Tourismus kamen zusammen, um die Umsetzung des neuen Konzepts zu besprechen."],
+    "caveat": "Nur die Überschrift war abrufbar.",
+    "src": "Landkreis Elbe-Elster", "url": "https://www.lkee.de/index.php?object=tx,2112.1&ModID=7&FID=2112.6253.1"}
+  ]},
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Aufträge, Kunden, Netze und Pflichten in der Region", "items": [
+   {"tag": "Förderung", "date": "2026-12-10",
+    "hl": "Digitale Belegpflicht: Papierbon soll laut Ausschuss möglich bleiben",
+    "facts": ["Der Finanzausschuss des Bundestags hat am 9. Dezember empfohlen, dass Betriebe ohne digitalen Beleg weiter Papier ausgeben dürfen.", "Die Abstimmung im Bundestag am 11. Dezember wurde abgesetzt, ein neuer Termin steht nicht fest; der Bundesrat muss noch zustimmen.", "Die 100.000-Euro-Grenze für Registrierkassenpflicht bleibt; Betriebe ganz ohne Barzahlung sollen ausgenommen werden."],
+    "why": "Kassensystem-Kunden fragen nach Umrüstung; bis zum Beschluss gelten die bisherigen Regeln, Beratung sollte den Ausgang abwarten.",
+    "src": "teltarif", "url": "https://www.teltarif.de/bundesrat-digital-kassenbon-pflicht-2028-kassensysteme/news/106311.html"}
+  ]},
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": [
+   {"tag": "Sicherheitslücke", "date": "2026-12-10",
+    "hl": "Windows: Notfall-Updates schließen aktiv ausgenutzte IIS-Lücke",
+    "facts": ["Microsoft hat am 10. Dezember außerplanmäßige Updates für Windows 10, 11 und Server 2016 bis 2025 veröffentlicht.", "Die Lücke CVE-2026-105519 betrifft den Webserver IIS, Microsoft meldet aktive Angriffe.", "Die Lücke im .NET Framework (CVE-2026-142748) wird nur durch das Update vom 8. Dezember geschlossen."],
+    "why": "Kunden mit eigenen Webservern oder ASP.NET-Anwendungen sollten beide Updates einspielen, zuerst auf aus dem Internet erreichbaren Servern.",
+    "src": "Born's Tech and Windows World", "url": "https://borncity.com/blog/2026/12/11/windows-out-of-band-updates-fuer-iis-schwachstelle-cve-2026-105519-10-12-2026/"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-10",
+    "hl": "F5 BIG-IP und Cisco-Mailgateway werden angegriffen, Updates liegen vor",
+    "facts": ["F5 BIG-IP APM hat eine kritische Lücke (CVSS 9.8) mit Codeausführung ohne Anmeldung, F5 bestätigt Ausnutzung.", "Beim Cisco Secure Email Gateway ist die Anti-Spam-Engine vor Version 3.13.3-118 betroffen; es gibt keine Umgehungslösung.", "CISA hat die Lücken in ihren Katalog ausgenutzter Schwachstellen aufgenommen."],
+    "why": "Betrifft vor allem größere Geschäftskunden mit eigener Mail- oder VPN-Infrastruktur; Version prüfen und Update einspielen.",
+    "src": "heise online", "url": "https://www.heise.de/news/Luecken-in-F5-BIG-IP-Cisco-Secure-Email-NET-und-WhatsApp-attackiert-11555654.html"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-10",
+    "hl": "Ivanti ITSM und Traffic Manager: kritische Lücken, erster Angriffsversuch",
+    "facts": ["Die ITSM-Lücke CVE-2026-126124 hat die Höchstwertung 10 und erlaubt Codeausführung ohne Anmeldung.", "On-Premises-Installationen müssen selbst gepatcht werden; der Traffic Manager ist ab Version 22.9R7 gefixt.", "Ivanti kennt keine Angriffe, Forscher sahen aber einen Versuch gegen ein Lockvogelsystem."],
+    "why": "Nur relevant, wenn Kunden diese Ivanti-Produkte selbst betreiben; dort Patchstand prüfen.",
+    "src": "heise online", "url": "https://www.heise.de/news/Sicherheitsupdates-Attacken-auf-Ivanti-ITSM-koennten-bevorstehen-11556066.html"}
+  ]},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": [
+   {"tag": "Tarif", "date": "2026-12-10",
+    "hl": "Verbraucherzentrale verklagt 1&1 wegen Preiserhöhungen bei DSL und Glasfaser",
+    "facts": ["Die Sammelklage richtet sich gegen Erhöhungen 2023 (5 Euro) und 2026 (3 Euro monatlich) in laufenden Festnetzverträgen.", "Der Beitritt zum Klageregister soll voraussichtlich ab Frühjahr 2027 kostenlos möglich sein.", "1&1 hält die Erhöhungen für rechtmäßig."],
+    "why": "Kunden mit 1&1-Anschlüssen könnten nachfragen, ob sie sich anschließen sollen.",
+    "src": "teltarif", "url": "https://www.teltarif.de/1und1-sammelklage-vzbv/news/108412.html"},
+   {"tag": "Netz", "date": "2026-12-10",
+    "hl": "Staatliche Funkmasten: 105 gebaut, aber erst 17 in Betrieb",
+    "facts": ["Die Mobilfunkinfrastrukturgesellschaft hat ihr Jahresziel von 100 Masten erreicht.", "32 Masten stehen kurz vor der Inbetriebnahme, 27 sind im Bau.", "Der Bundesrechnungshof hatte die Förderung im September kritisiert."],
+    "src": "teltarif", "url": "https://www.teltarif.de/mobilfunk-netzausbau-mig-100-funkmaste/news/108421.html"},
+   {"tag": "Tarif", "date": "2026-12-10",
+    "hl": "ja! mobil: 120 GB Zusatzdaten und halber Starterpreis bis 20. Dezember",
+    "facts": ["Neukunden der drei Smart-Tarife im Telekom-Netz erhalten 12 Monate lang 10 GB extra.", "Das Starterpaket kostet 4,98 statt 9,95 Euro."],
+    "why": "Discounter-Aktion, die Kunden im Laden als Vergleich nennen könnten.",
+    "src": "teltarif", "url": "https://www.teltarif.de/jamobil-telekom-prepaid-datenbonus-aktion/news/108414.html"}
+  ]},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": []},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": []},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": [
+   {"tag": "Bitcoin", "date": "2026-12-09",
+    "hl": "Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent, Bitcoin erholt sich nach Rückgang",
+    "facts": ["Die US-Notenbank hob den Zins um 0,25 Punkte an und nannte die hohe Inflation als Grund.", "Bitcoin fiel zunächst, lag später bei rund 50.500 US-Dollar."],
+    "src": "Blocktrainer", "url": "https://www.blocktrainer.de/blog/federal-reserve-hebt-den-leitzins-an-und-prognostiziert-weitere-zinsanhebungen-wie-reagiert-bitcoin"},
+   {"tag": "Bitcoin", "date": "2026-12-10",
+    "hl": "US-Senatorin Lummis legt HOLD Act für Bitcoin-ETFs bei Netzwerkspaltung vor",
+    "facts": ["Der Entwurf verlangt, dass Fondsanbieter vorab Kriterien für die maßgebliche Kette offenlegen.", "Abgespaltene Werte müssten mindestens 180 Tage gehalten werden.", "Der Kongress endet am 3. Januar 2027; ohne Beschluss müsste der Entwurf neu eingebracht werden."],
+    "src": "Blocktrainer", "url": "https://www.blocktrainer.de/blog/hold-act-us-senatorin-lummis-will-bitcoin-etf-anleger-bei-netzwerkspaltung-schuetzen"}
+  ]}
+ ]
+}

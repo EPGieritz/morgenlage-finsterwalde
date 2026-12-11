@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "generated": "2026-12-10T06:30:00+01:00",
+ "date": "2026-12-11",
+ "generated": "2026-12-11T05:45:00+01:00",
  "sections": [
   {
    "id": "city",
@@ -8,98 +8,45 @@
    "dek": "Was in Finsterwalde gerade passiert",
    "items": [
     {
-     "tag": "Gesundheit",
-     "date": "2026-12-08",
-     "hl": "Kreistag beschließt Zentralklinikum bei Bad Liebenwerda, nicht in Finsterwalde",
+     "tag": "Stadtpolitik",
+     "date": "2026-12-10",
+     "hl": "Landrat weist Kritik an Klinikstandort zurück: Jetzt geht es an die Umsetzung",
      "facts": [
-      "Der Kreistag stimmte am 7. Dezember mit 28 zu 16 Stimmen bei zwei Enthaltungen für den Standort Bad Liebenwerda-Nord.",
-      "Die Häuser in Elsterwerda, Finsterwalde und Herzberg sollen zu Gesundheitszentren mit ambulanten Angeboten werden.",
-      "Beantragt sind laut einer Kreistagsfraktion rund 307 Millionen Euro Förderung; ein Bautermin ist nicht genannt."
+      "Der Landkreis hat am 10. Dezember eine Stellungnahme des Landrats zum Kreistagsbeschluss veröffentlicht.",
+      "Der Landrat verteidigt darin die Entscheidung für den Standort Bad Liebenwerda-Nord."
      ],
-     "why": "Langfristig fallen Aufträge für IT, Netz und Sicherheitstechnik in der Klinikplanung an, aber vor allem bei einem Neubau außerhalb von Finsterwalde.",
-     "caveat": "Förderhöhe noch nicht entschieden; Angaben zur Summe stammen von der Fraktion UBEE.",
-     "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/335902/zentralklinikum-elbe-elster-soll-bei-bad-liebenwerda-entstehen.html"
-    },
-    {
-     "tag": "Verkehr",
-     "date": "2026-12-07",
-     "hl": "Dresdener Straße (L 62) nach Trinkwasserarbeiten wieder frei",
-     "facts": [
-      "Die Straße wurde am 7. Dezember nach der Sanierung von Trinkwasserleitungen für den Verkehr freigegeben."
-     ],
-     "src": "Stadt Finsterwalde",
-     "url": "https://www.finsterwalde.de"
+     "caveat": "Nur die Überschrift der Pressemitteilung war abrufbar, Details fehlen.",
+     "src": "Landkreis Elbe-Elster",
+     "url": "https://www.lkee.de/index.php?object=tx,2112.1&ModID=7&FID=2112.6254.1"
     },
     {
      "tag": "Kultur",
-     "date": "",
-     "dateLabel": "Termin 10. Dezember",
-     "hl": "Michael-Jackson-Tribute-Show heute Abend in der Kulturweberei",
+     "date": "2026-12-10",
+     "hl": "Tourismuskonzept Elbe-Elster: über 40 Beteiligte beraten die Umsetzung",
      "facts": [
-      "Beginn ist um 19.30 Uhr.",
-      "Am Samstag, 12. Dezember, gibt es um 14 Uhr eine Weihnachtsbastelei beim SoVD in Finsterwalde."
+      "Mehr als 40 Akteure aus dem Tourismus kamen zusammen, um die Umsetzung des neuen Konzepts zu besprechen."
      ],
-     "src": "Stadt Finsterwalde",
-     "url": "https://www.finsterwalde.de"
+     "caveat": "Nur die Überschrift war abrufbar.",
+     "src": "Landkreis Elbe-Elster",
+     "url": "https://www.lkee.de/index.php?object=tx,2112.1&ModID=7&FID=2112.6253.1"
     }
    ]
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Konjunktur, Verkehr, Netzschäden und Kassenpflicht",
+   "dek": "Aufträge, Kunden, Netze und Pflichten in der Region",
    "items": [
     {
-     "tag": "Konjunktur",
-     "date": "2026-12-07",
-     "hl": "Industrie in Elbe-Elster setzt im September 100,6 Millionen Euro um",
-     "facts": [
-      "Das sind 17 Prozent mehr als im August; erfasst sind Betriebe mit mindestens 50 Beschäftigten.",
-      "Die Zahlen sind vorläufig und stammen vom Amt für Statistik Berlin-Brandenburg."
-     ],
-     "why": "Ein Monatsplus bei den Industriekunden ist ein erstes gutes Zeichen, ersetzt aber keinen Trend; Investitionen in IT und Technik bleiben vorsichtig zu planen.",
-     "caveat": "Nur ein Monatswert, vorläufig.",
-     "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/335783/spree-neisse-elbe-elster-industrieumsatz-september-2026-investitionen-brandenburg-2024.html"
-    },
-    {
-     "tag": "Verkehr",
-     "date": "2026-12-08",
-     "hl": "Fahrplanwechsel am 13. Dezember: neue Direktzüge ab Elsterwerda-Biehla nach Dresden",
-     "facts": [
-      "Die S6 fährt zwischen Elsterwerda-Biehla und Dresden täglich stündlich und ersetzt die RB31; der RE13 wird mit ihr verknüpft.",
-      "Der RE4 verkehrt stündlich bis Falkenberg/Elster, wegen Bauarbeiten an der Lehrter Bahn zunächst mit Einschränkungen und Ersatzbussen."
-     ],
-     "why": "Für Termine bei Kunden im Süden des Kreises und in Richtung Dresden ändern sich Fahrzeiten und Verbindungen.",
-     "caveat": "Finsterwalde wird im Artikel nicht erwähnt.",
-     "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/335919/lausitz-fahrplanwechsel-13-dezember-2026-lauchhammer-dresden-re4-falkenberg-rb93-cottbusverkehr.html"
-    },
-    {
-     "tag": "Störung",
-     "date": "2026-12-09",
-     "hl": "Lkw beschädigt bei Marxdorf Masten mit Kommunikationsleitungen, B183 war gesperrt",
-     "facts": [
-      "Der Lkw kam am 8. Dezember wegen eines technischen Defekts von der B183 ab und beschädigte drei Masten; der Schaden liegt bei rund 3.000 Euro.",
-      "Die Straße war etwa fünf Stunden voll gesperrt."
-     ],
-     "why": "Beschädigte Leitungsmasten können Anschlüsse von Kunden in der Gegend stören; bei Störungsmeldungen aus Marxdorf und Umgebung ist das ein möglicher Grund.",
-     "caveat": "Ob es zu Ausfällen kam, steht nicht in der Meldung.",
-     "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/uebigau-wahrenbrueck/marxdorf/336096/vollsperrung-beschaedigte-masten-lkw-kommt-bei-marxdorf-von-b183-ab.html"
-    },
-    {
-     "tag": "Recht",
+     "tag": "Förderung",
      "date": "2026-12-10",
-     "hl": "Digitale Belegpflicht ab 2028: Bundestag setzt Abstimmung vom 11. Dezember ab",
+     "hl": "Digitale Belegpflicht: Papierbon soll laut Ausschuss möglich bleiben",
      "facts": [
-      "Der Regierungsentwurf will die Belegausgabe durch eine elektronische Bereitstellungspflicht ersetzen, etwa per QR-Code oder Link.",
-      "Der Bundesrat wollte Papierbelege weiter erlauben, die Regierung lehnte das ab; die Koalitionsfraktionen schlagen Wahlfreiheit vor.",
-      "Einen neuen Abstimmungstermin gibt es nicht, bis dahin gilt die bisherige Regelung."
+      "Der Finanzausschuss des Bundestags hat am 9. Dezember empfohlen, dass Betriebe ohne digitalen Beleg weiter Papier ausgeben dürfen.",
+      "Die Abstimmung im Bundestag am 11. Dezember wurde abgesetzt, ein neuer Termin steht nicht fest; der Bundesrat muss noch zustimmen.",
+      "Die 100.000-Euro-Grenze für Registrierkassenpflicht bleibt; Betriebe ganz ohne Barzahlung sollen ausgenommen werden."
      ],
-     "why": "Händler mit Kassensystemen sollten die Entwicklung beobachten; Beratungs- und Umrüstbedarf bei Kassen entsteht frühestens 2028.",
-     "caveat": "Gesetz noch nicht beschlossen, Inhalt kann sich ändern.",
+     "why": "Kassensystem-Kunden fragen nach Umrüstung; bis zum Beschluss gelten die bisherigen Regeln, Beratung sollte den Ausgang abwarten.",
      "src": "teltarif",
      "url": "https://www.teltarif.de/bundesrat-digital-kassenbon-pflicht-2028-kassensysteme/news/106311.html"
     }
@@ -112,45 +59,42 @@
    "items": [
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-09",
-     "hl": "Exchange-Lücke im Outlook im Web wird angegriffen, Patch fehlt noch",
+     "date": "2026-12-10",
+     "hl": "Windows: Notfall-Updates schließen aktiv ausgenutzte IIS-Lücke",
      "facts": [
-      "Eine kritische Lücke in Exchange (OWA) wird aktiv ausgenutzt: Ein präparierte Mail genügt, damit Angreifer Mails im Namen des Opfers lesen und senden können.",
-      "Einen Patch gibt es noch nicht; Microsoft bietet eine Schutzmaßnahme über den Emergency Mitigation Service oder das Tool EOMT an.",
-      "Zum Patchday kamen außerdem kritische Lücken in Windows OLE und SharePoint hinzu."
+      "Microsoft hat am 10. Dezember außerplanmäßige Updates für Windows 10, 11 und Server 2016 bis 2025 veröffentlicht.",
+      "Die Lücke CVE-2026-105519 betrifft den Webserver IIS, Microsoft meldet aktive Angriffe.",
+      "Die Lücke im .NET Framework (CVE-2026-142748) wird nur durch das Update vom 8. Dezember geschlossen."
      ],
-     "why": "Kunden mit eigenem Exchange-Server sollten sofort die Schutzmaßnahme einspielen und die Dezember-Updates für Windows und SharePoint zeitnah installieren.",
-     "caveat": "Die Schutzmaßnahme greift nicht im Internet-Explorer-Modus von Edge.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html"
+     "why": "Kunden mit eigenen Webservern oder ASP.NET-Anwendungen sollten beide Updates einspielen, zuerst auf aus dem Internet erreichbaren Servern.",
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/11/windows-out-of-band-updates-fuer-iis-schwachstelle-cve-2026-105519-10-12-2026/"
     },
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-09",
-     "hl": "Angriffe auf Palo-Alto-Firewalls mit SAML-Anmeldung beobachtet",
+     "date": "2026-12-10",
+     "hl": "F5 BIG-IP und Cisco-Mailgateway werden angegriffen, Updates liegen vor",
      "facts": [
-      "Betroffen ist PAN-OS, wenn ein SAML-Profil etwa für GlobalProtect oder die Verwaltung genutzt wird.",
-      "Angreifer können Abstürze und Neustarts auslösen sowie unerlaubte Anfragen an interne Dienste veranlassen.",
-      "Gepatchte Versionen liegen vor, weitere Hotfixes sind für den 16. Dezember angekündigt."
+      "F5 BIG-IP APM hat eine kritische Lücke (CVSS 9.8) mit Codeausführung ohne Anmeldung, F5 bestätigt Ausnutzung.",
+      "Beim Cisco Secure Email Gateway ist die Anti-Spam-Engine vor Version 3.13.3-118 betroffen; es gibt keine Umgehungslösung.",
+      "CISA hat die Lücken in ihren Katalog ausgenutzter Schwachstellen aufgenommen."
      ],
-     "why": "Bei Kunden mit Palo-Alto-Firewalls Patchstand prüfen; sonst Verwaltungszugang auf vertrauenswürdige Adressen beschränken.",
-     "caveat": "Verbreitung der Angriffe unbekannt; konkrete Versionsnummern stehen im Hersteller-Advisory.",
+     "why": "Betrifft vor allem größere Geschäftskunden mit eigener Mail- oder VPN-Infrastruktur; Version prüfen und Update einspielen.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/Jetzt-patchen-Attacken-auf-Firewalls-von-Palo-Alto-beobachtet-11555870.html"
+     "url": "https://www.heise.de/news/Luecken-in-F5-BIG-IP-Cisco-Secure-Email-NET-und-WhatsApp-attackiert-11555654.html"
     },
     {
-     "tag": "Störung",
-     "date": "2026-12-08",
-     "hl": "Cyberangriff auf Ionos trifft auch Strato und weitere Konzernteile",
+     "tag": "Sicherheitslücke",
+     "date": "2026-12-10",
+     "hl": "Ivanti ITSM und Traffic Manager: kritische Lücken, erster Angriffsversuch",
      "facts": [
-      "Angreifer erhielten Zugang zu Zugangs- und Konfigurationsdaten; Ionos schränkte Cloud-, Bare-Metal- und VPS-Funktionen ein.",
-      "Betroffen sind laut heise auch Strato, InterNetX und SchlundTech; bei manchen Kunden wurden DNS-Einträge verändert.",
-      "Der Angriff begann wohl Ende Oktober und wurde in der zweiten Novemberhälfte entdeckt."
+      "Die ITSM-Lücke CVE-2026-126124 hat die Höchstwertung 10 und erlaubt Codeausführung ohne Anmeldung.",
+      "On-Premises-Installationen müssen selbst gepatcht werden; der Traffic Manager ist ab Version 22.9R7 gefixt.",
+      "Ivanti kennt keine Angriffe, Forscher sahen aber einen Versuch gegen ein Lockvogelsystem."
      ],
-     "why": "Kunden mit Webhosting, Domains oder Cloud bei Ionos/Strato sollten Zugangsdaten ändern und DNS-Einträge prüfen.",
-     "caveat": "Ob Kundendaten abgeflossen sind, ist unklar; die Zahl von bis zu 169 Kubernetes-Clustern ist unbestätigt.",
+     "why": "Nur relevant, wenn Kunden diese Ivanti-Produkte selbst betreiben; dort Patchstand prüfen.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html"
+     "url": "https://www.heise.de/news/Sicherheitsupdates-Attacken-auf-Ivanti-ITSM-koennten-bevorstehen-11556066.html"
     }
    ]
   },
@@ -161,29 +105,40 @@
    "items": [
     {
      "tag": "Tarif",
-     "date": "2026-12-09",
-     "hl": "Vodafone startet Zusatzkarten mit Flatrate-Option, Handel ab 16. Dezember",
+     "date": "2026-12-10",
+     "hl": "Verbraucherzentrale verklagt 1&1 wegen Preiserhöhungen bei DSL und Glasfaser",
      "facts": [
-      "Die Zusatzkarten ersetzen für Neukunden die FamilyCards; eine Zusatzkarte Plus kostet 14,95 Euro, eine Kinderkarte ab 6 Jahren ist günstiger.",
-      "Mit Festnetzvertrag und Mobil S gibt es in der Aktion bis 27. Januar 2027 unbegrenztes Datenvolumen auf allen Karten bei 24 Monaten Laufzeit.",
-      "Bestehende FamilyCards und Red+ Karten bleiben kombinierbar, eine automatische Umstellung gibt es nicht."
+      "Die Sammelklage richtet sich gegen Erhöhungen 2023 (5 Euro) und 2026 (3 Euro monatlich) in laufenden Festnetzverträgen.",
+      "Der Beitritt zum Klageregister soll voraussichtlich ab Frühjahr 2027 kostenlos möglich sein.",
+      "1&1 hält die Erhöhungen für rechtmäßig."
      ],
-     "why": "Für Familien- und Mitarbeiterkarten bei Vodafone-Kunden ergibt sich ein neues Beratungsargument; Händler können die Karten ab 16. Dezember verkaufen.",
+     "why": "Kunden mit 1&1-Anschlüssen könnten nachfragen, ob sie sich anschließen sollen.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/vodafone-zusatzkarten-verfuegbarkeit-flatrate-unlimited/news/108097.html"
+     "url": "https://www.teltarif.de/1und1-sammelklage-vzbv/news/108412.html"
     },
     {
-     "tag": "Regulierung",
-     "date": "2026-11-23",
-     "hl": "Bundesnetzagentur: Konkurrenten sollen Leerrohre von Telekom-Glasfaser-Gemeinschaftsfirmen nutzen können",
+     "tag": "Netz",
+     "date": "2026-12-10",
+     "hl": "Staatliche Funkmasten: 105 gebaut, aber erst 17 in Betrieb",
      "facts": [
-      "Zwei Entscheidungsentwürfe betreffen GlasfaserPlus und Glasfaser NordWest; Stellungnahmen sind bis 23. Dezember möglich.",
-      "Vorgesehen sind quartalsweise Angaben zu freien Leerrohren und 2.000 Euro Vertragsstrafe je Trasse bei unberechtigter Ablehnung."
+      "Die Mobilfunkinfrastrukturgesellschaft hat ihr Jahresziel von 100 Masten erreicht.",
+      "32 Masten stehen kurz vor der Inbetriebnahme, 27 sind im Bau.",
+      "Der Bundesrechnungshof hatte die Förderung im September kritisiert."
      ],
-     "why": "Langfristig kann mehr Wettbewerb bei Glasfaseranschlüssen entstehen, auch für Angebote an Geschäftskunden.",
-     "caveat": "Entwürfe, noch nicht endgültig; Meldung ist älter als 48 Stunden.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/glasfaser-glasfaserplus-glasfasernordwest-leerrohre-bundesnetzagentur/news/108397.html"
+     "url": "https://www.teltarif.de/mobilfunk-netzausbau-mig-100-funkmaste/news/108421.html"
+    },
+    {
+     "tag": "Tarif",
+     "date": "2026-12-10",
+     "hl": "ja! mobil: 120 GB Zusatzdaten und halber Starterpreis bis 20. Dezember",
+     "facts": [
+      "Neukunden der drei Smart-Tarife im Telekom-Netz erhalten 12 Monate lang 10 GB extra.",
+      "Das Starterpaket kostet 4,98 statt 9,95 Euro."
+     ],
+     "why": "Discounter-Aktion, die Kunden im Laden als Vergleich nennen könnten.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/jamobil-telekom-prepaid-datenbonus-aktion/news/108414.html"
     }
    ]
   },
@@ -197,20 +152,7 @@
    "id": "ki",
    "title": "Künstliche Intelligenz",
    "dek": "Was für kleine Firmen zählt",
-   "items": [
-    {
-     "tag": "KI",
-     "date": "2026-12-09",
-     "hl": "Anthropic untersagt Claude, gängige Verschlüsselung zu knacken",
-     "facts": [
-      "Die Nutzungsregeln verbieten es ausdrücklich, mit Claude neue Methoden zum Brechen weit verbreiteter Kryptografie zu entwickeln.",
-      "Alltägliche Verschlüsselung in Anwendungen oder das Suchen von Fehlern in Kryptocode bleibt erlaubt."
-     ],
-     "caveat": "Für normale Firmenanwender ohne praktische Folgen.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html"
-    }
-   ]
+   "items": []
   },
   {
    "id": "btc",
@@ -220,24 +162,25 @@
     {
      "tag": "Bitcoin",
      "date": "2026-12-09",
-     "hl": "GameStop hat seine gesamte Bitcoin-Position verkauft",
+     "hl": "Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent, Bitcoin erholt sich nach Rückgang",
      "facts": [
-      "Laut Quartalsbericht hielt GameStop zum 31. Oktober keine Bitcoin mehr.",
-      "Rund 3.858 BTC wurden für etwa 328,7 Millionen US-Dollar verkauft; der Verlust liegt bei etwa 150 Millionen US-Dollar."
+      "Die US-Notenbank hob den Zins um 0,25 Punkte an und nannte die hohe Inflation als Grund.",
+      "Bitcoin fiel zunächst, lag später bei rund 50.500 US-Dollar."
      ],
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/gamestop-hat-bitcoin-verkauft"
+     "url": "https://www.blocktrainer.de/blog/federal-reserve-hebt-den-leitzins-an-und-prognostiziert-weitere-zinsanhebungen-wie-reagiert-bitcoin"
     },
     {
      "tag": "Bitcoin",
-     "date": "2026-12-08",
-     "hl": "Bitcoin-Entwickler legen ersten Entwurf für Kryptografie-Upgrade vor",
+     "date": "2026-12-10",
+     "hl": "US-Senatorin Lummis legt HOLD Act für Bitcoin-ETFs bei Netzwerkspaltung vor",
      "facts": [
-      "Der Entwurf sieht einen neuen Ausgabetyp mit der Kurve P-521 und der hashbasierten Signatur SHRINCS vor.",
-      "Bestehende Adresstypen werden nicht abgeschaltet; es ist noch kein formaler BIP."
+      "Der Entwurf verlangt, dass Fondsanbieter vorab Kriterien für die maßgebliche Kette offenlegen.",
+      "Abgespaltene Werte müssten mindestens 180 Tage gehalten werden.",
+      "Der Kongress endet am 3. Januar 2027; ohne Beschluss müsste der Entwurf neu eingebracht werden."
      ],
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/erster-konkreter-entwurf-fuer-ein-umfassendes-kryptografie-upgrade"
+     "url": "https://www.blocktrainer.de/blog/hold-act-us-senatorin-lummis-will-bitcoin-etf-anleger-bei-netzwerkspaltung-schuetzen"
     }
    ]
   }

@@ -1,23 +1,18 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Donnerstag, 10. Dezember 2026. 15 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Freitag, 11. Dezember 2026. 11 Meldungen.
 Stadt und Region.
-Kreistag beschließt Zentralklinikum bei Bad Liebenwerda, nicht in Finsterwalde.
-Dresdener Straße (L 62) nach Trinkwasserarbeiten wieder frei.
-Michael-Jackson-Tribute-Show heute Abend in der Kulturweberei.
+Landrat weist Kritik an Klinikstandort zurück: Jetzt geht es an die Umsetzung.
+Tourismuskonzept Elbe-Elster: über 40 Beteiligte beraten die Umsetzung.
 Für mein Geschäft.
-Industrie in Elbe-Elster setzt im September 100,6 Millionen Euro um.
-Fahrplanwechsel am 13. Dezember: neue Direktzüge ab Elsterwerda-Biehla nach Dresden.
-Lkw beschädigt bei Marxdorf Masten mit Kommunikationsleitungen, B183 war gesperrt.
-Digitale Belegpflicht ab 2028: Bundestag setzt Abstimmung vom 11. Dezember ab.
+Digitale Belegpflicht: Papierbon soll laut Ausschuss möglich bleiben.
 IT-Sicherheit und Störungen.
-Exchange-Lücke im Outlook im Web wird angegriffen, Patch fehlt noch.
-Angriffe auf Palo-Alto-Firewalls mit SAML-Anmeldung beobachtet.
-Cyberangriff auf Ionos trifft auch Strato und weitere Konzernteile.
+Windows: Notfall-Updates schließen aktiv ausgenutzte IIS-Lücke.
+F5 BIG-IP und Cisco-Mailgateway werden angegriffen, Updates liegen vor.
+Ivanti ITSM und Traffic Manager: kritische Lücken, erster Angriffsversuch.
 Mobilfunk und Netze.
-Vodafone startet Zusatzkarten mit Flatrate-Option, Handel ab 16. Dezember.
-Bundesnetzagentur: Konkurrenten sollen Leerrohre von Telekom-Glasfaser-Gemeinschaftsfirmen nutzen können.
-Künstliche Intelligenz.
-Anthropic untersagt Claude, gängige Verschlüsselung zu knacken.
+Verbraucherzentrale verklagt 1&1 wegen Preiserhöhungen bei DSL und Glasfaser.
+Staatliche Funkmasten: 105 gebaut, aber erst 17 in Betrieb.
+ja! mobil: 120 GB Zusatzdaten und halber Starterpreis bis 20. Dezember.
 Bitcoin.
-GameStop hat seine gesamte Bitcoin-Position verkauft.
-Bitcoin-Entwickler legen ersten Entwurf für Kryptografie-Upgrade vor.
+Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent, Bitcoin erholt sich nach Rückgang.
+US-Senatorin Lummis legt HOLD Act für Bitcoin-ETFs bei Netzwerkspaltung vor.
 Details stehen auf der Seite.
