@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "generated": "2026-12-11T05:45:00+01:00",
+ "date": "2026-12-12",
+ "generated": "2026-12-12T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
@@ -8,47 +8,49 @@
    "dek": "Was in Finsterwalde gerade passiert",
    "items": [
     {
-     "tag": "Stadtpolitik",
-     "date": "2026-12-10",
-     "hl": "Landrat weist Kritik an Klinikstandort zurück: Jetzt geht es an die Umsetzung",
-     "facts": [
-      "Der Landkreis hat am 10. Dezember eine Stellungnahme des Landrats zum Kreistagsbeschluss veröffentlicht.",
-      "Der Landrat verteidigt darin die Entscheidung für den Standort Bad Liebenwerda-Nord."
-     ],
-     "caveat": "Nur die Überschrift der Pressemitteilung war abrufbar, Details fehlen.",
-     "src": "Landkreis Elbe-Elster",
-     "url": "https://www.lkee.de/index.php?object=tx,2112.1&ModID=7&FID=2112.6254.1"
-    },
-    {
      "tag": "Kultur",
-     "date": "2026-12-10",
-     "hl": "Tourismuskonzept Elbe-Elster: über 40 Beteiligte beraten die Umsetzung",
+     "date": "2026-12-11",
+     "hl": "Singkreis Lausitz gibt heute Adventskonzert in der Kirche Plessa",
      "facts": [
-      "Mehr als 40 Akteure aus dem Tourismus kamen zusammen, um die Umsetzung des neuen Konzepts zu besprechen."
+      "Das Konzert beginnt am Samstag, 12. Dezember, um 16 Uhr.",
+      "Der Eintritt ist frei, der Chor bittet um eine Kollekte.",
+      "Auf dem Programm stehen Advents- und Weihnachtslieder aus verschiedenen Ländern und Epochen."
      ],
-     "caveat": "Nur die Überschrift war abrufbar.",
-     "src": "Landkreis Elbe-Elster",
-     "url": "https://www.lkee.de/index.php?object=tx,2112.1&ModID=7&FID=2112.6253.1"
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/336177/singkreis-lausitz-gibt-adventskonzert-in-der-kirche-plessa.html"
     }
    ]
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Aufträge, Kunden, Netze und Pflichten in der Region",
+   "dek": "Neue Kunden, Risiken, Netze und Aufträge",
    "items": [
     {
-     "tag": "Förderung",
-     "date": "2026-12-10",
-     "hl": "Digitale Belegpflicht: Papierbon soll laut Ausschuss möglich bleiben",
+     "tag": "Konjunktur",
+     "date": "2026-12-09",
+     "hl": "Baufirmen in Elbe-Elster setzen im September 29,4 Prozent mehr um",
      "facts": [
-      "Der Finanzausschuss des Bundestags hat am 9. Dezember empfohlen, dass Betriebe ohne digitalen Beleg weiter Papier ausgeben dürfen.",
-      "Die Abstimmung im Bundestag am 11. Dezember wurde abgesetzt, ein neuer Termin steht nicht fest; der Bundesrat muss noch zustimmen.",
-      "Die 100.000-Euro-Grenze für Registrierkassenpflicht bleibt; Betriebe ganz ohne Barzahlung sollen ausgenommen werden."
+      "Brandenburgs größere Baubetriebe erzielten im September 496,3 Millionen Euro Umsatz, 21,6 Prozent mehr als im Vorjahr.",
+      "Der Auftragseingang sank landesweit um 14,1 Prozent, im Wohnungsbau deutlich stärker.",
+      "Für Elbe-Elster nennt die Meldung ein Umsatzplus von 29,4 Prozent."
      ],
-     "why": "Kassensystem-Kunden fragen nach Umrüstung; bis zum Beschluss gelten die bisherigen Regeln, Beratung sollte den Ausgang abwarten.",
+     "why": "Gut gefüllte Bauunternehmen sind mögliche Kunden für Netzwerk, Telefonie und Kameratechnik auf Baustellen, der Auftragsrückgang mahnt aber zur Vorsicht bei Zahlungszielen.",
+     "caveat": "Umsatz bezieht sich auf Betriebe ab 20 Beschäftigten; die Zahlen sind Monatswerte.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/336037/brandenburger-baufirmen-setzen-im-september-216-prozent-mehr-um.html"
+    },
+    {
+     "tag": "Netz",
+     "date": "2026-12-11",
+     "hl": "o2 baut 5G in Senftenberg-Brieske aus, für Elbe-Elster meldet die Wochenübersicht nichts",
+     "facts": [
+      "Im Landkreis Oberspreewald-Lausitz ging ein neuer 5G-Sender auf 700 MHz in Brieske in Betrieb.",
+      "Telekom und Vodafone melden für Brandenburg in dieser Woche keinen Ausbau in der Region."
+     ],
+     "why": "Für Kunden in der Nachbarregion kann die bessere Versorgung ein Argument bei Mobilfunk-Beratung sein.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/bundesrat-digital-kassenbon-pflicht-2028-kassensysteme/news/106311.html"
+     "url": "https://www.teltarif.de/netzwoche-netzausbau-telekom-vodafone-o2-1und1/news/108486.html"
     }
    ]
   },
@@ -59,42 +61,57 @@
    "items": [
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-10",
-     "hl": "Windows: Notfall-Updates schließen aktiv ausgenutzte IIS-Lücke",
+     "date": "2026-12-11",
+     "hl": "Weitere IIS-Lücke wird angegriffen: Microsoft liefert Notfall-Update für alle Windows-Versionen",
      "facts": [
-      "Microsoft hat am 10. Dezember außerplanmäßige Updates für Windows 10, 11 und Server 2016 bis 2025 veröffentlicht.",
-      "Die Lücke CVE-2026-105519 betrifft den Webserver IIS, Microsoft meldet aktive Angriffe.",
-      "Die Lücke im .NET Framework (CVE-2026-142748) wird nur durch das Update vom 8. Dezember geschlossen."
+      "Die Lücke CVE-2026-105519 (CVSS 8.1) erlaubt Codeausführung aus der Ferne, wenn ASP.NET-Formularauthentifizierung genutzt wird.",
+      "Das Update liegt seit Donnerstagabend über Windows Update vor, für Windows 11 als KB5143579.",
+      "Die separate Lücke „NemesIIS“ wird durch das .NET-Update vom Patchday geschlossen."
      ],
-     "why": "Kunden mit eigenen Webservern oder ASP.NET-Anwendungen sollten beide Updates einspielen, zuerst auf aus dem Internet erreichbaren Servern.",
+     "why": "Kunden mit eigenen Webservern oder Webanwendungen auf IIS sollten sofort patchen und bei offen erreichbaren Servern die machineKeys erneuern.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Admin-Sonderschichten-Weitere-IIS-Luecke-mit-ungeplantem-Windows-Update-11557012.html"
+    },
+    {
+     "tag": "Sicherheitslücke",
+     "date": "2026-12-11",
+     "hl": "Samba schließt kritische Lücke, mit der sich Nutzer im SMB-Netz ausgeben lassen",
+     "facts": [
+      "Die Versionen 4.25.3, 4.24.10 und 4.23.14 beheben mehrere Lücken, die schwerste (CVE-2026-120972) hat CVSS 9.8.",
+      "Ein Angreifer kann damit eine bestehende SMB-Sitzung als anderer Nutzer weiterführen.",
+      "Weitere Lücken betreffen Samba AD und die SMB-Signierung."
+     ],
+     "why": "Viele NAS und Dateiserver kleiner Firmen nutzen Samba, daher bei Kunden Herstellerupdates prüfen und einspielen.",
+     "caveat": "Ob einzelne NAS-Hersteller bereits Updates anbieten, ist offen.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Sicherheitsreleases-Samba-Updates-stopfen-kritische-Sicherheitsluecke-11557639.html"
+    },
+    {
+     "tag": "Update",
+     "date": "2026-12-12",
+     "hl": "Dezember-Update KB5135566 stört Windows Hello auf verwalteten Windows-11-Geräten",
+     "facts": [
+      "Microsoft bestätigt Anmeldeprobleme mit Gesicht, Fingerabdruck und PIN.",
+      "Betroffen sind nach Microsoft nur Intune-verwaltete Geräte mit aktivierter ESS-Richtlinie.",
+      "Eine Lösung gibt es noch nicht."
+     ],
+     "why": "Kunden mit Intune sollten das Update zurückhalten oder Kennwort-Anmeldung als Ausweg bereithalten.",
+     "caveat": "Berichte über gelöschte Biometriedaten und Hardwareschlüssel-Ausfälle sind Nutzerangaben, nicht von Microsoft bestätigt.",
      "src": "Born's Tech and Windows World",
-     "url": "https://borncity.com/blog/2026/12/11/windows-out-of-band-updates-fuer-iis-schwachstelle-cve-2026-105519-10-12-2026/"
+     "url": "https://borncity.com/blog/2026/12/12/windows-microsoft-bestaetigt-windows-hello-probleme-nach-dez-2026-update/"
     },
     {
-     "tag": "Sicherheitslücke",
-     "date": "2026-12-10",
-     "hl": "F5 BIG-IP und Cisco-Mailgateway werden angegriffen, Updates liegen vor",
+     "tag": "Phishing",
+     "date": "2026-12-11",
+     "hl": "Gefälschte Rentenbescheid-Mails mit konkretem Eurobetrag sind im Umlauf",
      "facts": [
-      "F5 BIG-IP APM hat eine kritische Lücke (CVSS 9.8) mit Codeausführung ohne Anmeldung, F5 bestätigt Ausnutzung.",
-      "Beim Cisco Secure Email Gateway ist die Anti-Spam-Engine vor Version 3.13.3-118 betroffen; es gibt keine Umgehungslösung.",
-      "CISA hat die Lücken in ihren Katalog ausgenutzter Schwachstellen aufgenommen."
+      "Die Mail nennt eine angebliche Rentenneuberechnung und fordert zum Klick auf „Rentenbescheid öffnen“ auf.",
+      "Die Rentenversicherung fragt laut Bericht nie per E-Mail nach persönlichen Daten.",
+      "Kriminelle ahmen den Stil inzwischen mit KI nach."
      ],
-     "why": "Betrifft vor allem größere Geschäftskunden mit eigener Mail- oder VPN-Infrastruktur; Version prüfen und Update einspielen.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Luecken-in-F5-BIG-IP-Cisco-Secure-Email-NET-und-WhatsApp-attackiert-11555654.html"
-    },
-    {
-     "tag": "Sicherheitslücke",
-     "date": "2026-12-10",
-     "hl": "Ivanti ITSM und Traffic Manager: kritische Lücken, erster Angriffsversuch",
-     "facts": [
-      "Die ITSM-Lücke CVE-2026-126124 hat die Höchstwertung 10 und erlaubt Codeausführung ohne Anmeldung.",
-      "On-Premises-Installationen müssen selbst gepatcht werden; der Traffic Manager ist ab Version 22.9R7 gefixt.",
-      "Ivanti kennt keine Angriffe, Forscher sahen aber einen Versuch gegen ein Lockvogelsystem."
-     ],
-     "why": "Nur relevant, wenn Kunden diese Ivanti-Produkte selbst betreiben; dort Patchstand prüfen.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Sicherheitsupdates-Attacken-auf-Ivanti-ITSM-koennten-bevorstehen-11556066.html"
+     "why": "Kunden und Mitarbeiter sollten solche Mails nicht öffnen; bei eingegebenen Daten sofort Passwörter ändern und Bank informieren.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/rentenversicherung-rentenbescheid-phishing-betrug/news/108484.html"
     }
    ]
   },
@@ -104,41 +121,18 @@
    "dek": "Tarife, Netze, Regeln",
    "items": [
     {
-     "tag": "Tarif",
-     "date": "2026-12-10",
-     "hl": "Verbraucherzentrale verklagt 1&1 wegen Preiserhöhungen bei DSL und Glasfaser",
+     "tag": "Regulierung",
+     "date": "2026-12-11",
+     "hl": "EU-Ausschuss stützt freie Routerwahl, verbindlich ist sie noch nicht",
      "facts": [
-      "Die Sammelklage richtet sich gegen Erhöhungen 2023 (5 Euro) und 2026 (3 Euro monatlich) in laufenden Festnetzverträgen.",
-      "Der Beitritt zum Klageregister soll voraussichtlich ab Frühjahr 2027 kostenlos möglich sein.",
-      "1&1 hält die Erhöhungen für rechtmäßig."
+      "Der Binnenmarktausschuss will den Netzabschlusspunkt an der passiven Dose festlegen, damit Kunden ihr Modem frei wählen.",
+      "Die Festlegung steht nur in einem Erwägungsgrund und schafft keine verbindliche Pflicht.",
+      "Als Nächstes berät der Industrieausschuss, danach folgen Parlament und Rat."
      ],
-     "why": "Kunden mit 1&1-Anschlüssen könnten nachfragen, ob sie sich anschließen sollen.",
+     "why": "Bei Glasfaser-Beratung ist offen, ob Kunden künftig eigene Geräte wie FRITZ!Box nutzen dürfen.",
+     "caveat": "Noch keine endgültige Entscheidung.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/1und1-sammelklage-vzbv/news/108412.html"
-    },
-    {
-     "tag": "Netz",
-     "date": "2026-12-10",
-     "hl": "Staatliche Funkmasten: 105 gebaut, aber erst 17 in Betrieb",
-     "facts": [
-      "Die Mobilfunkinfrastrukturgesellschaft hat ihr Jahresziel von 100 Masten erreicht.",
-      "32 Masten stehen kurz vor der Inbetriebnahme, 27 sind im Bau.",
-      "Der Bundesrechnungshof hatte die Förderung im September kritisiert."
-     ],
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/mobilfunk-netzausbau-mig-100-funkmaste/news/108421.html"
-    },
-    {
-     "tag": "Tarif",
-     "date": "2026-12-10",
-     "hl": "ja! mobil: 120 GB Zusatzdaten und halber Starterpreis bis 20. Dezember",
-     "facts": [
-      "Neukunden der drei Smart-Tarife im Telekom-Netz erhalten 12 Monate lang 10 GB extra.",
-      "Das Starterpaket kostet 4,98 statt 9,95 Euro."
-     ],
-     "why": "Discounter-Aktion, die Kunden im Laden als Vergleich nennen könnten.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/jamobil-telekom-prepaid-datenbonus-aktion/news/108414.html"
+     "url": "https://www.teltarif.de/routerfreiheit-eu-routerzwang-glasfaser/news/108480.html"
     }
    ]
   },
@@ -161,26 +155,27 @@
    "items": [
     {
      "tag": "Bitcoin",
-     "date": "2026-12-09",
-     "hl": "Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent, Bitcoin erholt sich nach Rückgang",
+     "date": "2026-12-11",
+     "hl": "Ledger bestätigt Lücke bei Taproot-Adressen, erste Nutzer verloren Bitcoin",
      "facts": [
-      "Die US-Notenbank hob den Zins um 0,25 Punkte an und nannte die hohe Inflation als Grund.",
-      "Bitcoin fiel zunächst, lag später bei rund 50.500 US-Dollar."
+      "Angreifer können unter bestimmten Bedingungen private Schlüssel von Taproot-Adressen aus öffentlichen Signaturen rekonstruieren.",
+      "Betroffen sind laut Ledger Konten, von denen mit einer Bitcoin-App vor Version 2.6.0 gesendet wurde.",
+      "Empfohlen werden Update auf 2.6.0 oder neuer und das Verschieben der Guthaben auf neue Adressen."
      ],
+     "caveat": "Ledger hatte den Code schon im Oktober still geändert, eine öffentliche Warnung kam erst jetzt.",
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/federal-reserve-hebt-den-leitzins-an-und-prognostiziert-weitere-zinsanhebungen-wie-reagiert-bitcoin"
+     "url": "https://www.blocktrainer.de/blog/sicherheitsluecke-bei-ledger-bitcoin-nutzer-mit-taproot-adressen-sollten-handeln"
     },
     {
      "tag": "Bitcoin",
-     "date": "2026-12-10",
-     "hl": "US-Senatorin Lummis legt HOLD Act für Bitcoin-ETFs bei Netzwerkspaltung vor",
+     "date": "2026-12-09",
+     "hl": "Bitcoin-Entwickler behalten bewährte Kryptografie im Upgrade-Entwurf",
      "facts": [
-      "Der Entwurf verlangt, dass Fondsanbieter vorab Kriterien für die maßgebliche Kette offenlegen.",
-      "Abgespaltene Werte müssten mindestens 180 Tage gehalten werden.",
-      "Der Kongress endet am 3. Januar 2027; ohne Beschluss müsste der Entwurf neu eingebracht werden."
+      "Nach Kritik überarbeiteten die Entwickler ihren Entwurf zum Kryptografie-Upgrade.",
+      "Die etablierte Kurve secp256k1 bleibt als Option erhalten."
      ],
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/hold-act-us-senatorin-lummis-will-bitcoin-etf-anleger-bei-netzwerkspaltung-schuetzen"
+     "url": "https://www.blocktrainer.de/blog/bitcoin-entwickler-reagieren-auf-kritik-bewaehrte-kryptografie-bleibt-teil-des-upgrade-plans"
     }
    ]
   }

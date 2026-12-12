@@ -1,18 +1,17 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Freitag, 11. Dezember 2026. 11 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Samstag, 12. Dezember 2026. 10 Meldungen.
 Stadt und Region.
-Landrat weist Kritik an Klinikstandort zurück: Jetzt geht es an die Umsetzung.
-Tourismuskonzept Elbe-Elster: über 40 Beteiligte beraten die Umsetzung.
+Singkreis Lausitz gibt heute Adventskonzert in der Kirche Plessa.
 Für mein Geschäft.
-Digitale Belegpflicht: Papierbon soll laut Ausschuss möglich bleiben.
+Baufirmen in Elbe-Elster setzen im September 29,4 Prozent mehr um.
+o2 baut 5G in Senftenberg-Brieske aus, für Elbe-Elster meldet die Wochenübersicht nichts.
 IT-Sicherheit und Störungen.
-Windows: Notfall-Updates schließen aktiv ausgenutzte IIS-Lücke.
-F5 BIG-IP und Cisco-Mailgateway werden angegriffen, Updates liegen vor.
-Ivanti ITSM und Traffic Manager: kritische Lücken, erster Angriffsversuch.
+Weitere IIS-Lücke wird angegriffen: Microsoft liefert Notfall-Update für alle Windows-Versionen.
+Samba schließt kritische Lücke, mit der sich Nutzer im SMB-Netz ausgeben lassen.
+Dezember-Update KB5135566 stört Windows Hello auf verwalteten Windows-11-Geräten.
+Gefälschte Rentenbescheid-Mails mit konkretem Eurobetrag sind im Umlauf.
 Mobilfunk und Netze.
-Verbraucherzentrale verklagt 1&1 wegen Preiserhöhungen bei DSL und Glasfaser.
-Staatliche Funkmasten: 105 gebaut, aber erst 17 in Betrieb.
-ja! mobil: 120 GB Zusatzdaten und halber Starterpreis bis 20. Dezember.
+EU-Ausschuss stützt freie Routerwahl, verbindlich ist sie noch nicht.
 Bitcoin.
-Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent, Bitcoin erholt sich nach Rückgang.
-US-Senatorin Lummis legt HOLD Act für Bitcoin-ETFs bei Netzwerkspaltung vor.
+Ledger bestätigt Lücke bei Taproot-Adressen, erste Nutzer verloren Bitcoin.
+Bitcoin-Entwickler behalten bewährte Kryptografie im Upgrade-Entwurf.
 Details stehen auf der Seite.

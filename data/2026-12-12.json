@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T05:40:00+01:00",
+ "sections": [
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": [
+   {"tag": "Kultur", "date": "2026-12-11", "hl": "Singkreis Lausitz gibt heute Adventskonzert in der Kirche Plessa",
+    "facts": ["Das Konzert beginnt am Samstag, 12. Dezember, um 16 Uhr.", "Der Eintritt ist frei, der Chor bittet um eine Kollekte.", "Auf dem Programm stehen Advents- und Weihnachtslieder aus verschiedenen Ländern und Epochen."],
+    "src": "Niederlausitz aktuell", "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/336177/singkreis-lausitz-gibt-adventskonzert-in-der-kirche-plessa.html"}
+  ]},
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Neue Kunden, Risiken, Netze und Aufträge", "items": [
+   {"tag": "Konjunktur", "date": "2026-12-09", "hl": "Baufirmen in Elbe-Elster setzen im September 29,4 Prozent mehr um",
+    "facts": ["Brandenburgs größere Baubetriebe erzielten im September 496,3 Millionen Euro Umsatz, 21,6 Prozent mehr als im Vorjahr.", "Der Auftragseingang sank landesweit um 14,1 Prozent, im Wohnungsbau deutlich stärker.", "Für Elbe-Elster nennt die Meldung ein Umsatzplus von 29,4 Prozent."],
+    "why": "Gut gefüllte Bauunternehmen sind mögliche Kunden für Netzwerk, Telefonie und Kameratechnik auf Baustellen, der Auftragsrückgang mahnt aber zur Vorsicht bei Zahlungszielen.",
+    "caveat": "Umsatz bezieht sich auf Betriebe ab 20 Beschäftigten; die Zahlen sind Monatswerte.",
+    "src": "Niederlausitz aktuell", "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/336037/brandenburger-baufirmen-setzen-im-september-216-prozent-mehr-um.html"},
+   {"tag": "Netz", "date": "2026-12-11", "hl": "o2 baut 5G in Senftenberg-Brieske aus, für Elbe-Elster meldet die Wochenübersicht nichts",
+    "facts": ["Im Landkreis Oberspreewald-Lausitz ging ein neuer 5G-Sender auf 700 MHz in Brieske in Betrieb.", "Telekom und Vodafone melden für Brandenburg in dieser Woche keinen Ausbau in der Region."],
+    "why": "Für Kunden in der Nachbarregion kann die bessere Versorgung ein Argument bei Mobilfunk-Beratung sein.",
+    "src": "teltarif", "url": "https://www.teltarif.de/netzwoche-netzausbau-telekom-vodafone-o2-1und1/news/108486.html"}
+  ]},
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": [
+   {"tag": "Sicherheitslücke", "date": "2026-12-11", "hl": "Weitere IIS-Lücke wird angegriffen: Microsoft liefert Notfall-Update für alle Windows-Versionen",
+    "facts": ["Die Lücke CVE-2026-105519 (CVSS 8.1) erlaubt Codeausführung aus der Ferne, wenn ASP.NET-Formularauthentifizierung genutzt wird.", "Das Update liegt seit Donnerstagabend über Windows Update vor, für Windows 11 als KB5143579.", "Die separate Lücke „NemesIIS“ wird durch das .NET-Update vom Patchday geschlossen."],
+    "why": "Kunden mit eigenen Webservern oder Webanwendungen auf IIS sollten sofort patchen und bei offen erreichbaren Servern die machineKeys erneuern.",
+    "src": "heise online", "url": "https://www.heise.de/news/Admin-Sonderschichten-Weitere-IIS-Luecke-mit-ungeplantem-Windows-Update-11557012.html"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-11", "hl": "Samba schließt kritische Lücke, mit der sich Nutzer im SMB-Netz ausgeben lassen",
+    "facts": ["Die Versionen 4.25.3, 4.24.10 und 4.23.14 beheben mehrere Lücken, die schwerste (CVE-2026-120972) hat CVSS 9.8.", "Ein Angreifer kann damit eine bestehende SMB-Sitzung als anderer Nutzer weiterführen.", "Weitere Lücken betreffen Samba AD und die SMB-Signierung."],
+    "why": "Viele NAS und Dateiserver kleiner Firmen nutzen Samba, daher bei Kunden Herstellerupdates prüfen und einspielen.",
+    "caveat": "Ob einzelne NAS-Hersteller bereits Updates anbieten, ist offen.",
+    "src": "heise online", "url": "https://www.heise.de/news/Sicherheitsreleases-Samba-Updates-stopfen-kritische-Sicherheitsluecke-11557639.html"},
+   {"tag": "Update", "date": "2026-12-12", "hl": "Dezember-Update KB5135566 stört Windows Hello auf verwalteten Windows-11-Geräten",
+    "facts": ["Microsoft bestätigt Anmeldeprobleme mit Gesicht, Fingerabdruck und PIN.", "Betroffen sind nach Microsoft nur Intune-verwaltete Geräte mit aktivierter ESS-Richtlinie.", "Eine Lösung gibt es noch nicht."],
+    "why": "Kunden mit Intune sollten das Update zurückhalten oder Kennwort-Anmeldung als Ausweg bereithalten.",
+    "caveat": "Berichte über gelöschte Biometriedaten und Hardwareschlüssel-Ausfälle sind Nutzerangaben, nicht von Microsoft bestätigt.",
+    "src": "Born's Tech and Windows World", "url": "https://borncity.com/blog/2026/12/12/windows-microsoft-bestaetigt-windows-hello-probleme-nach-dez-2026-update/"},
+   {"tag": "Phishing", "date": "2026-12-11", "hl": "Gefälschte Rentenbescheid-Mails mit konkretem Eurobetrag sind im Umlauf",
+    "facts": ["Die Mail nennt eine angebliche Rentenneuberechnung und fordert zum Klick auf „Rentenbescheid öffnen“ auf.", "Die Rentenversicherung fragt laut Bericht nie per E-Mail nach persönlichen Daten.", "Kriminelle ahmen den Stil inzwischen mit KI nach."],
+    "why": "Kunden und Mitarbeiter sollten solche Mails nicht öffnen; bei eingegebenen Daten sofort Passwörter ändern und Bank informieren.",
+    "src": "teltarif", "url": "https://www.teltarif.de/rentenversicherung-rentenbescheid-phishing-betrug/news/108484.html"}
+  ]},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": [
+   {"tag": "Regulierung", "date": "2026-12-11", "hl": "EU-Ausschuss stützt freie Routerwahl, verbindlich ist sie noch nicht",
+    "facts": ["Der Binnenmarktausschuss will den Netzabschlusspunkt an der passiven Dose festlegen, damit Kunden ihr Modem frei wählen.", "Die Festlegung steht nur in einem Erwägungsgrund und schafft keine verbindliche Pflicht.", "Als Nächstes berät der Industrieausschuss, danach folgen Parlament und Rat."],
+    "why": "Bei Glasfaser-Beratung ist offen, ob Kunden künftig eigene Geräte wie FRITZ!Box nutzen dürfen.",
+    "caveat": "Noch keine endgültige Entscheidung.",
+    "src": "teltarif", "url": "https://www.teltarif.de/routerfreiheit-eu-routerzwang-glasfaser/news/108480.html"}
+  ]},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": []},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": []},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": [
+   {"tag": "Bitcoin", "date": "2026-12-11", "hl": "Ledger bestätigt Lücke bei Taproot-Adressen, erste Nutzer verloren Bitcoin",
+    "facts": ["Angreifer können unter bestimmten Bedingungen private Schlüssel von Taproot-Adressen aus öffentlichen Signaturen rekonstruieren.", "Betroffen sind laut Ledger Konten, von denen mit einer Bitcoin-App vor Version 2.6.0 gesendet wurde.", "Empfohlen werden Update auf 2.6.0 oder neuer und das Verschieben der Guthaben auf neue Adressen."],
+    "caveat": "Ledger hatte den Code schon im Oktober still geändert, eine öffentliche Warnung kam erst jetzt.",
+    "src": "Blocktrainer", "url": "https://www.blocktrainer.de/blog/sicherheitsluecke-bei-ledger-bitcoin-nutzer-mit-taproot-adressen-sollten-handeln"},
+   {"tag": "Bitcoin", "date": "2026-12-09", "hl": "Bitcoin-Entwickler behalten bewährte Kryptografie im Upgrade-Entwurf",
+    "facts": ["Nach Kritik überarbeiteten die Entwickler ihren Entwurf zum Kryptografie-Upgrade.", "Die etablierte Kurve secp256k1 bleibt als Option erhalten."],
+    "src": "Blocktrainer", "url": "https://www.blocktrainer.de/blog/bitcoin-entwickler-reagieren-auf-kritik-bewaehrte-kryptografie-bleibt-teil-des-upgrade-plans"}
+  ]}
+ ]
+}
