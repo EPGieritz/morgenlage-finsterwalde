@@ -1,17 +1,12 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Samstag, 12. Dezember 2026. 10 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Sonntag, 13. Dezember 2026. 6 Meldungen.
 Stadt und Region.
-Singkreis Lausitz gibt heute Adventskonzert in der Kirche Plessa.
-Für mein Geschäft.
-Baufirmen in Elbe-Elster setzen im September 29,4 Prozent mehr um.
-o2 baut 5G in Senftenberg-Brieske aus, für Elbe-Elster meldet die Wochenübersicht nichts.
+Sound City kehrt im Juli 2027 nach 30 Jahren nach Finsterwalde zurück.
 IT-Sicherheit und Störungen.
-Weitere IIS-Lücke wird angegriffen: Microsoft liefert Notfall-Update für alle Windows-Versionen.
-Samba schließt kritische Lücke, mit der sich Nutzer im SMB-Netz ausgeben lassen.
-Dezember-Update KB5135566 stört Windows Hello auf verwalteten Windows-11-Geräten.
-Gefälschte Rentenbescheid-Mails mit konkretem Eurobetrag sind im Umlauf.
-Mobilfunk und Netze.
-EU-Ausschuss stützt freie Routerwahl, verbindlich ist sie noch nicht.
+FortiManager, Palo-Alto-Firewalls und TeamCity werden angegriffen, Updates liegen vor.
+Windows-11-Dezember-Updates scheitern teils mit Fehler 0x800f081f.
+Datenabfluss beim Zahlungsdienstleister Apexx trifft Ryanair-Kunden.
+Unterhaltungselektronik.
+Sky und RTL steigen laut Bericht bei Formel-1-Rechten ab 2028 aus.
 Bitcoin.
-Ledger bestätigt Lücke bei Taproot-Adressen, erste Nutzer verloren Bitcoin.
-Bitcoin-Entwickler behalten bewährte Kryptografie im Upgrade-Entwurf.
+Bitcoin-Entwickler diskutieren drei Upgrade-Vorschläge gegen Kryptografie-Risiken.
 Details stehen auf der Seite.
