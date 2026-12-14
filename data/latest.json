@@ -1,31 +1,32 @@
 {
- "date": "2026-12-13",
- "generated": "2026-12-13T05:40:00+01:00",
+ "date": "2026-12-14",
+ "generated": "2026-12-14T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
    "title": "Stadt und Region",
    "dek": "Was in Finsterwalde gerade passiert",
-   "items": [
-    {
-     "tag": "Kultur",
-     "date": "2026-12-12",
-     "hl": "Sound City kehrt im Juli 2027 nach 30 Jahren nach Finsterwalde zurück",
-     "facts": [
-      "Das Jugendmusik- und Kunstfestival findet vom 2. bis 4. Juli 2027 statt, der Eintritt ist frei.",
-      "Über 2.000 junge Künstlerinnen und Künstler der Musik- und Kunstschulen des Landes treten auf sieben Bühnen auf.",
-      "Spielorte sind unter anderem Marktplatz, Kulturweberei und Schlosspark."
-     ],
-     "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/336293/sound-city-2027-bringt-ueber-2-000-junge-kuenstler-nach-finsterwalde.html"
-    }
-   ]
+   "items": []
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Aus der Region für das Geschäft",
-   "items": []
+   "dek": "Kunden, Risiken, Aufträge in der Region",
+   "items": [
+    {
+     "tag": "Polizei",
+     "date": "2026-12-13",
+     "hl": "Einbrüche in mehrere Firmen im Gewerbegebiet Massen",
+     "facts": [
+      "Unbekannte sind in mehrere Firmen im Gewerbegebiet Massen eingedrungen und haben Räume durchsucht; die Polizei wurde am Samstag gerufen.",
+      "Was gestohlen wurde und wie hoch der Schaden ist, steht noch nicht fest. Die Polizeidirektion Süd ermittelt."
+     ],
+     "why": "Betroffene Firmen sind mögliche Kunden für Videoüberwachung und Alarmtechnik; Bestandskunden im Gewerbegebiet können proaktiv angesprochen werden.",
+     "caveat": "Die genaue Zahl der Firmen nennt die Meldung nicht.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/336341/einbrecher-durchsuchen-mehrere-firmen-im-gewerbegebiet-massen.html"
+    }
+   ]
   },
   {
    "id": "it",
@@ -33,45 +34,30 @@
    "dek": "Was Ihre Kunden betreffen kann",
    "items": [
     {
-     "tag": "Sicherheitslücke",
-     "date": "2026-12-11",
-     "hl": "FortiManager, Palo-Alto-Firewalls und TeamCity werden angegriffen, Updates liegen vor",
-     "facts": [
-      "Bei FortiManager und FortiAnalyzer (CVE-2026-147577, CVSS 9.8) genügen manipulierte HTTP/HTTPS-Anfragen für Codeausführung ohne Anmeldung; behoben in 8.0.3 und 7.6.9.",
-      "Bei PAN-OS gibt es Angriffsversuche über gefälschte SAML-Antworten; betroffen sind nur Geräte mit aktivem SAML-Profil.",
-      "TeamCity On-Premises (CVE-2026-136858) wird auf Honeypots angegriffen; Fixes sind verfügbar."
-     ],
-     "why": "Kunden mit Fortinet- oder Palo-Alto-Firewalls sollten auf den Patchstand geprüft werden, bis dahin Verwaltungszugang auf vertrauenswürdige Adressen beschränken.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Sicherheitsluecken-in-FortiManager-IIS-PAN-OS-und-TeamCity-attackiert-11557204.html"
-    },
-    {
      "tag": "Update",
      "date": "2026-12-12",
-     "hl": "Windows-11-Dezember-Updates scheitern teils mit Fehler 0x800f081f",
+     "hl": "Microsoft schiebt ungeplantes Windows-11-Update KB5143899 nach",
      "facts": [
-      "Die Installation bricht nach dem Download ab, teils bei 99 Prozent; betroffen sind Windows 11 24H2, 25H2 und 26H2.",
-      "Hinweise deuten auf Rechner mit installierten Oktober-Vorschau-Updates; einen Fix gibt es laut heise noch nicht.",
-      "Zusätzlich hat Microsoft außerplanmäßig KB5143899 gegen einen Bluetooth-Freisprech-Fehler veröffentlicht."
+      "Das Update vom Freitagabend behebt ein Bluetooth-Problem: Anrufe über Apps mit Freisprechprofil, etwa Smartphone Link, scheiterten bei manchen Geräten.",
+      "Daneben bleibt ein Fehler der Dezember-Sicherheitsupdates offen: Die Installation kann mit 0x800f081f scheitern, vermutlich auf Systemen mit den Oktober-Vorschauupdates. Eine Lösung gibt es noch nicht."
      ],
-     "why": "Bei Kunden ohne erfolgreiche Dezember-Updates bleiben auch die Sicherheitslücken offen; Patchstand der verwalteten Rechner prüfen.",
-     "caveat": "Ursache laut heise noch nicht bestätigt.",
+     "why": "Kunden mit Headsets oder Handy-Kopplung am Arbeitsplatz können das Update einspielen; bei gescheiterten Patchday-Updates lieber abwarten als wiederholt neu starten.",
+     "caveat": "",
      "src": "heise online",
      "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html"
     },
     {
      "tag": "Phishing",
      "date": "2026-12-12",
-     "hl": "Datenabfluss beim Zahlungsdienstleister Apexx trifft Ryanair-Kunden",
+     "hl": "Manipulierte Papierrechnungen mit geänderter IBAN im Umlauf",
      "facts": [
-      "Betroffen sind laut Bericht etwa 500.000 Ryanair-Kunden und rund 75.000 Datensätze von Jet2; Namen, Kontaktdaten und Buchungsnummern wurden abgegriffen.",
-      "Ausweisdaten und Kartendaten von Ryanair-Kunden waren laut Ryanair nicht betroffen.",
-      "Mit echten Reisedaten lassen sich Betrugsnachrichten glaubwürdiger gestalten."
+      "Betrüger fangen Rechnungen per Post ab und ändern die Kontoverbindung.",
+      "Gewarnt wird vor Rechnungen mit abweichender IBAN."
      ],
-     "why": "Kunden, die Flugreisen buchen, auf täuschend echte Mails und Anrufe hinweisen.",
-     "caveat": "Ob die Daten schon im Netz kursieren, ist unklar; Apexx hat sich noch nicht öffentlich geäußert.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Kundendaten-von-Ryanair-und-anderen-Airlines-entwendet-11558540.html"
+     "why": "Kunden sollten Änderungen der Bankverbindung telefonisch beim Absender prüfen; das gilt auch für die eigenen Rechnungen an Geschäftskunden.",
+     "caveat": "Nach der Wochenübersicht von teltarif zusammengefasst; Details im Artikel.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/rechnung-manipuliert-falsche-iban-betrug/news/108494.html"
     }
    ]
   },
@@ -88,17 +74,16 @@
    "items": [
     {
      "tag": "Empfang",
-     "date": "2026-12-12",
-     "hl": "Sky und RTL steigen laut Bericht bei Formel-1-Rechten ab 2028 aus",
+     "date": "2026-12-11",
+     "hl": "Sky nimmt Paramount+ aus neuen Angeboten für Neukunden",
      "facts": [
-      "Nach einem Bericht der Bild verzichten Sky und RTL auf Gebote für die Rechte ab der Saison 2028.",
-      "Als mögliche Bieter werden Amazon, Apple, DAZN und Paramount+ genannt.",
-      "2027 ändert sich nichts: Sky zeigt alle Rennen, RTL bis zu acht."
+      "Seit 10. Dezember enthalten neue Sky-Angebote Paramount+ nicht mehr.",
+      "Bestandskunden mit Sky Cinema behalten es vorerst; mittelfristig könnten auch sie betroffen sein."
      ],
-     "why": "Kunden könnten ab 2028 nach neuen Abos und Streaming-Geräten fragen.",
-     "caveat": "Es ist noch keine Entscheidung gefallen; Quelle ist ein Medienbericht.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/formel-1-sky-rtl-tv-rechte-streaming/news/108502.html"
+     "why": "Kunden mit Sky-Paketen fragen im Laden evtl. nach Alternativen oder einem separaten Abo.",
+     "caveat": "",
+     "src": "DIGITAL FERNSEHEN",
+     "url": "https://www.digitalfernsehen.de/news/inhalte/fernsehen/dieser-streamingdienst-ist-in-neuen-sky-angeboten-nicht-mehr-inklusive-1192937/"
     }
    ]
   },
@@ -112,20 +97,7 @@
    "id": "btc",
    "title": "Bitcoin",
    "dek": "Nachrichten von Blocktrainer",
-   "items": [
-    {
-     "tag": "Bitcoin",
-     "date": "2026-12-12",
-     "hl": "Bitcoin-Entwickler diskutieren drei Upgrade-Vorschläge gegen Kryptografie-Risiken",
-     "facts": [
-      "Berichte über Schwächen bei elliptischen Kurven betreffen laut Blocktrainer die Kurve P-256; für Bitcoins Kurve secp256k1 gibt es keine öffentliche Bestätigung.",
-      "Drei konkurrierende Vorschläge basieren auf dem Hash-Verfahren SHRINCS und einem neuen Ausgabetyp P2MR.",
-      "Die Signaturen wären deutlich größer, die Community ist über das Tempo uneins."
-     ],
-     "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/wie-gefaehrdet-ist-bitcoin-wirklich-neue-erkenntnisse-und-mehrere-konkrete-upgrade-vorschlaege"
-    }
-   ]
+   "items": []
   }
  ]
 }

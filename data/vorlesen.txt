@@ -1,12 +1,9 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Sonntag, 13. Dezember 2026. 6 Meldungen.
-Stadt und Region.
-Sound City kehrt im Juli 2027 nach 30 Jahren nach Finsterwalde zurück.
+Guten Morgen. Die Morgenlage für Finsterwalde, Montag, 14. Dezember 2026. 4 Meldungen.
+Für mein Geschäft.
+Einbrüche in mehrere Firmen im Gewerbegebiet Massen.
 IT-Sicherheit und Störungen.
-FortiManager, Palo-Alto-Firewalls und TeamCity werden angegriffen, Updates liegen vor.
-Windows-11-Dezember-Updates scheitern teils mit Fehler 0x800f081f.
-Datenabfluss beim Zahlungsdienstleister Apexx trifft Ryanair-Kunden.
+Microsoft schiebt ungeplantes Windows-11-Update KB5143899 nach.
+Manipulierte Papierrechnungen mit geänderter IBAN im Umlauf.
 Unterhaltungselektronik.
-Sky und RTL steigen laut Bericht bei Formel-1-Rechten ab 2028 aus.
-Bitcoin.
-Bitcoin-Entwickler diskutieren drei Upgrade-Vorschläge gegen Kryptografie-Risiken.
+Sky nimmt Paramount+ aus neuen Angeboten für Neukunden.
 Details stehen auf der Seite.

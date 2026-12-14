@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-14T05:40:00+01:00",
+ "sections": [
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": []},
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Kunden, Risiken, Aufträge in der Region", "items": [
+   {"tag": "Polizei", "date": "2026-12-13",
+    "hl": "Einbrüche in mehrere Firmen im Gewerbegebiet Massen",
+    "facts": ["Unbekannte sind in mehrere Firmen im Gewerbegebiet Massen eingedrungen und haben Räume durchsucht; die Polizei wurde am Samstag gerufen.", "Was gestohlen wurde und wie hoch der Schaden ist, steht noch nicht fest. Die Polizeidirektion Süd ermittelt."],
+    "why": "Betroffene Firmen sind mögliche Kunden für Videoüberwachung und Alarmtechnik; Bestandskunden im Gewerbegebiet können proaktiv angesprochen werden.",
+    "caveat": "Die genaue Zahl der Firmen nennt die Meldung nicht.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/336341/einbrecher-durchsuchen-mehrere-firmen-im-gewerbegebiet-massen.html"}
+  ]},
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": [
+   {"tag": "Update", "date": "2026-12-12",
+    "hl": "Microsoft schiebt ungeplantes Windows-11-Update KB5143899 nach",
+    "facts": ["Das Update vom Freitagabend behebt ein Bluetooth-Problem: Anrufe über Apps mit Freisprechprofil, etwa Smartphone Link, scheiterten bei manchen Geräten.", "Daneben bleibt ein Fehler der Dezember-Sicherheitsupdates offen: Die Installation kann mit 0x800f081f scheitern, vermutlich auf Systemen mit den Oktober-Vorschauupdates. Eine Lösung gibt es noch nicht."],
+    "why": "Kunden mit Headsets oder Handy-Kopplung am Arbeitsplatz können das Update einspielen; bei gescheiterten Patchday-Updates lieber abwarten als wiederholt neu starten.",
+    "caveat": "",
+    "src": "heise online",
+    "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html"},
+   {"tag": "Phishing", "date": "2026-12-12",
+    "hl": "Manipulierte Papierrechnungen mit geänderter IBAN im Umlauf",
+    "facts": ["Betrüger fangen Rechnungen per Post ab und ändern die Kontoverbindung.", "Gewarnt wird vor Rechnungen mit abweichender IBAN."],
+    "why": "Kunden sollten Änderungen der Bankverbindung telefonisch beim Absender prüfen; das gilt auch für die eigenen Rechnungen an Geschäftskunden.",
+    "caveat": "Nach der Wochenübersicht von teltarif zusammengefasst; Details im Artikel.",
+    "src": "teltarif",
+    "url": "https://www.teltarif.de/rechnung-manipuliert-falsche-iban-betrug/news/108494.html"}
+  ]},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": []},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": [
+   {"tag": "Empfang", "date": "2026-12-11",
+    "hl": "Sky nimmt Paramount+ aus neuen Angeboten für Neukunden",
+    "facts": ["Seit 10. Dezember enthalten neue Sky-Angebote Paramount+ nicht mehr.", "Bestandskunden mit Sky Cinema behalten es vorerst; mittelfristig könnten auch sie betroffen sein."],
+    "why": "Kunden mit Sky-Paketen fragen im Laden evtl. nach Alternativen oder einem separaten Abo.",
+    "caveat": "",
+    "src": "DIGITAL FERNSEHEN",
+    "url": "https://www.digitalfernsehen.de/news/inhalte/fernsehen/dieser-streamingdienst-ist-in-neuen-sky-angeboten-nicht-mehr-inklusive-1192937/"}
+  ]},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": []},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": []}
+ ]
+}
