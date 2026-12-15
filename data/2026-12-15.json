@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-15T05:40:00+01:00",
+ "sections": [
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": [
+   {"tag": "Gesundheit", "date": "2026-12-14", "hl": "Klinikum und Praxen in Elbe-Elster wollen Notfallversorgung enger abstimmen",
+    "facts": ["Rund 90 Fachleute aus Klinikum, MVZ und Praxen trafen sich auf Einladung des Elbe-Elster Klinikums.", "Anlass sind geänderte gesetzliche Vorgaben für Krankenhäuser und Praxen.", "Das Treffen soll der Auftakt zu regelmäßigen Runden zwischen Klinik und niedergelassenen Ärzten sein."],
+    "src": "Niederlausitz aktuell", "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/336504/notfallversorgung-elbe-elster-klinikum-praxen-ruecken-zusammen.html"},
+   {"tag": "Tourismus", "date": "2026-12-14", "hl": "Tourismus bringt Elbe-Elster 89,4 Millionen Euro Bruttoumsatz",
+    "facts": ["Die Zahl gilt für 2025 und stammt aus einer Analyse des Instituts dwif.", "Die Wertschöpfung beziffert der Landkreis auf rund 45,7 Millionen Euro.", "Vorgestellt wurde sie am 8. Dezember beim Auftakt zur Umsetzung des neuen Tourismuskonzepts in Herzberg."],
+    "src": "Niederlausitz aktuell", "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/336401/tourismus-bringt-dem-landkreis-elbe-elster-894-millionen-euro-umsatz.html"},
+   {"tag": "Kultur", "date": "2026-12-14", "hl": "Tarzan-Musical gastiert am 8. Januar in der Kulturweberei Finsterwalde",
+    "facts": ["Theater Liberi spielt am Freitag, 8. Januar 2027, um 16 Uhr.", "Karten kosten im Vorverkauf 29 oder 31 Euro, Kinder bis 14 Jahre zahlen 2 Euro weniger.", "Zwei Tage später folgt eine Vorstellung in der Stadthalle Cottbus."],
+    "src": "Niederlausitz aktuell", "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/cottbus/334380/cottbus-finsterwalde-tarzan-musical-theater-liberi-januar-2027.html"}
+  ]},
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Kunden, Netze, Aufträge in der Region", "items": [
+   {"tag": "Konjunktur", "date": "2026-12-14", "hl": "Arbeitsstunde kostet Arbeitgeber in Brandenburg 5,2 Prozent mehr als im Vorjahr",
+    "facts": ["2025 lagen die Arbeitskosten bei 38,27 Euro je Stunde, der Bundesschnitt bei 44,87 Euro.", "Seit 2020 stiegen sie in Brandenburg um 28 Prozent, bundesweit um 23,3 Prozent.", "Quelle der Zahlen ist das Amt für Statistik Berlin-Brandenburg."],
+    "why": "Steigende Personalkosten erhöhen bei Geschäftskunden den Druck auf Investitionen, Automatisierung und IT-Dienstleistungen werden dadurch eher zum Sparthema.",
+    "src": "Niederlausitz aktuell", "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/brandenburg/336406/arbeitsstunde-kostet-arbeitgeber-in-brandenburg-3827-euro.html"}
+  ]},
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": [
+   {"tag": "Störung", "date": "2026-12-14", "hl": "Microsoft-365-Apps melden fehlende Lizenz, Microsoft nennt Fehler auf Serverseite",
+    "facts": ["Word und Excel, teils auch andere Apps, zeigen Lizenzhinweise oder verlangen eine neue Anmeldung; betroffen sind verschiedene Business- und E3-Lizenzen.", "Laut Microsoft-Meldung stammt der Fehler aus einem serverseitigen Update; ein Fix wurde geprüft.", "Oft hilft die erneute Anmeldung nur mit der E-Mail-Adresse."],
+    "why": "Kunden mit Microsoft 365 können heute früh Anrufe wegen „nicht lizenziert“ auslösen; erst neu anmelden, nicht Lizenzen neu kaufen oder Office neu installieren.",
+    "caveat": "Ursache und Ende der Störung waren bei Veröffentlichung noch nicht abschließend bestätigt.",
+    "src": "Born's Tech and Windows World", "url": "https://borncity.com/blog/2026/12/14/microsoft-365-verliert-die-aktivierung/"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-14", "hl": "SolarWinds Web Help Desk: drei kritische Schadcode-Lücken, Updates liegen vor",
+    "facts": ["Insgesamt wurden vier Schwachstellen gemeldet, drei davon sind kritisch.", "Sicherheitsupdates stehen bereit."],
+    "why": "Betreiben Kunden oder Dienstleister dieses Ticketsystem, sollte das Update zeitnah eingespielt und der Zugriff aus dem Internet geprüft werden.",
+    "caveat": "Die heise-Artikelseite war nur über die Übersicht lesbar, Details zu Versionen und CVE-Nummern fehlen hier.",
+    "src": "heise online", "url": "https://www.heise.de/news/Kritische-Schadcodeluecken-bedrohen-SolarWinds-Web-Help-Desk-11559229.html"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-14", "hl": "WordPress-Plug-in Popup Maker verteilt über kompromittierten Hinweis-Feed eine Backdoor",
+    "facts": ["Das Plug-in hat über 600.000 Installationen.", "Angreifer missbrauchten den Hinweis-Feed des Plug-ins, um Schadcode zu verteilen."],
+    "why": "Kunden mit WordPress-Webseiten sollten prüfen, ob das Plug-in läuft, und es bei Verdacht prüfen und bereinigen lassen.",
+    "caveat": "Details zu betroffenen Versionen standen in der Übersicht nicht; bitte die heise-Meldung lesen.",
+    "src": "heise online", "url": "https://www.heise.de/news/WordPress-Plug-in-Popup-Maker-Hinweis-Feed-kompromittiert-Backdoor-verteilt-11559091.html"},
+   {"tag": "Störung", "date": "2026-12-13", "hl": "Azure-Storage-Störung in mehreren Regionen am Wochenende behoben",
+    "facts": ["Probleme bei Azure Storage trafen verschiedene Regionen; ein Cyberangriff steckte nicht dahinter.", "Laut Update war der Fehler am 14. Dezember behoben, dafür gab es zeitweise Störungen bei Meta."],
+    "why": "Cloud-Dienste von Kunden, die auf Azure laufen, können am Wochenende ausgefallen sein; bei Rückfragen auf die Störung verweisen.",
+    "src": "Born's Tech and Windows World", "url": "https://borncity.com/blog/2026/12/13/azure-storage-probleme-in-verschiedenen-regionen-13-12-2026/"}
+  ]},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": [
+   {"tag": "Netz", "date": "2026-12-14", "hl": "Telekom startet KI-Assistent für Telefonate, bis Ende Juni 2027 kostenlos",
+    "facts": ["Start ist der 15. Dezember; der Dienst übersetzt Gespräche live in 17 Sprachen und fasst sie zusammen.", "Er läuft im Netz und braucht kein besonderes Smartphone, nur einen MagentaMobil-Vertrag mit LTE oder 5G.", "Der Preis nach der Gratisphase stand im gelesenen Teil nicht."],
+    "why": "Interessant für Kunden mit internationalen Kontakten; Beratungsfrage ist vor allem der Datenschutz bei Gesprächen mit Geschäftspartnern.",
+    "src": "teltarif.de", "url": "https://www.teltarif.de/magenta-ai-assistant-telekom-ki-telefonieren-live-uebersetzung/news/108522.html"},
+   {"tag": "Tarif", "date": "2026-12-14", "hl": "Vodafone Mobil XL Unlimited kostet nach der Black Week 55,95 statt 34,95 Euro",
+    "facts": ["Der Regelpreis von 79,95 Euro bleibt, der Neukundenrabatt sinkt auf 24 Euro statt 45 Euro monatlich.", "Über 24 Monate sind es 1.342,80 statt 838,80 Euro, Black-Week-Kunden behalten ihren Preis.", "Der Danke-Deal mit drei Unlimited-Karten für 49,85 Euro setzt einen Vodafone-Festnetzanschluss voraus."],
+    "why": "Kunden, die auf das Black-Week-Angebot gewartet haben, brauchen jetzt eine neue Preisrechnung.",
+    "src": "teltarif.de", "url": "https://www.teltarif.de/vodafone-unlimited-flatrate-preise/news/108532.html"},
+   {"tag": "Tarif", "date": "2026-12-14", "hl": "Discounter crash wechselt ins Telekom-Netz, ab 9,99 Euro monatlich kündbar",
+    "facts": ["Drei 5G-Tarife mit 20, 60 und 100 GB kosten 9,99, 14,99 und 19,99 Euro.", "Die Geschwindigkeit ist auf 50 Mbit/s begrenzt, der Vertrag ist monatlich kündbar.", "waipu.tv Comfort ist während der Laufzeit enthalten."],
+    "why": "Günstige Konkurrenz im Telekom-Netz, mit der preisbewusste Kunden Angebote vergleichen werden.",
+    "src": "teltarif.de", "url": "https://www.teltarif.de/telekom-crash-waipu-allnet-flat/news/108558.html"},
+   {"tag": "Tarif", "date": "2026-12-14", "hl": "Simsalasim sperrt Tarife bei dauerhafter Nutzung als WLAN-Router-Ersatz",
+    "facts": ["Der neue Anbieter bewirbt Unlimited im o2-Netz für 10 Euro im Monat.", "Der Tarif darf nicht als Festnetzersatz genutzt werden; Tethering bleibt erlaubt.", "KI-Agenten sollen auffällige Nutzung erkennen; was die Sperre genau bedeutet, ist offen."],
+    "why": "Als Ersatz für einen Internetanschluss ist so ein Tarif für Kunden ungeeignet.",
+    "caveat": "Der Anbieter ist laut Bericht noch nicht gestartet; die Sanktionen sind unklar.",
+    "src": "teltarif.de", "url": "https://www.teltarif.de/simsalasim-festnetzersatz-verbot-ki-tarif/news/108551.html"}
+  ]},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": []},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": [
+   {"tag": "KI", "date": "2026-12-14", "hl": "ChatGPT wird standardmäßig zum Agentensystem, Arbeitsmodus entfällt",
+    "facts": ["OpenAI führt die Agentenfunktionen in normale Chats zusammen.", "Bei komplexen Aufgaben schaltet ChatGPT auf höhere Denkstufen.", "ChatGPT und Codex teilen sich künftig ein Token-Budget."],
+    "why": "Kunden, die ChatGPT im Betrieb nutzen, stellen Fragen zu Kosten und Datenschutz, wenn die KI selbstständig Aufgaben ausführt.",
+    "src": "The Decoder", "url": "https://the-decoder.de/openai-schafft-work-ab-chatgpt-wird-standardmaessig-zum-voll-agenten-system/"},
+   {"tag": "KI", "date": "2026-12-14", "hl": "Google startet Gemini-Agenten in vier Ländern, Gemini 4 Live weltweit",
+    "facts": ["Der neue Agent erledigt Aufgaben im Hintergrund und greift auf Google-Apps zu.", "Er startet zunächst in vier Ländern, Gemini 4 Live wird weltweit ausgerollt."],
+    "caveat": "Ob Deutschland zu den vier Startländern gehört, stand in der gelesenen Übersicht nicht.",
+    "src": "The Decoder", "url": "https://the-decoder.de/google-startet-neuen-gemini-agenten-und-ruestet-gemini-live-weltweit-mit-gemini-4-live-auf/"}
+  ]},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": [
+   {"tag": "Bitcoin", "date": "2026-12-14", "hl": "Bitcoin-Netzwerk verursacht weniger Emissionen als Ende 2019 trotz zehnfacher Hashrate",
+    "facts": ["Blocktrainer verweist auf einen veränderten Energiemix beim Mining."],
+    "src": "Blocktrainer", "url": "https://www.blocktrainer.de/blog/weniger-emissionen-beim-bitcoin-mining-als-ende-2019-trotz-zehnfacher-hashrate"},
+   {"tag": "Bitcoin", "date": "2026-12-14", "hl": "Steuerkolumne prüft, wie viel Wallet-Einblick das Finanzamt verlangen darf",
+    "facts": ["Es geht um den xpub einer Wallet und die Auskunftspflichten gegenüber dem Finanzamt.", "Die Kolumne erläutert auch Grenzen dieser Pflichten."],
+    "src": "Blocktrainer", "url": "https://www.blocktrainer.de/blog/public-key-xpub-co-wie-viel-wallet-einblick-das-finanzamt-verlangen-darf"}
+  ]}
+ ]
+}

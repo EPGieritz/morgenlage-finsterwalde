@@ -1,9 +1,24 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Montag, 14. Dezember 2026. 4 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Dienstag, 15. Dezember 2026. 16 Meldungen.
+Stadt und Region.
+Klinikum und Praxen in Elbe-Elster wollen Notfallversorgung enger abstimmen.
+Tourismus bringt Elbe-Elster 89,4 Millionen Euro Bruttoumsatz.
+Tarzan-Musical gastiert am 8. Januar in der Kulturweberei Finsterwalde.
 Für mein Geschäft.
-Einbrüche in mehrere Firmen im Gewerbegebiet Massen.
+Arbeitsstunde kostet Arbeitgeber in Brandenburg 5,2 Prozent mehr als im Vorjahr.
 IT-Sicherheit und Störungen.
-Microsoft schiebt ungeplantes Windows-11-Update KB5143899 nach.
-Manipulierte Papierrechnungen mit geänderter IBAN im Umlauf.
-Unterhaltungselektronik.
-Sky nimmt Paramount+ aus neuen Angeboten für Neukunden.
+Microsoft-365-Apps melden fehlende Lizenz, Microsoft nennt Fehler auf Serverseite.
+SolarWinds Web Help Desk: drei kritische Schadcode-Lücken, Updates liegen vor.
+WordPress-Plug-in Popup Maker verteilt über kompromittierten Hinweis-Feed eine Backdoor.
+Azure-Storage-Störung in mehreren Regionen am Wochenende behoben.
+Mobilfunk und Netze.
+Telekom startet KI-Assistent für Telefonate, bis Ende Juni 2027 kostenlos.
+Vodafone Mobil XL Unlimited kostet nach der Black Week 55,95 statt 34,95 Euro.
+Discounter crash wechselt ins Telekom-Netz, ab 9,99 Euro monatlich kündbar.
+Simsalasim sperrt Tarife bei dauerhafter Nutzung als WLAN-Router-Ersatz.
+Künstliche Intelligenz.
+ChatGPT wird standardmäßig zum Agentensystem, Arbeitsmodus entfällt.
+Google startet Gemini-Agenten in vier Ländern, Gemini 4 Live weltweit.
+Bitcoin.
+Bitcoin-Netzwerk verursacht weniger Emissionen als Ende 2019 trotz zehnfacher Hashrate.
+Steuerkolumne prüft, wie viel Wallet-Einblick das Finanzamt verlangen darf.
 Details stehen auf der Seite.
