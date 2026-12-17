@@ -1,21 +1,21 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Mittwoch, 16. Dezember 2026. 12 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Donnerstag, 17. Dezember 2026. 12 Meldungen.
 Stadt und Region.
-Kulturweberei zeigt am 18. Dezember „Moving Shadows“.
-Kreistag wählt Bad Liebenwerda-Nord als Standort für ein zentrales Krankenhaus.
+Brennendes Windrad bei Bad Liebenwerda wird abgesperrt.
 Für mein Geschäft.
-Amazon zahlt 15.000 Euro für Dorfteich in Lindthal, Anlass ist das AWS-Rechenzentrum.
+Land fördert neue MINT-Kita in Herzberg mit 8,8 Millionen Euro.
 IT-Sicherheit und Störungen.
-NemesIIS-Lücke in ASP.NET wird massenhaft angegriffen, Wurm und Ransomware im Umlauf.
-Exchange-Online-Lücke ließ Phishing-Mails als über 100 Marken durchgehen.
-Behörden legen Ransomware-Gruppe Akira lahm, 300 Server abgeschaltet.
+Cisco-Firewalls ASA und FTD: kritische Lücke im VPN-Server mit CVSS 10.
+Windows-11-Update KB5132061 bremst Rechner ohne TPM 2.0 aus.
+Möbelhändler Roller meldet Zugriff auf Kundendaten im Onlineshop.
+Microsoft verlängert Support für klassisches Outlook von 2029 auf mindestens 2035.
 Mobilfunk und Netze.
-freenet bietet Unlimited L im o2-Netz dauerhaft für 24,99 Euro, monatlich kündbar.
-HappySIM streicht Anschlusspreis, 100 GB im o2-Netz ab unter 10 Euro.
+Bundesnetzagentur will 5G-Frequenzen von 2019 nicht neu versteigern.
+o2 meldet 2026 mehr als 1.300 neue Mobilfunkstandorte.
 Unterhaltungselektronik.
-Drei neue Free-TV-HD-Sender starten am 1. Januar auf Astra 19,2° Ost.
-Union und SPD einigen sich auf Investitionspflicht von 8 Prozent für Streamingdienste.
+SAT.2 sendet auf Astra 19,2° Ost ein Promo-Programm, Regelstart am 14. Februar 2027.
 Künstliche Intelligenz.
-Gemini steuert den Mac im Hintergrund, in Deutschland bislang nicht vorgesehen.
+Studie: ChatGPT und Claude nutzen Daten weiter, die vergessen werden sollten.
 Bitcoin.
-Blocktrainer fragt, ob Bitcoin den historischen Bärenmarkt meistert.
+Niederlande beschließen Steuer auf unrealisierte Krypto-Gewinne ab 2029.
+Kabinett beschließt Krypto-Steuerreform nicht mehr in diesem Jahr.
 Details stehen auf der Seite.

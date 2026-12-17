@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "generated": "2026-12-16T05:40:00+01:00",
+ "date": "2026-12-17",
+ "generated": "2026-12-17T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
@@ -8,48 +8,37 @@
    "dek": "Was in Finsterwalde gerade passiert",
    "items": [
     {
-     "tag": "Termin",
-     "date": "2026-12-16",
-     "hl": "Kulturweberei zeigt am 18. Dezember „Moving Shadows“",
+     "tag": "Verkehr",
+     "date": "2026-12-15",
+     "hl": "Brennendes Windrad bei Bad Liebenwerda wird abgesperrt",
      "facts": [
-      "Die Veranstaltung beginnt am Freitag um 20 Uhr in der Kulturweberei Finsterwalde.",
-      "Am Marktplatz gibt es am 17. Dezember ab 16 Uhr einen Glühweinstand, betrieben mit einem Feuerwehrverein."
+      "Von dem brennenden Windrad fielen Teile herab.",
+      "Der Bereich um die Anlage wurde abgesperrt."
      ],
-     "src": "Stadt Finsterwalde",
-     "url": "https://www.finsterwalde.de"
-    },
-    {
-     "tag": "Gesundheit",
-     "date": "2026-12-08",
-     "hl": "Kreistag wählt Bad Liebenwerda-Nord als Standort für ein zentrales Krankenhaus",
-     "facts": [
-      "Der Kreistag hat sich laut Landkreis am 8. Dezember für den Standort entschieden.",
-      "Wegen des angespannten Haushalts sei weitere Konsolidierung nötig.",
-      "Der Landrat hat am 10. Dezember Kritik am Vorgehen zurückgewiesen und die Aufarbeitung der Vorgänge am Klinikum angekündigt."
-     ],
-     "caveat": "Ältere Hintergrundmeldung, in dieser Ausgabe wegen der Debatte um die Versorgung im Landkreis.",
-     "src": "Landkreis Elbe-Elster",
-     "url": "https://www.lkee.de/index.php?object=tx,2112.1&ModID=7&FID=2112.6250.1"
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/bad-liebenwerda/336607/teile-fielen-herab-brennendes-windrad-bei-bad-liebenwerda-abgesperrt.html",
+     "caveat": "Nur die Kurzfassung der Übersichtsseite gelesen; Ursache und Dauer der Sperrung unbekannt."
     }
    ]
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Neue Kunden, Risiken, Netze",
+   "dek": "Kunden, Netze, Aufträge",
    "items": [
     {
-     "tag": "Ansiedlung",
-     "date": "2026-12-15",
-     "hl": "Amazon zahlt 15.000 Euro für Dorfteich in Lindthal, Anlass ist das AWS-Rechenzentrum",
+     "tag": "Förderung",
+     "date": "2026-12-16",
+     "hl": "Land fördert neue MINT-Kita in Herzberg mit 8,8 Millionen Euro",
      "facts": [
-      "Amazon finanziert die Renaturierung des Dorfteichs im Massener Ortsteil Lindthal, ein symbolischer Scheck ging an Heimatverein und Feuerwehr.",
-      "Der Anlass ist das Rechenzentrum, das AWS im Gewerbe- und Industriepark Massen baut.",
-      "Geplant ist außerdem ein MINT-Bildungsangebot für Schulen des Amtes Kleine Elster."
+      "Die Kita für 120 Kinder soll Experimentierräume und IT-Ausstattung bekommen.",
+      "Die Förderung stammt aus dem Lausitz-Strukturstärkungsbudget des Landes.",
+      "Hintergrund ist der erwartete Zuzug durch den Ausbau des Bundeswehr-Standorts Schönewalde/Holzdorf."
      ],
-     "why": "Das Projekt bleibt in der Region präsent; ein MINT-Angebot für Schulen könnte später Berührungspunkte zu Schul-IT und Technik ergeben.",
      "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/massen/336609/us-riese-amazon-finanziert-renaturierung-des-dorfteichs-in-lindthal.html"
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/herzberg/336730/millionenfoerderung-fuer-neue-kita-mit-120-plaetzen-in-herzberg.html",
+     "why": "Die Stadt Herzberg als Bauherr kann später Bedarf an Netzwerk-, IT- und Sicherheitstechnik haben; der Zuzug stärkt die Nachfrage nach Anschlüssen im Süden des Kreises.",
+     "caveat": "Ob und wann IT-Leistungen ausgeschrieben werden, steht nicht in der Meldung."
     }
    ]
   },
@@ -60,42 +49,57 @@
    "items": [
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-15",
-     "hl": "NemesIIS-Lücke in ASP.NET wird massenhaft angegriffen, Wurm und Ransomware im Umlauf",
+     "date": "2026-12-16",
+     "hl": "Cisco-Firewalls ASA und FTD: kritische Lücke im VPN-Server mit CVSS 10",
      "facts": [
-      "Die Lücke betrifft ASP.NET-Anwendungen auf .NET Framework 3.5 bis 4.8.1 und erlaubt Codeausführung ohne Anmeldung; Microsoft hat Updates veröffentlicht.",
-      "Laut Sophos wurden zwischen 8. und 13. Dezember über 1.600 Server bei mehr als 1.200 Kunden angegriffen, teils mit Erpressungssoftware, die SQL-Datenbanken und Backups verschlüsselt.",
-      "Sophos weist darauf hin, dass nach dem Update auch ein Neustart nötig ist."
+      "Betroffen ist der VPN-Webserver von Cisco Secure Firewall ASA und Threat Defense.",
+      "Ein Angreifer ohne Anmeldung könnte aus der Ferne Code ausführen.",
+      "Details stehen im Cisco-Advisory cisco-sa-asaftd-vpn-rce-r4rHZ4QV."
      ],
-     "why": "Kunden mit eigenem IIS- oder Webserver (Warenwirtschaft, Kundenportale) sollten Updates samt Neustart einspielen und die Server auf Befall prüfen lassen.",
-     "caveat": "Zu Opferzahlen und Urheberschaft gibt es unterschiedliche Angaben verschiedener Sicherheitsfirmen.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Microsoft-Luecke-Angreifer-dringen-bei-Atomforschern-und-NASA-ein-11560763.html"
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/16/sicherheits-news-zum-16-12-2026-roller-amex-etc/",
+     "why": "Kunden mit Cisco-Firewalls und VPN-Zugängen sollten Advisory und Patchstand prüfen, bei Bedarf Updates einspielen.",
+     "caveat": "Ob die Lücke bereits ausgenutzt wird und ob ein Patch vorliegt, geht aus der Quelle nicht hervor."
     },
     {
-     "tag": "Phishing",
-     "date": "2026-12-15",
-     "hl": "Exchange-Online-Lücke ließ Phishing-Mails als über 100 Marken durchgehen",
+     "tag": "Update",
+     "date": "2026-12-16",
+     "hl": "Windows-11-Update KB5132061 bremst Rechner ohne TPM 2.0 aus",
      "facts": [
-      "Die Kampagne „SoftSeal“ lief seit Oktober; die gefälschten Mails bestanden SPF-, DMARC- und ARC-Prüfungen.",
-      "Betroffen waren Domains, deren SPF-Eintrag den Microsoft-Dienst enthält. Microsoft hat die Lücke Anfang Dezember geschlossen.",
-      "Empfohlen werden DKIM-Signatur und ein DMARC-Eintrag für jede eigene Domain."
+      "Betroffen sind Windows 11 24H2, 25H2 und 26H2, vor allem virtuelle Desktops.",
+      "Symptome: hohe CPU-Last, langsame Anmeldung, Fehler 0x80090010 oder 0x80090030.",
+      "Abhilfe: TPM 2.0 aktivieren oder die Known-Issue-Rollback-Richtlinie KB5132057 setzen. Microsoft untersucht noch."
      ],
-     "why": "Kunden sollten DKIM und DMARC ihrer Domains prüfen lassen; das ist eine konkrete Beratungsleistung.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Angreifer-faelschten-ueber-100-Marken-durch-Exchange-Online-Spoofing-Luecke-11561019.html"
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/16/windows-11-24h2-26h2-tpm-performance-probleme-durch-nov-2026-update/",
+     "why": "Kunden mit virtuellen Desktops oder älteren Rechnern ohne TPM melden womöglich träge Systeme; Abhilfe per Richtlinie ist bekannt."
     },
     {
-     "tag": "Sicherheitslücke",
-     "date": "2026-12-15",
-     "hl": "Behörden legen Ransomware-Gruppe Akira lahm, 300 Server abgeschaltet",
+     "tag": "Datenleck",
+     "date": "2026-12-16",
+     "hl": "Möbelhändler Roller meldet Zugriff auf Kundendaten im Onlineshop",
      "facts": [
-      "Behörden aus 13 Ländern schalteten am 9. Dezember 300 Server und Domains ab, 750 weitere wurden für Ermittlungen kopiert.",
-      "Akira soll seit 2023 rund 355 Millionen Euro erpresst haben, bekannt sind 12.000 betroffene Unternehmen."
+      "Betroffen sind Namen, Adressen, Bestellhistorie, Kundennummern, E-Mail-Adressen und Telefonnummern.",
+      "Zahlungsdaten sind laut Roller nicht betroffen; die Lücke im Shop sei geschlossen.",
+      "Der Autor hält die Daten für Phishing ausreichend."
      ],
-     "why": "Kein Grund zur Entwarnung: Backups und Updates bleiben nötig, andere Gruppen sind weiter aktiv.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html"
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/16/sicherheits-news-zum-16-12-2026-roller-amex-etc/",
+     "why": "Kunden, die bei Roller bestellt haben, können gezielte Phishing-Mails bekommen; ein kurzer Hinweis an Geschäftskunden kann helfen.",
+     "caveat": "Angaben stammen vom Unternehmen; Ursache unbekannt."
+    },
+    {
+     "tag": "Support",
+     "date": "2026-12-17",
+     "hl": "Microsoft verlängert Support für klassisches Outlook von 2029 auf mindestens 2035",
+     "facts": [
+      "Die Frist wird an Exchange Server SE angeglichen.",
+      "Klassisches und neues Outlook bleiben parallel unterstützt.",
+      "Ab Januar 2027 kommt ein Button, der das neue Outlook startet, ohne das klassische zu beenden."
+     ],
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/17/mc1594989-outlook-classic-wird-bis-2035-unterstuetzt/",
+     "why": "Kunden mit Outlook Classic müssen vorerst nicht wechseln; das entlastet die Planung bei Arbeitsplatz-Migrationen."
     }
    ]
   },
@@ -105,26 +109,30 @@
    "dek": "Tarife, Netze, Regeln",
    "items": [
     {
-     "tag": "Tarif",
-     "date": "2026-12-15",
-     "hl": "freenet bietet Unlimited L im o2-Netz dauerhaft für 24,99 Euro, monatlich kündbar",
+     "tag": "Regulierung",
+     "date": "2026-12-16",
+     "hl": "Bundesnetzagentur will 5G-Frequenzen von 2019 nicht neu versteigern",
      "facts": [
-      "Unbegrenzte Daten mit 5G bis 300 MBit/s, ohne Anschlusspreis; der Preis gilt auch ab dem 25. Monat.",
-      "Vertragsbeginn ist bis 31. Dezember 2026 möglich, bestellbar nur über eine Aktionsseite."
+      "Nach den Gerichtsurteilen schlägt die Behörde vor, Preise und Zuteilung beizubehalten und Versorgungsauflagen anzupassen.",
+      "Netzbetreiber sollen mit Diensteanbietern verhandeln und 1&1 auf Anfrage National Roaming anbieten.",
+      "Stellungnahmen bis 29. Januar 2027, Anhörung am 7. Januar, Entscheidung im Mai 2027 angestrebt."
      ],
-     "why": "Kunden werden mit solchen Angeboten vergleichen; relevant für die Beratung zu Wechsel und Rufnummernmitnahme.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/freenet-unlimited-monatlich-ohne-anschlusspreis/news/108591.html"
+     "src": "teltarif.de",
+     "url": "https://www.teltarif.de/bundesnetzagentur-gerichtsurteil-5g-versteigerung-neubescheidung-rechtsstreit/news/108633.html",
+     "why": "Bessere Vorleistungskonditionen für Diensteanbieter könnten mittelfristig die Tarifvielfalt beeinflussen.",
+     "caveat": "Es handelt sich um einen Entwurf."
     },
     {
-     "tag": "Tarif",
-     "date": "2026-12-15",
-     "hl": "HappySIM streicht Anschlusspreis, 100 GB im o2-Netz ab unter 10 Euro",
+     "tag": "Netz",
+     "date": "2026-12-16",
+     "hl": "o2 meldet 2026 mehr als 1.300 neue Mobilfunkstandorte",
      "facts": [
-      "Die monatlich kündbaren Allnet-Flats mit 15, 50 und 100 GB kosten ab 7,99 Euro."
+      "Telefónica nennt rund 11.000 Netzmaßnahmen in diesem Jahr.",
+      "Dazu zählen mehr als 1.300 neue Standorte."
      ],
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/o2-happysim-allnet-flat-ohne-anschlusspreis/news/108572.html"
+     "src": "teltarif.de",
+     "url": "https://www.teltarif.de/netzausbau-o2-telefonica-5g-mobilfunk/news/108631.html",
+     "caveat": "Nur die Übersichtsangaben gelesen; Verteilung auf Regionen unbekannt."
     }
    ]
   },
@@ -135,26 +143,16 @@
    "items": [
     {
      "tag": "Empfang",
-     "date": "2026-12-15",
-     "hl": "Drei neue Free-TV-HD-Sender starten am 1. Januar auf Astra 19,2° Ost",
+     "date": "2026-12-17",
+     "hl": "SAT.2 sendet auf Astra 19,2° Ost ein Promo-Programm, Regelstart am 14. Februar 2027",
      "facts": [
-      "Es sind DMF 1 HD, DMF 3 HD und Telegold HD der Berliner Fernseh Gruppe auf Transponder 1.039.",
-      "Der Transponder wurde zuvor von ARD-Sendern genutzt, die ARD in den kommenden Tagen abschaltet."
-     ],
-     "why": "Bei Sat-Kunden kann ein neuer Sendersuchlauf nötig werden.",
-     "src": "digitalfernsehen.de",
-     "url": "https://www.digitalfernsehen.de/news/empfang/satellit/drei-neue-free-tv-hd-sender-auf-astra-192-ost-1193139/"
-    },
-    {
-     "tag": "Markt",
-     "date": "2026-12-12",
-     "hl": "Union und SPD einigen sich auf Investitionspflicht von 8 Prozent für Streamingdienste",
-     "facts": [
-      "Anbieter sollen mindestens 8 Prozent ihres Jahresumsatzes in Film und Serien investieren; das Gesetz ist noch nicht beschlossen.",
-      "Ob Abopreise steigen, ist laut Bericht offen."
+      "Das Promo läuft in SD (12,545 GHz) und HD (11,671 GHz) und ist per manuellem Suchlauf zu finden.",
+      "Das HD-Signal ist verschlüsselt und liegt in der HD+-Plattform."
      ],
      "src": "digitalfernsehen.de",
-     "url": "https://www.digitalfernsehen.de/news/medien-news/politik/einigung-bei-investitionspflicht-fuer-streamingdienste-das-sind-die-folgen-fuer-nutzer-1193009/"
+     "url": "https://www.digitalfernsehen.de/news/sat-2-auf-astra-gestartet-frequenzen-empfang-und-programm-im-ueberblick-1193336/",
+     "why": "Sat-Kunden werden nach Suchlauf und HD+ fragen.",
+     "caveat": "Die HD+-Pflicht ist die Auslegung des Artikels."
     }
    ]
   },
@@ -165,14 +163,16 @@
    "items": [
     {
      "tag": "KI",
-     "date": "2026-12-15",
-     "hl": "Gemini steuert den Mac im Hintergrund, in Deutschland bislang nicht vorgesehen",
+     "date": "2026-12-16",
+     "hl": "Studie: ChatGPT und Claude nutzen Daten weiter, die vergessen werden sollten",
      "facts": [
-      "Die Funktion „Computer Use“ füllt Formulare aus und vergleicht Angebote; auf dem Mac auch für kostenlose Konten.",
-      "Sie startet auf Englisch in USA, Indien, Japan und Korea; der Ordnerzugriff fehlt im EWR."
+      "Löschwünsche zu persönlichen Daten werden oft nicht zuverlässig umgesetzt.",
+      "Ursache ist laut Bericht die Speicherung von Gedächtnisinhalten über Chats hinweg."
      ],
      "src": "The Decoder",
-     "url": "https://the-decoder.de/googles-antwort-auf-openai-gemini-steuert-den-computer-jetzt-eigenstaendig-im-hintergrund66681-2/"
+     "url": "https://the-decoder.de/chatgpt-und-claude-nutzen-persoenliche-daten-weiter-die-sie-vergessen-sollten/",
+     "why": "Kunden sollten keine Kundendaten in KI-Chats mit Gedächtnisfunktion eingeben; relevant für Datenschutzberatung.",
+     "caveat": "Nur die Zusammenfassung der Übersichtsseite gelesen."
     }
    ]
   },
@@ -183,14 +183,27 @@
    "items": [
     {
      "tag": "Bitcoin",
-     "date": "2026-12-15",
-     "hl": "Blocktrainer fragt, ob Bitcoin den historischen Bärenmarkt meistert",
+     "date": "2026-12-16",
+     "hl": "Niederlande beschließen Steuer auf unrealisierte Krypto-Gewinne ab 2029",
      "facts": [
-      "Der Beitrag beschreibt, was diesen Bärenmarkt von früheren unterscheidet und welche Herausforderungen zu Chancen werden könnten."
+      "Die Erste Kammer hat die Box-3-Reform gebilligt.",
+      "Direkt gehaltene Kryptowerte werden ab 2029 auf jährliche Wertzuwächse besteuert, auch ohne Verkauf.",
+      "Die Regelung gilt als Übergang, ein Folgegesetz ist für 2030 geplant."
      ],
-     "caveat": "Zusammenfassung nur anhand der Teaser-Angabe auf der Startseite.",
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/historischer-baerenmarkt-kann-bitcoin-auch-diese-krise-meistern"
+     "url": "https://www.blocktrainer.de/blog/niederlande-beschliessen-steuerreform-ab-2029-steuern-auf-unrealisierte-krypto-gewinne"
+    },
+    {
+     "tag": "Bitcoin",
+     "date": "2026-12-16",
+     "hl": "Kabinett beschließt Krypto-Steuerreform nicht mehr in diesem Jahr",
+     "facts": [
+      "Der geplante Start am 1. Januar 2027 ist damit nicht mehr machbar.",
+      "Der Entwurf würde die einjährige Haltefrist durch Besteuerung wie bei Aktien ersetzen.",
+      "Ein CDU-Abgeordneter schätzt die Chance auf Umsetzung auf 30 Prozent."
+     ],
+     "src": "Blocktrainer",
+     "url": "https://www.blocktrainer.de/blog/kein-kabinettsbeschluss-in-diesem-jahr-bleibt-die-bitcoin-haltefrist-bestehen"
     }
    ]
   }

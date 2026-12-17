@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T05:40:00+01:00",
+ "sections": [
+  {
+   "id": "city",
+   "title": "Stadt und Region",
+   "dek": "Was in Finsterwalde gerade passiert",
+   "items": [
+    {
+     "tag": "Verkehr",
+     "date": "2026-12-15",
+     "hl": "Brennendes Windrad bei Bad Liebenwerda wird abgesperrt",
+     "facts": [
+      "Von dem brennenden Windrad fielen Teile herab.",
+      "Der Bereich um die Anlage wurde abgesperrt."
+     ],
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/bad-liebenwerda/336607/teile-fielen-herab-brennendes-windrad-bei-bad-liebenwerda-abgesperrt.html",
+     "caveat": "Nur die Kurzfassung der Übersichtsseite gelesen; Ursache und Dauer der Sperrung unbekannt."
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "title": "Für mein Geschäft",
+   "dek": "Kunden, Netze, Aufträge",
+   "items": [
+    {
+     "tag": "Förderung",
+     "date": "2026-12-16",
+     "hl": "Land fördert neue MINT-Kita in Herzberg mit 8,8 Millionen Euro",
+     "facts": [
+      "Die Kita für 120 Kinder soll Experimentierräume und IT-Ausstattung bekommen.",
+      "Die Förderung stammt aus dem Lausitz-Strukturstärkungsbudget des Landes.",
+      "Hintergrund ist der erwartete Zuzug durch den Ausbau des Bundeswehr-Standorts Schönewalde/Holzdorf."
+     ],
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/herzberg/336730/millionenfoerderung-fuer-neue-kita-mit-120-plaetzen-in-herzberg.html",
+     "why": "Die Stadt Herzberg als Bauherr kann später Bedarf an Netzwerk-, IT- und Sicherheitstechnik haben; der Zuzug stärkt die Nachfrage nach Anschlüssen im Süden des Kreises.",
+     "caveat": "Ob und wann IT-Leistungen ausgeschrieben werden, steht nicht in der Meldung."
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "title": "IT-Sicherheit und Störungen",
+   "dek": "Was Ihre Kunden betreffen kann",
+   "items": [
+    {
+     "tag": "Sicherheitslücke",
+     "date": "2026-12-16",
+     "hl": "Cisco-Firewalls ASA und FTD: kritische Lücke im VPN-Server mit CVSS 10",
+     "facts": [
+      "Betroffen ist der VPN-Webserver von Cisco Secure Firewall ASA und Threat Defense.",
+      "Ein Angreifer ohne Anmeldung könnte aus der Ferne Code ausführen.",
+      "Details stehen im Cisco-Advisory cisco-sa-asaftd-vpn-rce-r4rHZ4QV."
+     ],
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/16/sicherheits-news-zum-16-12-2026-roller-amex-etc/",
+     "why": "Kunden mit Cisco-Firewalls und VPN-Zugängen sollten Advisory und Patchstand prüfen, bei Bedarf Updates einspielen.",
+     "caveat": "Ob die Lücke bereits ausgenutzt wird und ob ein Patch vorliegt, geht aus der Quelle nicht hervor."
+    },
+    {
+     "tag": "Update",
+     "date": "2026-12-16",
+     "hl": "Windows-11-Update KB5132061 bremst Rechner ohne TPM 2.0 aus",
+     "facts": [
+      "Betroffen sind Windows 11 24H2, 25H2 und 26H2, vor allem virtuelle Desktops.",
+      "Symptome: hohe CPU-Last, langsame Anmeldung, Fehler 0x80090010 oder 0x80090030.",
+      "Abhilfe: TPM 2.0 aktivieren oder die Known-Issue-Rollback-Richtlinie KB5132057 setzen. Microsoft untersucht noch."
+     ],
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/16/windows-11-24h2-26h2-tpm-performance-probleme-durch-nov-2026-update/",
+     "why": "Kunden mit virtuellen Desktops oder älteren Rechnern ohne TPM melden womöglich träge Systeme; Abhilfe per Richtlinie ist bekannt."
+    },
+    {
+     "tag": "Datenleck",
+     "date": "2026-12-16",
+     "hl": "Möbelhändler Roller meldet Zugriff auf Kundendaten im Onlineshop",
+     "facts": [
+      "Betroffen sind Namen, Adressen, Bestellhistorie, Kundennummern, E-Mail-Adressen und Telefonnummern.",
+      "Zahlungsdaten sind laut Roller nicht betroffen; die Lücke im Shop sei geschlossen.",
+      "Der Autor hält die Daten für Phishing ausreichend."
+     ],
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/16/sicherheits-news-zum-16-12-2026-roller-amex-etc/",
+     "why": "Kunden, die bei Roller bestellt haben, können gezielte Phishing-Mails bekommen; ein kurzer Hinweis an Geschäftskunden kann helfen.",
+     "caveat": "Angaben stammen vom Unternehmen; Ursache unbekannt."
+    },
+    {
+     "tag": "Support",
+     "date": "2026-12-17",
+     "hl": "Microsoft verlängert Support für klassisches Outlook von 2029 auf mindestens 2035",
+     "facts": [
+      "Die Frist wird an Exchange Server SE angeglichen.",
+      "Klassisches und neues Outlook bleiben parallel unterstützt.",
+      "Ab Januar 2027 kommt ein Button, der das neue Outlook startet, ohne das klassische zu beenden."
+     ],
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/17/mc1594989-outlook-classic-wird-bis-2035-unterstuetzt/",
+     "why": "Kunden mit Outlook Classic müssen vorerst nicht wechseln; das entlastet die Planung bei Arbeitsplatz-Migrationen."
+    }
+   ]
+  },
+  {
+   "id": "mobil",
+   "title": "Mobilfunk und Netze",
+   "dek": "Tarife, Netze, Regeln",
+   "items": [
+    {
+     "tag": "Regulierung",
+     "date": "2026-12-16",
+     "hl": "Bundesnetzagentur will 5G-Frequenzen von 2019 nicht neu versteigern",
+     "facts": [
+      "Nach den Gerichtsurteilen schlägt die Behörde vor, Preise und Zuteilung beizubehalten und Versorgungsauflagen anzupassen.",
+      "Netzbetreiber sollen mit Diensteanbietern verhandeln und 1&1 auf Anfrage National Roaming anbieten.",
+      "Stellungnahmen bis 29. Januar 2027, Anhörung am 7. Januar, Entscheidung im Mai 2027 angestrebt."
+     ],
+     "src": "teltarif.de",
+     "url": "https://www.teltarif.de/bundesnetzagentur-gerichtsurteil-5g-versteigerung-neubescheidung-rechtsstreit/news/108633.html",
+     "why": "Bessere Vorleistungskonditionen für Diensteanbieter könnten mittelfristig die Tarifvielfalt beeinflussen.",
+     "caveat": "Es handelt sich um einen Entwurf."
+    },
+    {
+     "tag": "Netz",
+     "date": "2026-12-16",
+     "hl": "o2 meldet 2026 mehr als 1.300 neue Mobilfunkstandorte",
+     "facts": [
+      "Telefónica nennt rund 11.000 Netzmaßnahmen in diesem Jahr.",
+      "Dazu zählen mehr als 1.300 neue Standorte."
+     ],
+     "src": "teltarif.de",
+     "url": "https://www.teltarif.de/netzausbau-o2-telefonica-5g-mobilfunk/news/108631.html",
+     "caveat": "Nur die Übersichtsangaben gelesen; Verteilung auf Regionen unbekannt."
+    }
+   ]
+  },
+  {
+   "id": "ce",
+   "title": "Unterhaltungselektronik",
+   "dek": "Markt, Empfang, Handel",
+   "items": [
+    {
+     "tag": "Empfang",
+     "date": "2026-12-17",
+     "hl": "SAT.2 sendet auf Astra 19,2° Ost ein Promo-Programm, Regelstart am 14. Februar 2027",
+     "facts": [
+      "Das Promo läuft in SD (12,545 GHz) und HD (11,671 GHz) und ist per manuellem Suchlauf zu finden.",
+      "Das HD-Signal ist verschlüsselt und liegt in der HD+-Plattform."
+     ],
+     "src": "digitalfernsehen.de",
+     "url": "https://www.digitalfernsehen.de/news/sat-2-auf-astra-gestartet-frequenzen-empfang-und-programm-im-ueberblick-1193336/",
+     "why": "Sat-Kunden werden nach Suchlauf und HD+ fragen.",
+     "caveat": "Die HD+-Pflicht ist die Auslegung des Artikels."
+    }
+   ]
+  },
+  {
+   "id": "ki",
+   "title": "Künstliche Intelligenz",
+   "dek": "Was für kleine Firmen zählt",
+   "items": [
+    {
+     "tag": "KI",
+     "date": "2026-12-16",
+     "hl": "Studie: ChatGPT und Claude nutzen Daten weiter, die vergessen werden sollten",
+     "facts": [
+      "Löschwünsche zu persönlichen Daten werden oft nicht zuverlässig umgesetzt.",
+      "Ursache ist laut Bericht die Speicherung von Gedächtnisinhalten über Chats hinweg."
+     ],
+     "src": "The Decoder",
+     "url": "https://the-decoder.de/chatgpt-und-claude-nutzen-persoenliche-daten-weiter-die-sie-vergessen-sollten/",
+     "why": "Kunden sollten keine Kundendaten in KI-Chats mit Gedächtnisfunktion eingeben; relevant für Datenschutzberatung.",
+     "caveat": "Nur die Zusammenfassung der Übersichtsseite gelesen."
+    }
+   ]
+  },
+  {
+   "id": "btc",
+   "title": "Bitcoin",
+   "dek": "Nachrichten von Blocktrainer",
+   "items": [
+    {
+     "tag": "Bitcoin",
+     "date": "2026-12-16",
+     "hl": "Niederlande beschließen Steuer auf unrealisierte Krypto-Gewinne ab 2029",
+     "facts": [
+      "Die Erste Kammer hat die Box-3-Reform gebilligt.",
+      "Direkt gehaltene Kryptowerte werden ab 2029 auf jährliche Wertzuwächse besteuert, auch ohne Verkauf.",
+      "Die Regelung gilt als Übergang, ein Folgegesetz ist für 2030 geplant."
+     ],
+     "src": "Blocktrainer",
+     "url": "https://www.blocktrainer.de/blog/niederlande-beschliessen-steuerreform-ab-2029-steuern-auf-unrealisierte-krypto-gewinne"
+    },
+    {
+     "tag": "Bitcoin",
+     "date": "2026-12-16",
+     "hl": "Kabinett beschließt Krypto-Steuerreform nicht mehr in diesem Jahr",
+     "facts": [
+      "Der geplante Start am 1. Januar 2027 ist damit nicht mehr machbar.",
+      "Der Entwurf würde die einjährige Haltefrist durch Besteuerung wie bei Aktien ersetzen.",
+      "Ein CDU-Abgeordneter schätzt die Chance auf Umsetzung auf 30 Prozent."
+     ],
+     "src": "Blocktrainer",
+     "url": "https://www.blocktrainer.de/blog/kein-kabinettsbeschluss-in-diesem-jahr-bleibt-die-bitcoin-haltefrist-bestehen"
+    }
+   ]
+  }
+ ]
+}
