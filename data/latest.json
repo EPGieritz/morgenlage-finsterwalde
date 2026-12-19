@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "generated": "2026-12-18T05:40:00+01:00",
+ "date": "2026-12-19",
+ "generated": "2026-12-19T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
@@ -8,82 +8,34 @@
    "dek": "Was in Finsterwalde gerade passiert",
    "items": [
     {
-     "tag": "Förderung",
-     "date": "2026-12-17",
-     "hl": "Bund fördert Stadtpfarrkirche in Kirchhain mit rund 272.000 Euro",
+     "tag": "Stadtpolitik",
+     "date": "2026-12-16",
+     "hl": "Stadt legt Grundstein für neues Sozialgebäude des Wirtschaftshofs",
      "facts": [
-      "Die Kirche St. Marien in Doberlug-Kirchhain erhält Mittel aus dem Denkmalschutz-Sonderprogramm des Bundes.",
-      "Zusätzlich wurden 150.000 Euro Landesmittel beantragt; die Arbeiten können erst nach Bewilligung des vorzeitigen Maßnahmenbeginns starten."
+      "Die Stadt investiert 2,49 Millionen Euro in das Gebäude.",
+      "Es soll die Arbeitsbedingungen im Wirtschaftshof verbessern."
      ],
-     "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/doberlug-kirchhain/336753/stadtpfarrkirche-in-kirchhain-denkmalschutz-sonderprogramm-doberlug-kirchhain.html"
-    },
-    {
-     "tag": "Förderung",
-     "date": "2026-12-17",
-     "hl": "Landkreis fördert heimatkundliche Projekte ab 2027",
-     "facts": [
-      "Eine neue Richtlinie unterstützt Vereine und Kirchengemeinden finanziell.",
-      "Anträge für das erste Halbjahr sind bis zum 31. Januar möglich."
-     ],
-     "src": "Landkreis Elbe-Elster",
-     "url": "https://www.lkee.de/"
+     "src": "Stadt Finsterwalde",
+     "url": "https://www.finsterwalde.de/index.php?object=tx,3652.5.1&ModID=7&FID=3652.40872.1"
     },
     {
      "tag": "Kultur",
      "date": "2026-12-17",
-     "hl": "Erstes Kulturforum Elbe-Elster findet am 27. Februar 2027 in Doberlug statt",
+     "hl": "Karten für das 17. Kammermusik Festival sind als Geschenk erhältlich",
      "facts": [
-      "Das Netzwerktreffen mit Kultur-Marktplatz ist im Refektorium Doberlug.",
-      "Dabei werden auch Kulturfördermittelbescheide übergeben; Anmeldung ist ab sofort möglich."
+      "Das Festival findet vom 5. bis 21. März 2027 in Finsterwalde statt.",
+      "Die Stadt bewirbt die Tickets als Last-Minute-Weihnachtsgeschenk."
      ],
-     "src": "Landkreis Elbe-Elster",
-     "url": "https://www.lkee.de/"
-    },
-    {
-     "tag": "Termin",
-     "date": "2026-12-17",
-     "hl": "Herbstkonzert der Gebrüder Graun mit Premiere heute in der Kulturweberei",
-     "facts": [
-      "Das Konzert beginnt am Freitag, 18. Dezember, um 19:30 Uhr in Finsterwalde."
-     ],
-     "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/321279/herbstkonzert-gebrueder-graun-kulturweberei-finsterwalde-2026.html"
+     "src": "Stadt Finsterwalde",
+     "url": "https://www.finsterwalde.de/index.php?object=tx,3652.5.1&ModID=7&FID=3652.40881.1"
     }
    ]
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Kunden, Risiken, Netze und Aufträge in der Region",
-   "items": [
-    {
-     "tag": "Breitband",
-     "date": "2026-12-17",
-     "hl": "Bundestag beschließt schnelleren Glasfaserausbau bis in die Wohnung",
-     "facts": [
-      "Netzbetreiber sollen ein Recht auf Vollausbau bis in Gebäude und Wohnungen erhalten; Eigentümer können das durch eigene Verkabelung abwenden.",
-      "Die Zustimmungsfrist für Verlegung in öffentlichen Wegen sinkt von drei auf zwei Monate, Mobilfunkstandorte sollen vorrangig Strom bekommen.",
-      "Der Bundesrat muss noch zustimmen."
-     ],
-     "why": "Vermieter und Wohnungsgesellschaften in der Region könnten bald Fragen zur Hausverkabelung und zu Glasfaseranschlüssen stellen.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/tkg-bundestag-reform-schnellerer-glasfaserausbau/news/108678.html"
-    },
-    {
-     "tag": "Ansiedlung",
-     "date": "2026-12-15",
-     "hl": "Amazon finanziert Renaturierung des Dorfteichs in Lindthal bei Massen",
-     "facts": [
-      "Anlass ist das geplante AWS-Rechenzentrum in der Gemeinde Massen-Niederlausitz.",
-      "Die Meldung stand bereits in der Ausgabe vom 16. Dezember; neu im Überblick ist die Bestätigung durch Niederlausitz aktuell."
-     ],
-     "why": "Das Großprojekt bleibt ein Anker für Aufträge und Kundenkontakte rund um Netz, Gebäudetechnik und Sicherheit.",
-     "caveat": "Keine neuen Fakten gegenüber Vortag.",
-     "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/massen/336609/us-riese-amazon-finanziert-renaturierung-des-dorfteichs-in-lindthal.html"
-    }
-   ]
+   "dek": "Kunden, Aufträge, Risiken in der Region",
+   "items": []
   },
   {
    "id": "it",
@@ -92,77 +44,55 @@
    "items": [
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-17",
-     "hl": "FRITZ!OS 8.55 schließt kritische Kernel-Lücke in neun FRITZ!Box-Modellen",
+     "date": "2026-12-18",
+     "hl": "Angriffe auf Barracuda ESG und SonicWall SMA 1000, Updates liegen vor",
      "facts": [
-      "Die Lücke (CVSS 9.8) steckt im IPv4-Code des Linux-Kernels und erlaubt das Einschleusen von Schadcode.",
-      "Das Update erhalten unter anderem 7590, 7590 AX, 7690, 5690 Pro und 4690; weitere Modelle sollen in den nächsten Wochen folgen."
+      "Barracuda Email Security Gateway: kritische Lücke ohne Anmeldung, behoben in Version 9.4.0.033.",
+      "SonicWall SMA 1000 (6210, 7210, 8200v): Umgehung der Anmeldung, Firmware 12.4.3-04052 schließt sie; SonicWall sieht Angriffsversuche.",
+      "Auch Drupal (JSON:API) und PingAM werden bzw. wurden angegriffen."
      ],
-     "why": "Kunden mit FRITZ!Box sollten die Version prüfen; bei Auto-Update ist nichts zu tun, sonst manuell im Menü starten.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html"
+     "why": "Kunden mit Barracuda-Mailgateway oder SonicWall-SMA-Zugang sollten sofort prüfen und die Firmware einspielen.",
+     "caveat": "Bei SonicWall ist ein Missbrauch bei Kunden laut Hersteller nicht bestätigt.",
+     "src": "heise security",
+     "url": "https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html"
     },
     {
-     "tag": "Sicherheitslücke",
-     "date": "2026-12-17",
-     "hl": "CISA bestätigt Angriffe auf 22 Lücken, darunter Cisco ASA, FortiWeb, Veeam und IIS",
+     "tag": "Update",
+     "date": "2026-12-18",
+     "hl": "Windows-11-Dezember-Update bricht auf manchen Rechnern mit Fehler 0x800f081f ab",
      "facts": [
-      "Die Lücken wurden in den Katalog aktiv ausgenutzter Schwachstellen aufgenommen.",
-      "Bei FortiWeb sollen Angreifer Admin-Konten anlegen, die ein Update überstehen; bei Acronis für cPanel wird zum Rückgriff auf Version 1.9.3 geraten.",
-      "Die Cisco-Lücke (CVSS 10) stand gestern schon in der Ausgabe, neu ist die bestätigte Ausnutzung."
+      "Betroffen sind einzelne Geräte mit Windows 11 24H2, 25H2 und 26H2.",
+      "Microsoft sieht einen Zusammenhang mit installierten Oktober-Vorschauupdates; die Ursache ist nicht abschließend geklärt.",
+      "Windows Update soll eine Reparatur selbst anstoßen, sonst hilft „Jetzt neu installieren“ unter Wiederherstellung."
      ],
-     "why": "Kunden mit Firewalls, Backup-Software oder IIS-Servern sollten Stand und Admin-Konten prüfen lassen.",
+     "why": "Bei Kunden mit fehlgeschlagenem Update zuerst die Reparaturfunktion nutzen, bevor neu installiert wird.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/Angriffe-auf-22-Luecken-etwa-in-Cisco-ASA-FortiWeb-Veeam-und-SAP-11563882.html"
+     "url": "https://www.heise.de/news/Windows-Update-Fehler-0x800f081f-Reparatur-oder-Ueberinstallation-empfohlen-11566169.html"
     },
     {
-     "tag": "Sicherheitslücke",
-     "date": "2026-12-16",
-     "hl": "N-central: Patch für On-Premise-Installationen soll am 18. Dezember kommen",
+     "tag": "Phishing",
+     "date": "2026-12-18",
+     "hl": "WhatsApp-Betrug nutzt echte Bestelldaten bei Gutscheinen und Reservierungen",
      "facts": [
-      "Zwei hochriskante Lücken betreffen die Verwaltungsplattform für Windows-PCs, Angriffe sind laut Bericht bislang nicht bekannt.",
-      "Die Version 2026.4.2.8 ist für den 18. Dezember angekündigt; Agents und Probes müssen ebenfalls aktualisiert werden."
+      "Täter schreiben nach Gutscheinkauf oder Tischreservierung und kennen teils echte Bestelldaten.",
+      "Sie wollen Kreditkartendaten oder eine Anzahlung von 200 Euro.",
+      "Die Warnung stammt von der österreichischen Plattform Watchlist Internet."
      ],
-     "why": "Relevant für alle, die Kundenrechner per N-central fernverwalten: Update einplanen.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/N-central-Schadcode-Attacken-auf-verwaltete-Windows-PCs-moeglich-11562934.html"
-    },
-    {
-     "tag": "Sicherheitslücke",
-     "date": "2026-12-17",
-     "hl": "TeamViewer schließt zwei hochriskante Lücken, Version 15.85 liegt vor",
-     "facts": [
-      "Unter Windows ist eine Rechteausweitung bis SYSTEM möglich (CVSS 7.0), unter macOS das Schreiben von Dateien außerhalb vorgesehener Ordner (CVSS 7.5).",
-      "Betroffen sind Full Client und Host; auch Legacy-Zweige 14 und 13 haben Updates."
-     ],
-     "why": "Kunden mit TeamViewer-Fernwartung sollten auf 15.85 aktualisiert werden.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html"
-    },
-    {
-     "tag": "Störung",
-     "date": "2026-12-17",
-     "hl": "Microsoft 365 erneut gestört, vor allem Anmeldungen betroffen",
-     "facts": [
-      "Am Morgen des 17. Dezember häufen sich Meldungen, rund drei Viertel betreffen die Anmeldung.",
-      "Am 14. Dezember hatte ein DNS-Problem in Azure West Europe SharePoint, OneDrive und Teams mehrere Stunden beeinträchtigt."
-     ],
-     "why": "Kunden mit Microsoft 365 melden sich eventuell wegen Login-Problemen; zuerst den Dienststatus prüfen.",
-     "caveat": "Ursache und Umfang der Störung vom 17. Dezember sind unbestätigt.",
+     "why": "Mitarbeiter und Kunden kurz sensibilisieren: richtige Daten in der Nachricht beweisen keine Echtheit.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/microsoft-stoerung-1712/news/107621.html"
+     "url": "https://www.teltarif.de/whatsapp-phishing-gutscheine-tischreservierung/news/108694.html"
     },
     {
-     "tag": "Datenleck",
-     "date": "2026-12-17",
-     "hl": "Nach Ionos-Angriff sind Daten von rund 210.000 Ärzten im eLogbuch betroffen",
+     "tag": "Phishing",
+     "date": "2026-12-18",
+     "hl": "Gefälschte apoBank-Briefe mit QR-Code zielen auf Kunden",
      "facts": [
-      "Angreifer hatten rund fünf Wochen Zugang zu einer Testumgebung, die auch Echtdaten und Backups enthielt.",
-      "Auch Strato, InterNetX und SchlundTech waren betroffen; die Untersuchung läuft."
+      "Betrüger verschicken Schreiben im Namen der apoBank, teils als Einschreiben.",
+      "Auch andere Banken sind von der Masche betroffen."
      ],
-     "why": "Kunden mit Hosting oder Mail bei diesen Anbietern, besonders Praxen, sollten Passwörter ändern und auf Phishing mit echten Details achten.",
+     "why": "Praxen und Apotheken als typische Bankkunden sollten QR-Codes in Briefen nicht scannen.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/Nach-Ionos-Angriff-Betroffene-Aerzte-fuerchten-Identitaetsmissbrauch-11559846.html"
+     "url": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html"
     }
    ]
   },
@@ -173,27 +103,26 @@
    "items": [
     {
      "tag": "Netz",
-     "date": "2026-12-17",
-     "hl": "Telekom: 5G trägt zur Hauptlast mehr Verkehr als LTE, 37.400 Standorte",
+     "date": "2026-12-18",
+     "hl": "Telekom meldet 2,5 Millionen neue Glasfaser-Anschlussmöglichkeiten in 2026",
      "facts": [
-      "Das Datenvolumen stieg 2026 um rund 35 Prozent; 5G erreicht 91 Prozent der Fläche.",
-      "Für 2027 sind etwa 1.300 neue Standorte und die Modernisierung von rund 7.700 geplant."
+      "Insgesamt sind 15 Millionen Haushalte und Betriebe anschließbar.",
+      "Viele Verfügbare nutzen den Anschluss noch nicht."
      ],
-     "why": "Hilfreich als Argument bei Beratung zu Netzwahl und 5G-Tarifen.",
+     "why": "Beim Bestandskunden lohnt die Prüfung, ob Glasfaser am Standort schon buchbar ist.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/telekom-mobilfunk-5g-netzausbau-jahresbilanz/news/108682.html"
+     "url": "https://www.teltarif.de/telekom-glasfaser-netzausbau-jahresbilanz/news/108712.html"
     },
     {
-     "tag": "Regulierung",
-     "date": "2026-12-16",
-     "hl": "BREKO kritisiert Bundesnetzagentur-Entwurf zur 5G-Neubescheidung scharf",
+     "tag": "Tarif",
+     "date": "2026-12-18",
+     "hl": "Unlimited Mobile ändert am Montag sein Tarifangebot im Telefónica-Netz",
      "facts": [
-      "Die Behörde will die Verhandlungspflicht für Netzzugang bis Ende 2040 verlängern; entschieden werden soll im Mai 2027.",
-      "BREKO nennt den Entwurf eine Enttäuschung und droht mit Klagen."
+      "Die aktuellen Unlimited-Tarife ab 17,99 Euro monatlich sind nur bis Montag buchbar.",
+      "Die neuen Konditionen nennt die Meldung nicht."
      ],
-     "why": "Offen bleibt, ob unabhängige Anbieter künftig Mobilfunk-Vorleistungen für Bündelangebote bekommen.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/neubescheidung-bundesnetzagentur-kritik-breko-wettbewerb/news/108655.html"
+     "url": "https://www.teltarif.de/unlimited-mobile-unlimited-tarife-letzte-chance/news/108722.html"
     }
    ]
   },
@@ -201,7 +130,21 @@
    "id": "ce",
    "title": "Unterhaltungselektronik",
    "dek": "Markt, Empfang, Handel",
-   "items": []
+   "items": [
+    {
+     "tag": "Empfang",
+     "date": "2026-12-18",
+     "hl": "Astra schaltet zehn Free-TV-Spartensender ab, ein Suchlauf bringt sie nicht zurück",
+     "facts": [
+      "Betroffen sind unter anderem Serien+, Crime Time und Dyn Sport Mix, auch die HD+-Varianten.",
+      "Die Abschaltung war laut Betreiber geplant; Serien+ stellt den Betrieb ganz ein.",
+      "Zum 1. Januar 2027 starten DMF 1 HD, DMF 3 HD und Telegold HD."
+     ],
+     "why": "Kunden, die fehlende Sender melden, brauchen eine Erklärung statt eines neuen Sendersuchlaufs.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/astra-satellit-fernsehen-senderabschaltung-free-tv/news/108709.html"
+    }
+   ]
   },
   {
    "id": "ki",
@@ -216,14 +159,34 @@
    "items": [
     {
      "tag": "Bitcoin",
-     "date": "2026-12-17",
-     "hl": "Bringin ermöglicht Zahlungen von Miete und Rechnungen per Bitcoin an Euro-Empfänger",
+     "date": "2026-12-18",
+     "hl": "JPMorgan: Short-Interesse am BlackRock-Bitcoin-ETF auf Rekordniveau",
      "facts": [
-      "Empfänger erhalten eine normale Euro-Überweisung, der Tausch läuft über die Plattform.",
-      "Der Dienst ist laut Anbieter in 30 europäischen Ländern verfügbar."
+      "Der Bericht beschreibt eine stark bärische Positionierung am Markt."
      ],
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/miete-gehalt-oder-rechnungen-zahlen-bringin-erweitert-sein-angebot"
+     "url": "https://www.blocktrainer.de/blog/neue-jpmorgan-bericht-short-interesse-bei-blackrocks-bitcoin-etf-erreicht-rekordniveau"
+    },
+    {
+     "tag": "Bitcoin",
+     "date": "2026-12-18",
+     "hl": "EU stellt knapp drei Millionen Euro für KI-gestützte Blockchain-Überwachung bereit",
+     "facts": [
+      "Der Artikel fragt nach den Folgen für die Privatsphäre von Bitcoin-Nutzern."
+     ],
+     "src": "Blocktrainer",
+     "url": "https://www.blocktrainer.de/blog/eu-investiert-drei-millionen-euro-in-ki-gestuetzte-blockchain-ueberwachung"
+    },
+    {
+     "tag": "Bitcoin",
+     "date": "2026-12-18",
+     "hl": "Entwickler stellen überarbeitetes Quantenschutz-Upgrade „Waystone“ vor",
+     "facts": [
+      "Der umstrittene Abschaltmechanismus wurde gestrichen.",
+      "Ein Start Mitte 2027 gilt als möglich."
+     ],
+     "src": "Blocktrainer",
+     "url": "https://www.blocktrainer.de/blog/waystone-bitcoin-entwickler-streichen-umstrittenen-abschaltmechanismus-aus-kryptografie-upgrade"
     }
    ]
   }

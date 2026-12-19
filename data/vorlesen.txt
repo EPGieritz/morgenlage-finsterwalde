@@ -1,22 +1,19 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Freitag, 18. Dezember 2026. 15 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Samstag, 19. Dezember 2026. 12 Meldungen.
 Stadt und Region.
-Bund fördert Stadtpfarrkirche in Kirchhain mit rund 272.000 Euro.
-Landkreis fördert heimatkundliche Projekte ab 2027.
-Erstes Kulturforum Elbe-Elster findet am 27. Februar 2027 in Doberlug statt.
-Herbstkonzert der Gebrüder Graun mit Premiere heute in der Kulturweberei.
-Für mein Geschäft.
-Bundestag beschließt schnelleren Glasfaserausbau bis in die Wohnung.
-Amazon finanziert Renaturierung des Dorfteichs in Lindthal bei Massen.
+Stadt legt Grundstein für neues Sozialgebäude des Wirtschaftshofs.
+Karten für das 17. Kammermusik Festival sind als Geschenk erhältlich.
 IT-Sicherheit und Störungen.
-FRITZ!OS 8.55 schließt kritische Kernel-Lücke in neun FRITZ!Box-Modellen.
-CISA bestätigt Angriffe auf 22 Lücken, darunter Cisco ASA, FortiWeb, Veeam und IIS.
-N-central: Patch für On-Premise-Installationen soll am 18. Dezember kommen.
-TeamViewer schließt zwei hochriskante Lücken, Version 15.85 liegt vor.
-Microsoft 365 erneut gestört, vor allem Anmeldungen betroffen.
-Nach Ionos-Angriff sind Daten von rund 210.000 Ärzten im eLogbuch betroffen.
+Angriffe auf Barracuda ESG und SonicWall SMA 1000, Updates liegen vor.
+Windows-11-Dezember-Update bricht auf manchen Rechnern mit Fehler 0x800f081f ab.
+WhatsApp-Betrug nutzt echte Bestelldaten bei Gutscheinen und Reservierungen.
+Gefälschte apoBank-Briefe mit QR-Code zielen auf Kunden.
 Mobilfunk und Netze.
-Telekom: 5G trägt zur Hauptlast mehr Verkehr als LTE, 37.400 Standorte.
-BREKO kritisiert Bundesnetzagentur-Entwurf zur 5G-Neubescheidung scharf.
+Telekom meldet 2,5 Millionen neue Glasfaser-Anschlussmöglichkeiten in 2026.
+Unlimited Mobile ändert am Montag sein Tarifangebot im Telefónica-Netz.
+Unterhaltungselektronik.
+Astra schaltet zehn Free-TV-Spartensender ab, ein Suchlauf bringt sie nicht zurück.
 Bitcoin.
-Bringin ermöglicht Zahlungen von Miete und Rechnungen per Bitcoin an Euro-Empfänger.
+JPMorgan: Short-Interesse am BlackRock-Bitcoin-ETF auf Rekordniveau.
+EU stellt knapp drei Millionen Euro für KI-gestützte Blockchain-Überwachung bereit.
+Entwickler stellen überarbeitetes Quantenschutz-Upgrade „Waystone“ vor.
 Details stehen auf der Seite.
