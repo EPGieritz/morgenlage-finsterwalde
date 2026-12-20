@@ -1,19 +1,14 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Samstag, 19. Dezember 2026. 12 Meldungen.
-Stadt und Region.
-Stadt legt Grundstein für neues Sozialgebäude des Wirtschaftshofs.
-Karten für das 17. Kammermusik Festival sind als Geschenk erhältlich.
+Guten Morgen. Die Morgenlage für Finsterwalde, Sonntag, 20. Dezember 2026. 8 Meldungen.
 IT-Sicherheit und Störungen.
-Angriffe auf Barracuda ESG und SonicWall SMA 1000, Updates liegen vor.
-Windows-11-Dezember-Update bricht auf manchen Rechnern mit Fehler 0x800f081f ab.
-WhatsApp-Betrug nutzt echte Bestelldaten bei Gutscheinen und Reservierungen.
-Gefälschte apoBank-Briefe mit QR-Code zielen auf Kunden.
-Mobilfunk und Netze.
-Telekom meldet 2,5 Millionen neue Glasfaser-Anschlussmöglichkeiten in 2026.
-Unlimited Mobile ändert am Montag sein Tarifangebot im Telefónica-Netz.
+Shelly Cloud nach Einbruch: Zugangsdaten zurücksetzen, Firmware 4.1.15 einspielen.
+Apple schließt hunderte Lücken mit Version 27.3, für iOS 26 gibt es kein Update.
+Windows 11 25H2/26H2: Bootschleifen nach dem November-Update, Ursache offen.
+BSI warnt vor KI-gestützter Weihnachts-Phishing-Welle mit Paketgebühren und Gewinnen.
+Angriffswelle auf IIS und Exchange: Admin sieht massenhaftes Abtasten alter Exchange-Server.
 Unterhaltungselektronik.
-Astra schaltet zehn Free-TV-Spartensender ab, ein Suchlauf bringt sie nicht zurück.
+TKG-Novelle: Bundeswehr soll Vorrang im UHF-Band bekommen, das auch DVB-T2 nutzt.
+Künstliche Intelligenz.
+ChatGPT steuert den Computer jetzt per Live-Videostream, Pro-Nutzer in Europa ausgenommen.
 Bitcoin.
-JPMorgan: Short-Interesse am BlackRock-Bitcoin-ETF auf Rekordniveau.
-EU stellt knapp drei Millionen Euro für KI-gestützte Blockchain-Überwachung bereit.
-Entwickler stellen überarbeitetes Quantenschutz-Upgrade „Waystone“ vor.
+Strategy hält über 26 Milliarden Dollar unrealisierte Verluste, Blocktrainer prüft Kursgrenze.
 Details stehen auf der Seite.

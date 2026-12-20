@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T05:40:00+01:00",
+ "sections": [
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": []},
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Ruhiger Sonntag: keine neuen Meldungen aus Elbe-Elster", "items": []},
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": [
+   {"tag": "Sicherheitslücke", "date": "2026-12-19",
+    "hl": "Shelly Cloud nach Einbruch: Zugangsdaten zurücksetzen, Firmware 4.1.15 einspielen",
+    "facts": ["Angreifer hatten am 17. Dezember Zugriff auf Sicherungskopien der Cloud-Kontendatenbank mit E-Mail- und IP-Adressen.", "Passwörter liegen nur als Hash vor; Shelly meldet keine manipulierte Firmware.", "Nutzer sollen Passwort ändern, Firmware 4.1.15 installieren und Cloud-Anbindungen wie Alexa oder Google Home neu verknüpfen."],
+    "why": "Kunden mit Shelly-Schaltern im Smart Home oder Gewerbe sollten angesprochen werden; Vorsicht vor gefälschten Shelly-Mails.",
+    "caveat": "Die Untersuchung läuft noch; Firmware-Updates sind vorübergehend ausgesetzt.",
+    "src": "heise online", "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html"},
+   {"tag": "Update", "date": "2026-12-18",
+    "hl": "Apple schließt hunderte Lücken mit Version 27.3, für iOS 26 gibt es kein Update",
+    "facts": ["iOS, iPadOS, macOS und Safari 27.3 beheben mehrere hundert Schwachstellen, darunter Rechteausweitung und Tastatur-Mitschnitt auf dem Mac.", "Für ein iOS-Sandbox-Problem ist ein Exploit öffentlich, einen Fix gibt es noch nicht.", "Ältere Macs bekommen 26.7.4 oder 15.8.4, die nicht alles schließen."],
+    "why": "Firmenkunden mit iPhones und Macs sollten auf 27.3 gehoben werden; bei iOS 26 ist der Wechsel auf 27.3 der einzige Weg.",
+    "caveat": "Ein Hotfix 27.3.1 wird nur vermutet.",
+    "src": "heise online", "url": "https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html"},
+   {"tag": "Update", "date": "2026-12-18",
+    "hl": "Windows 11 25H2/26H2: Bootschleifen nach dem November-Update, Ursache offen",
+    "facts": ["Betroffene Rechner zeigen kurz das Windows-Logo und schalten sich ab; Abgesicherter Modus funktioniert.", "Leser berichten Zusammenhang mit Virtualisierungs-Sicherheit (VBS), teils mit Kaspersky- oder Trend-Micro-Treibern.", "Als Notlösung half in Berichten das Abschalten von VT-x/SVM im BIOS oder von VBS."],
+    "why": "Bei Kundenrechnern mit Bootproblemen nach Updates zuerst VBS und Sicherheitssoftware prüfen, bevor neu installiert wird.",
+    "caveat": "Eine Ursache ist nicht bestätigt, die Angaben stammen großenteils von Lesern.",
+    "src": "Born's Tech and Windows World", "url": "https://borncity.com/blog/2026/12/18/windows-11-noch-ein-boot-loop-vbs-problem-dez-2026/"},
+   {"tag": "Phishing", "date": "2026-12-19",
+    "hl": "BSI warnt vor KI-gestützter Weihnachts-Phishing-Welle mit Paketgebühren und Gewinnen",
+    "facts": ["Betrüger imitieren mit KI bekannte Absender; typisch sind angebliche Versandgebühren, Adressbestätigungen und Gutscheine.", "Empfohlen: Sendungsstatus nur über die offizielle Seite prüfen, Zwei-Faktor-Anmeldung und Passkeys nutzen."],
+    "why": "Gute Gelegenheit, Geschäftskunden und Mitarbeiter vor Weihnachten kurz zu sensibilisieren.",
+    "src": "teltarif", "url": "https://www.teltarif.de/phishing-betrug-weihnachten/news/108730.html"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-20",
+    "hl": "Angriffswelle auf IIS und Exchange: Admin sieht massenhaftes Abtasten alter Exchange-Server",
+    "facts": ["Ein Praxisbericht schildert automatisierte Zugriffe auf Exchange-Adressen wie EWS, Autodiscover und OWA, alle mit 401 abgewiesen.", "Hintergrund ist eine .NET-Lücke (CVE-2026-142748), die IIS und ASP.NET betrifft.", "Geprüft werden sollten Patchstand, IIS-Logs und Firewall-Regeln; Exchange 2010 ist ohne Support."],
+    "why": "Kunden mit selbst betriebenem Exchange oder altem Windows-Server sollten Patchstand und Erreichbarkeit aus dem Internet prüfen lassen.",
+    "caveat": "Einzelfallbericht eines Administrators, kein Herstellerhinweis.",
+    "src": "Born's Tech and Windows World", "url": "https://borncity.com/blog/2026/12/20/praxisbericht-nemesiis-in-exchange-protokollen-teil-4/"}
+  ]},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": []},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": [
+   {"tag": "Regulierung", "date": "2026-12-19",
+    "hl": "TKG-Novelle: Bundeswehr soll Vorrang im UHF-Band bekommen, das auch DVB-T2 nutzt",
+    "facts": ["Der Bundestag hat die Novelle am 17. Dezember beschlossen; das Militär drängt auf Mitnutzung oder Vorrang im Bereich 470 bis 512 MHz.", "Dort senden DVB-T2 HD sowie Funkmikrofone und Veranstaltungstechnik.", "Die Initiative Save Our Spectrum kritisiert Rechtsunsicherheit; wer welche Frequenzen ab 1. Januar 2027 nutzen darf, ist offen."],
+    "why": "Für DVB-T2-Kunden ist vorerst nichts zu tun, bei Funkmikrofonen und Veranstaltungstechnik sind Anfragen möglich.",
+    "caveat": "Auswirkungen auf den DVB-T2-Empfang beschreibt der Bericht nicht.",
+    "src": "teltarif", "url": "https://www.teltarif.de/rundfunk-bundeswehr-frequenzen-tkg/news/108732.html"}
+  ]},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": [
+   {"tag": "KI", "date": "2026-12-19",
+    "hl": "ChatGPT steuert den Computer jetzt per Live-Videostream, Pro-Nutzer in Europa ausgenommen",
+    "facts": ["OpenAI startet \"Skydive\" in den ChatGPT-Apps für macOS und Windows.", "Statt einzelner Screenshots wertet ChatGPT einen laufenden Videostream des Bildschirms aus.", "Pro-Nutzer in Europa sind beim Start ausgeschlossen."],
+    "why": "In Deutschland vorerst nicht nutzbar, Kundenfragen dazu lassen sich mit dem Hinweis auf den Europa-Ausschluss beantworten.",
+    "src": "The Decoder", "url": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/"}
+  ]},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": [
+   {"tag": "Bitcoin", "date": "2026-12-18",
+    "hl": "Strategy hält über 26 Milliarden Dollar unrealisierte Verluste, Blocktrainer prüft Kursgrenze",
+    "facts": ["Der Artikel nennt unrealisierte Verluste von mehr als 26 Milliarden US-Dollar.", "Er untersucht, ab welchem Bitcoin-Kurs für das Unternehmen Gefahr besteht, und nennt dafür 16.152 US-Dollar."],
+    "src": "Blocktrainer", "url": "https://www.blocktrainer.de/blog/ab-welchem-bitcoin-kurs-es-fuer-strategy-wirklich-gefaehrlich-wird"}
+  ]}
+ ]
+}

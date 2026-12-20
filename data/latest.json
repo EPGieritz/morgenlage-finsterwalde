@@ -1,40 +1,17 @@
 {
- "date": "2026-12-19",
- "generated": "2026-12-19T05:40:00+01:00",
+ "date": "2026-12-20",
+ "generated": "2026-12-20T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
    "title": "Stadt und Region",
    "dek": "Was in Finsterwalde gerade passiert",
-   "items": [
-    {
-     "tag": "Stadtpolitik",
-     "date": "2026-12-16",
-     "hl": "Stadt legt Grundstein für neues Sozialgebäude des Wirtschaftshofs",
-     "facts": [
-      "Die Stadt investiert 2,49 Millionen Euro in das Gebäude.",
-      "Es soll die Arbeitsbedingungen im Wirtschaftshof verbessern."
-     ],
-     "src": "Stadt Finsterwalde",
-     "url": "https://www.finsterwalde.de/index.php?object=tx,3652.5.1&ModID=7&FID=3652.40872.1"
-    },
-    {
-     "tag": "Kultur",
-     "date": "2026-12-17",
-     "hl": "Karten für das 17. Kammermusik Festival sind als Geschenk erhältlich",
-     "facts": [
-      "Das Festival findet vom 5. bis 21. März 2027 in Finsterwalde statt.",
-      "Die Stadt bewirbt die Tickets als Last-Minute-Weihnachtsgeschenk."
-     ],
-     "src": "Stadt Finsterwalde",
-     "url": "https://www.finsterwalde.de/index.php?object=tx,3652.5.1&ModID=7&FID=3652.40881.1"
-    }
-   ]
+   "items": []
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Kunden, Aufträge, Risiken in der Region",
+   "dek": "Ruhiger Sonntag: keine neuen Meldungen aus Elbe-Elster",
    "items": []
   },
   {
@@ -44,55 +21,71 @@
    "items": [
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-18",
-     "hl": "Angriffe auf Barracuda ESG und SonicWall SMA 1000, Updates liegen vor",
+     "date": "2026-12-19",
+     "hl": "Shelly Cloud nach Einbruch: Zugangsdaten zurücksetzen, Firmware 4.1.15 einspielen",
      "facts": [
-      "Barracuda Email Security Gateway: kritische Lücke ohne Anmeldung, behoben in Version 9.4.0.033.",
-      "SonicWall SMA 1000 (6210, 7210, 8200v): Umgehung der Anmeldung, Firmware 12.4.3-04052 schließt sie; SonicWall sieht Angriffsversuche.",
-      "Auch Drupal (JSON:API) und PingAM werden bzw. wurden angegriffen."
+      "Angreifer hatten am 17. Dezember Zugriff auf Sicherungskopien der Cloud-Kontendatenbank mit E-Mail- und IP-Adressen.",
+      "Passwörter liegen nur als Hash vor; Shelly meldet keine manipulierte Firmware.",
+      "Nutzer sollen Passwort ändern, Firmware 4.1.15 installieren und Cloud-Anbindungen wie Alexa oder Google Home neu verknüpfen."
      ],
-     "why": "Kunden mit Barracuda-Mailgateway oder SonicWall-SMA-Zugang sollten sofort prüfen und die Firmware einspielen.",
-     "caveat": "Bei SonicWall ist ein Missbrauch bei Kunden laut Hersteller nicht bestätigt.",
-     "src": "heise security",
-     "url": "https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html"
+     "why": "Kunden mit Shelly-Schaltern im Smart Home oder Gewerbe sollten angesprochen werden; Vorsicht vor gefälschten Shelly-Mails.",
+     "caveat": "Die Untersuchung läuft noch; Firmware-Updates sind vorübergehend ausgesetzt.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html"
     },
     {
      "tag": "Update",
      "date": "2026-12-18",
-     "hl": "Windows-11-Dezember-Update bricht auf manchen Rechnern mit Fehler 0x800f081f ab",
+     "hl": "Apple schließt hunderte Lücken mit Version 27.3, für iOS 26 gibt es kein Update",
      "facts": [
-      "Betroffen sind einzelne Geräte mit Windows 11 24H2, 25H2 und 26H2.",
-      "Microsoft sieht einen Zusammenhang mit installierten Oktober-Vorschauupdates; die Ursache ist nicht abschließend geklärt.",
-      "Windows Update soll eine Reparatur selbst anstoßen, sonst hilft „Jetzt neu installieren“ unter Wiederherstellung."
+      "iOS, iPadOS, macOS und Safari 27.3 beheben mehrere hundert Schwachstellen, darunter Rechteausweitung und Tastatur-Mitschnitt auf dem Mac.",
+      "Für ein iOS-Sandbox-Problem ist ein Exploit öffentlich, einen Fix gibt es noch nicht.",
+      "Ältere Macs bekommen 26.7.4 oder 15.8.4, die nicht alles schließen."
      ],
-     "why": "Bei Kunden mit fehlgeschlagenem Update zuerst die Reparaturfunktion nutzen, bevor neu installiert wird.",
+     "why": "Firmenkunden mit iPhones und Macs sollten auf 27.3 gehoben werden; bei iOS 26 ist der Wechsel auf 27.3 der einzige Weg.",
+     "caveat": "Ein Hotfix 27.3.1 wird nur vermutet.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/Windows-Update-Fehler-0x800f081f-Reparatur-oder-Ueberinstallation-empfohlen-11566169.html"
+     "url": "https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html"
+    },
+    {
+     "tag": "Update",
+     "date": "2026-12-18",
+     "hl": "Windows 11 25H2/26H2: Bootschleifen nach dem November-Update, Ursache offen",
+     "facts": [
+      "Betroffene Rechner zeigen kurz das Windows-Logo und schalten sich ab; Abgesicherter Modus funktioniert.",
+      "Leser berichten Zusammenhang mit Virtualisierungs-Sicherheit (VBS), teils mit Kaspersky- oder Trend-Micro-Treibern.",
+      "Als Notlösung half in Berichten das Abschalten von VT-x/SVM im BIOS oder von VBS."
+     ],
+     "why": "Bei Kundenrechnern mit Bootproblemen nach Updates zuerst VBS und Sicherheitssoftware prüfen, bevor neu installiert wird.",
+     "caveat": "Eine Ursache ist nicht bestätigt, die Angaben stammen großenteils von Lesern.",
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/18/windows-11-noch-ein-boot-loop-vbs-problem-dez-2026/"
     },
     {
      "tag": "Phishing",
-     "date": "2026-12-18",
-     "hl": "WhatsApp-Betrug nutzt echte Bestelldaten bei Gutscheinen und Reservierungen",
+     "date": "2026-12-19",
+     "hl": "BSI warnt vor KI-gestützter Weihnachts-Phishing-Welle mit Paketgebühren und Gewinnen",
      "facts": [
-      "Täter schreiben nach Gutscheinkauf oder Tischreservierung und kennen teils echte Bestelldaten.",
-      "Sie wollen Kreditkartendaten oder eine Anzahlung von 200 Euro.",
-      "Die Warnung stammt von der österreichischen Plattform Watchlist Internet."
+      "Betrüger imitieren mit KI bekannte Absender; typisch sind angebliche Versandgebühren, Adressbestätigungen und Gutscheine.",
+      "Empfohlen: Sendungsstatus nur über die offizielle Seite prüfen, Zwei-Faktor-Anmeldung und Passkeys nutzen."
      ],
-     "why": "Mitarbeiter und Kunden kurz sensibilisieren: richtige Daten in der Nachricht beweisen keine Echtheit.",
+     "why": "Gute Gelegenheit, Geschäftskunden und Mitarbeiter vor Weihnachten kurz zu sensibilisieren.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/whatsapp-phishing-gutscheine-tischreservierung/news/108694.html"
+     "url": "https://www.teltarif.de/phishing-betrug-weihnachten/news/108730.html"
     },
     {
-     "tag": "Phishing",
-     "date": "2026-12-18",
-     "hl": "Gefälschte apoBank-Briefe mit QR-Code zielen auf Kunden",
+     "tag": "Sicherheitslücke",
+     "date": "2026-12-20",
+     "hl": "Angriffswelle auf IIS und Exchange: Admin sieht massenhaftes Abtasten alter Exchange-Server",
      "facts": [
-      "Betrüger verschicken Schreiben im Namen der apoBank, teils als Einschreiben.",
-      "Auch andere Banken sind von der Masche betroffen."
+      "Ein Praxisbericht schildert automatisierte Zugriffe auf Exchange-Adressen wie EWS, Autodiscover und OWA, alle mit 401 abgewiesen.",
+      "Hintergrund ist eine .NET-Lücke (CVE-2026-142748), die IIS und ASP.NET betrifft.",
+      "Geprüft werden sollten Patchstand, IIS-Logs und Firewall-Regeln; Exchange 2010 ist ohne Support."
      ],
-     "why": "Praxen und Apotheken als typische Bankkunden sollten QR-Codes in Briefen nicht scannen.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html"
+     "why": "Kunden mit selbst betriebenem Exchange oder altem Windows-Server sollten Patchstand und Erreichbarkeit aus dem Internet prüfen lassen.",
+     "caveat": "Einzelfallbericht eines Administrators, kein Herstellerhinweis.",
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/20/praxisbericht-nemesiis-in-exchange-protokollen-teil-4/"
     }
    ]
   },
@@ -100,31 +93,7 @@
    "id": "mobil",
    "title": "Mobilfunk und Netze",
    "dek": "Tarife, Netze, Regeln",
-   "items": [
-    {
-     "tag": "Netz",
-     "date": "2026-12-18",
-     "hl": "Telekom meldet 2,5 Millionen neue Glasfaser-Anschlussmöglichkeiten in 2026",
-     "facts": [
-      "Insgesamt sind 15 Millionen Haushalte und Betriebe anschließbar.",
-      "Viele Verfügbare nutzen den Anschluss noch nicht."
-     ],
-     "why": "Beim Bestandskunden lohnt die Prüfung, ob Glasfaser am Standort schon buchbar ist.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/telekom-glasfaser-netzausbau-jahresbilanz/news/108712.html"
-    },
-    {
-     "tag": "Tarif",
-     "date": "2026-12-18",
-     "hl": "Unlimited Mobile ändert am Montag sein Tarifangebot im Telefónica-Netz",
-     "facts": [
-      "Die aktuellen Unlimited-Tarife ab 17,99 Euro monatlich sind nur bis Montag buchbar.",
-      "Die neuen Konditionen nennt die Meldung nicht."
-     ],
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/unlimited-mobile-unlimited-tarife-letzte-chance/news/108722.html"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ce",
@@ -132,17 +101,18 @@
    "dek": "Markt, Empfang, Handel",
    "items": [
     {
-     "tag": "Empfang",
-     "date": "2026-12-18",
-     "hl": "Astra schaltet zehn Free-TV-Spartensender ab, ein Suchlauf bringt sie nicht zurück",
+     "tag": "Regulierung",
+     "date": "2026-12-19",
+     "hl": "TKG-Novelle: Bundeswehr soll Vorrang im UHF-Band bekommen, das auch DVB-T2 nutzt",
      "facts": [
-      "Betroffen sind unter anderem Serien+, Crime Time und Dyn Sport Mix, auch die HD+-Varianten.",
-      "Die Abschaltung war laut Betreiber geplant; Serien+ stellt den Betrieb ganz ein.",
-      "Zum 1. Januar 2027 starten DMF 1 HD, DMF 3 HD und Telegold HD."
+      "Der Bundestag hat die Novelle am 17. Dezember beschlossen; das Militär drängt auf Mitnutzung oder Vorrang im Bereich 470 bis 512 MHz.",
+      "Dort senden DVB-T2 HD sowie Funkmikrofone und Veranstaltungstechnik.",
+      "Die Initiative Save Our Spectrum kritisiert Rechtsunsicherheit; wer welche Frequenzen ab 1. Januar 2027 nutzen darf, ist offen."
      ],
-     "why": "Kunden, die fehlende Sender melden, brauchen eine Erklärung statt eines neuen Sendersuchlaufs.",
+     "why": "Für DVB-T2-Kunden ist vorerst nichts zu tun, bei Funkmikrofonen und Veranstaltungstechnik sind Anfragen möglich.",
+     "caveat": "Auswirkungen auf den DVB-T2-Empfang beschreibt der Bericht nicht.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/astra-satellit-fernsehen-senderabschaltung-free-tv/news/108709.html"
+     "url": "https://www.teltarif.de/rundfunk-bundeswehr-frequenzen-tkg/news/108732.html"
     }
    ]
   },
@@ -150,7 +120,21 @@
    "id": "ki",
    "title": "Künstliche Intelligenz",
    "dek": "Was für kleine Firmen zählt",
-   "items": []
+   "items": [
+    {
+     "tag": "KI",
+     "date": "2026-12-19",
+     "hl": "ChatGPT steuert den Computer jetzt per Live-Videostream, Pro-Nutzer in Europa ausgenommen",
+     "facts": [
+      "OpenAI startet \"Skydive\" in den ChatGPT-Apps für macOS und Windows.",
+      "Statt einzelner Screenshots wertet ChatGPT einen laufenden Videostream des Bildschirms aus.",
+      "Pro-Nutzer in Europa sind beim Start ausgeschlossen."
+     ],
+     "why": "In Deutschland vorerst nicht nutzbar, Kundenfragen dazu lassen sich mit dem Hinweis auf den Europa-Ausschluss beantworten.",
+     "src": "The Decoder",
+     "url": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/"
+    }
+   ]
   },
   {
    "id": "btc",
@@ -160,33 +144,13 @@
     {
      "tag": "Bitcoin",
      "date": "2026-12-18",
-     "hl": "JPMorgan: Short-Interesse am BlackRock-Bitcoin-ETF auf Rekordniveau",
+     "hl": "Strategy hält über 26 Milliarden Dollar unrealisierte Verluste, Blocktrainer prüft Kursgrenze",
      "facts": [
-      "Der Bericht beschreibt eine stark bärische Positionierung am Markt."
+      "Der Artikel nennt unrealisierte Verluste von mehr als 26 Milliarden US-Dollar.",
+      "Er untersucht, ab welchem Bitcoin-Kurs für das Unternehmen Gefahr besteht, und nennt dafür 16.152 US-Dollar."
      ],
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/neue-jpmorgan-bericht-short-interesse-bei-blackrocks-bitcoin-etf-erreicht-rekordniveau"
-    },
-    {
-     "tag": "Bitcoin",
-     "date": "2026-12-18",
-     "hl": "EU stellt knapp drei Millionen Euro für KI-gestützte Blockchain-Überwachung bereit",
-     "facts": [
-      "Der Artikel fragt nach den Folgen für die Privatsphäre von Bitcoin-Nutzern."
-     ],
-     "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/eu-investiert-drei-millionen-euro-in-ki-gestuetzte-blockchain-ueberwachung"
-    },
-    {
-     "tag": "Bitcoin",
-     "date": "2026-12-18",
-     "hl": "Entwickler stellen überarbeitetes Quantenschutz-Upgrade „Waystone“ vor",
-     "facts": [
-      "Der umstrittene Abschaltmechanismus wurde gestrichen.",
-      "Ein Start Mitte 2027 gilt als möglich."
-     ],
-     "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/waystone-bitcoin-entwickler-streichen-umstrittenen-abschaltmechanismus-aus-kryptografie-upgrade"
+     "url": "https://www.blocktrainer.de/blog/ab-welchem-bitcoin-kurs-es-fuer-strategy-wirklich-gefaehrlich-wird"
     }
    ]
   }
