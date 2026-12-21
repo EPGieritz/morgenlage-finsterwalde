@@ -1,17 +1,29 @@
 {
- "date": "2026-12-20",
- "generated": "2026-12-20T05:40:00+01:00",
+ "date": "2026-12-21",
+ "generated": "2026-12-21T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
    "title": "Stadt und Region",
    "dek": "Was in Finsterwalde gerade passiert",
-   "items": []
+   "items": [
+    {
+     "tag": "Polizei",
+     "date": "2026-12-20",
+     "hl": "Traktoranhänger in Gorden-Staupitz von umzäuntem Grundstück gestohlen",
+     "facts": [
+      "Unbekannte nahmen in der Nacht einen Traktoranhänger von einem eingezäunten Grundstück mit.",
+      "Die Meldung ist in der Rubrik Elbe-Elster eingeordnet."
+     ],
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/gorden/337124/gorden-staupitz-traktoranhaenger-gestohlen.html"
+    }
+   ]
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Ruhiger Sonntag: keine neuen Meldungen aus Elbe-Elster",
+   "dek": "Kunden, Netze, Ausschreibungen",
    "items": []
   },
   {
@@ -21,71 +33,41 @@
    "items": [
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-19",
-     "hl": "Shelly Cloud nach Einbruch: Zugangsdaten zurücksetzen, Firmware 4.1.15 einspielen",
+     "date": "2026-12-18",
+     "hl": "VMware: 13 Lücken, drei erlauben den Ausbruch aus virtuellen Maschinen",
      "facts": [
-      "Angreifer hatten am 17. Dezember Zugriff auf Sicherungskopien der Cloud-Kontendatenbank mit E-Mail- und IP-Adressen.",
-      "Passwörter liegen nur als Hash vor; Shelly meldet keine manipulierte Firmware.",
-      "Nutzer sollen Passwort ändern, Firmware 4.1.15 installieren und Cloud-Anbindungen wie Alexa oder Google Home neu verknüpfen."
+      "Drei kritische Lücken (CVSS 9.3) ermöglichen Codeausführung auf dem Host, setzen aber Admin-Rechte in der VM und je eine bestimmte Konfiguration voraus.",
+      "Betroffen sind unter anderem ESX, vCenter, Workstation und Fusion; Patches liegen vor.",
+      "Angriffe sind laut Bericht bisher nicht bekannt."
      ],
-     "why": "Kunden mit Shelly-Schaltern im Smart Home oder Gewerbe sollten angesprochen werden; Vorsicht vor gefälschten Shelly-Mails.",
-     "caveat": "Die Untersuchung läuft noch; Firmware-Updates sind vorübergehend ausgesetzt.",
+     "why": "Kunden mit eigenem Server auf VMware sollten die Updates einplanen; für vCenter 9.0.x fehlt der Patch noch.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html"
+     "url": "https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html"
     },
     {
-     "tag": "Update",
-     "date": "2026-12-18",
-     "hl": "Apple schließt hunderte Lücken mit Version 27.3, für iOS 26 gibt es kein Update",
+     "tag": "Support-Ende",
+     "date": "2026-12-21",
+     "hl": "Office Online Server erhält ab 31. Dezember keine Updates mehr",
      "facts": [
-      "iOS, iPadOS, macOS und Safari 27.3 beheben mehrere hundert Schwachstellen, darunter Rechteausweitung und Tastatur-Mitschnitt auf dem Mac.",
-      "Für ein iOS-Sandbox-Problem ist ein Exploit öffentlich, einen Fix gibt es noch nicht.",
-      "Ältere Macs bekommen 26.7.4 oder 15.8.4, die nicht alles schließen."
+      "Microsoft beendet zum Jahresende Fehlerkorrekturen und Support für den Office Online Server.",
+      "Als Weg gilt die Migration zu Microsoft 365 oder einer anderen unterstützten Lösung; bis dahin hilft Microsofts Sicherheitsleitfaden."
      ],
-     "why": "Firmenkunden mit iPhones und Macs sollten auf 27.3 gehoben werden; bei iOS 26 ist der Wechsel auf 27.3 der einzige Weg.",
-     "caveat": "Ein Hotfix 27.3.1 wird nur vermutet.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html"
-    },
-    {
-     "tag": "Update",
-     "date": "2026-12-18",
-     "hl": "Windows 11 25H2/26H2: Bootschleifen nach dem November-Update, Ursache offen",
-     "facts": [
-      "Betroffene Rechner zeigen kurz das Windows-Logo und schalten sich ab; Abgesicherter Modus funktioniert.",
-      "Leser berichten Zusammenhang mit Virtualisierungs-Sicherheit (VBS), teils mit Kaspersky- oder Trend-Micro-Treibern.",
-      "Als Notlösung half in Berichten das Abschalten von VT-x/SVM im BIOS oder von VBS."
-     ],
-     "why": "Bei Kundenrechnern mit Bootproblemen nach Updates zuerst VBS und Sicherheitssoftware prüfen, bevor neu installiert wird.",
-     "caveat": "Eine Ursache ist nicht bestätigt, die Angaben stammen großenteils von Lesern.",
+     "why": "Kunden mit eigenem Office Online Server brauchen jetzt einen Migrationsplan, das ist ein Beratungsanlass.",
      "src": "Born's Tech and Windows World",
-     "url": "https://borncity.com/blog/2026/12/18/windows-11-noch-ein-boot-loop-vbs-problem-dez-2026/"
+     "url": "https://borncity.com/blog/2026/12/21/office-online-server-erreicht-am-31-12-2026-end-of-support/"
     },
     {
      "tag": "Phishing",
-     "date": "2026-12-19",
-     "hl": "BSI warnt vor KI-gestützter Weihnachts-Phishing-Welle mit Paketgebühren und Gewinnen",
-     "facts": [
-      "Betrüger imitieren mit KI bekannte Absender; typisch sind angebliche Versandgebühren, Adressbestätigungen und Gutscheine.",
-      "Empfohlen: Sendungsstatus nur über die offizielle Seite prüfen, Zwei-Faktor-Anmeldung und Passkeys nutzen."
-     ],
-     "why": "Gute Gelegenheit, Geschäftskunden und Mitarbeiter vor Weihnachten kurz zu sensibilisieren.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/phishing-betrug-weihnachten/news/108730.html"
-    },
-    {
-     "tag": "Sicherheitslücke",
      "date": "2026-12-20",
-     "hl": "Angriffswelle auf IIS und Exchange: Admin sieht massenhaftes Abtasten alter Exchange-Server",
+     "hl": "Trivago Deals: Phishing-Mails zu Hotelbuchungen nach mutmaßlichem Datenleck",
      "facts": [
-      "Ein Praxisbericht schildert automatisierte Zugriffe auf Exchange-Adressen wie EWS, Autodiscover und OWA, alle mit 401 abgewiesen.",
-      "Hintergrund ist eine .NET-Lücke (CVE-2026-142748), die IIS und ASP.NET betrifft.",
-      "Geprüft werden sollten Patchstand, IIS-Logs und Firewall-Regeln; Exchange 2010 ist ohne Support."
+      "Kunden der Buchungsplattform erhalten Phishing-Mails zu Hotelbuchungen.",
+      "Ein IT-Vorfall bei Trivago Deals gilt als wahrscheinliche Ursache."
      ],
-     "why": "Kunden mit selbst betriebenem Exchange oder altem Windows-Server sollten Patchstand und Erreichbarkeit aus dem Internet prüfen lassen.",
-     "caveat": "Einzelfallbericht eines Administrators, kein Herstellerhinweis.",
-     "src": "Born's Tech and Windows World",
-     "url": "https://borncity.com/blog/2026/12/20/praxisbericht-nemesiis-in-exchange-protokollen-teil-4/"
+     "why": "Mitarbeiter mit Geschäftsreisen sollten Buchungsmails kritisch prüfen.",
+     "caveat": "Ursache laut heise nur offenbar ein Datenleck.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html"
     }
    ]
   },
@@ -93,7 +75,32 @@
    "id": "mobil",
    "title": "Mobilfunk und Netze",
    "dek": "Tarife, Netze, Regeln",
-   "items": []
+   "items": [
+    {
+     "tag": "Netz",
+     "date": "2026-12-18",
+     "hl": "Telekom: Nur etwa 18 Prozent der möglichen Glasfaseranschlüsse sind aktiv",
+     "facts": [
+      "Die Telekom kann 15 Millionen Haushalte und Firmen mit Glasfaser erreichen, 2,5 Millionen mehr als zu Jahresbeginn.",
+      "Für 2027 sind weitere 2,5 Millionen geplant; mehr Mehrfamilienhäuser sollen vollständig angeschlossen werden."
+     ],
+     "why": "Viele verfügbare Anschlüsse sind ungenutzt, also Beratungspotenzial für Kunden mit Glasfaser vor der Tür.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/telekom-glasfaser-netzausbau-jahresbilanz/news/108712.html"
+    },
+    {
+     "tag": "Tarif",
+     "date": "2026-12-20",
+     "hl": "Aldi Talk: Starter-Set mit Unlimited-Tarif bis Silvester für 99 Cent",
+     "facts": [
+      "Neukunden erhalten vier Wochen den größten Unlimited-Tarif.",
+      "Die Aktion läuft bis Silvester."
+     ],
+     "why": "Kunden könnten nach dem Angebot fragen.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/alditalk-unlimited-prepaid-aktion-starterset/news/108545.html"
+    }
+   ]
   },
   {
    "id": "ce",
@@ -101,16 +108,14 @@
    "dek": "Markt, Empfang, Handel",
    "items": [
     {
-     "tag": "Regulierung",
-     "date": "2026-12-19",
-     "hl": "TKG-Novelle: Bundeswehr soll Vorrang im UHF-Band bekommen, das auch DVB-T2 nutzt",
+     "tag": "Empfang",
+     "date": "2026-12-17",
+     "hl": "Bundestag beschließt TKG-Novelle mit Vorrang für die Bundeswehr im UHF-Band",
      "facts": [
-      "Der Bundestag hat die Novelle am 17. Dezember beschlossen; das Militär drängt auf Mitnutzung oder Vorrang im Bereich 470 bis 512 MHz.",
-      "Dort senden DVB-T2 HD sowie Funkmikrofone und Veranstaltungstechnik.",
-      "Die Initiative Save Our Spectrum kritisiert Rechtsunsicherheit; wer welche Frequenzen ab 1. Januar 2027 nutzen darf, ist offen."
+      "Betroffen ist der Bereich 470 bis 512 MHz, den auch DVB-T2 HD und drahtlose Mikrofone nutzen.",
+      "Konkrete Einschränkungen für DVB-T2 nennt der Bericht nicht."
      ],
-     "why": "Für DVB-T2-Kunden ist vorerst nichts zu tun, bei Funkmikrofonen und Veranstaltungstechnik sind Anfragen möglich.",
-     "caveat": "Auswirkungen auf den DVB-T2-Empfang beschreibt der Bericht nicht.",
+     "why": "Kunden könnten zur Zukunft von DVB-T2 fragen; es gibt noch keine konkreten Änderungen.",
      "src": "teltarif",
      "url": "https://www.teltarif.de/rundfunk-bundeswehr-frequenzen-tkg/news/108732.html"
     }
@@ -120,21 +125,7 @@
    "id": "ki",
    "title": "Künstliche Intelligenz",
    "dek": "Was für kleine Firmen zählt",
-   "items": [
-    {
-     "tag": "KI",
-     "date": "2026-12-19",
-     "hl": "ChatGPT steuert den Computer jetzt per Live-Videostream, Pro-Nutzer in Europa ausgenommen",
-     "facts": [
-      "OpenAI startet \"Skydive\" in den ChatGPT-Apps für macOS und Windows.",
-      "Statt einzelner Screenshots wertet ChatGPT einen laufenden Videostream des Bildschirms aus.",
-      "Pro-Nutzer in Europa sind beim Start ausgeschlossen."
-     ],
-     "why": "In Deutschland vorerst nicht nutzbar, Kundenfragen dazu lassen sich mit dem Hinweis auf den Europa-Ausschluss beantworten.",
-     "src": "The Decoder",
-     "url": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/"
-    }
-   ]
+   "items": []
   },
   {
    "id": "btc",
@@ -143,14 +134,14 @@
    "items": [
     {
      "tag": "Bitcoin",
-     "date": "2026-12-18",
-     "hl": "Strategy hält über 26 Milliarden Dollar unrealisierte Verluste, Blocktrainer prüft Kursgrenze",
+     "date": "2026-12-20",
+     "hl": "Entwickler stellen mit „Hashstone“ eine Alternative zum Waystone-Upgrade vor",
      "facts": [
-      "Der Artikel nennt unrealisierte Verluste von mehr als 26 Milliarden US-Dollar.",
-      "Er untersucht, ab welchem Bitcoin-Kurs für das Unternehmen Gefahr besteht, und nennt dafür 16.152 US-Dollar."
+      "Das Kryptografie-Upgrade soll Bitcoin gegen Quantencomputer absichern.",
+      "Der Beitrag vergleicht Hashstone mit dem Vorschlag Waystone."
      ],
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/ab-welchem-bitcoin-kurs-es-fuer-strategy-wirklich-gefaehrlich-wird"
+     "url": "https://www.blocktrainer.de/blog/bitcoin-entwickler-stellen-alternatives-kryptografie-upgrade-hashstone-vor"
     }
    ]
   }

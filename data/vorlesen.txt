@@ -1,14 +1,15 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Sonntag, 20. Dezember 2026. 8 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Montag, 21. Dezember 2026. 8 Meldungen.
+Stadt und Region.
+Traktoranhänger in Gorden-Staupitz von umzäuntem Grundstück gestohlen.
 IT-Sicherheit und Störungen.
-Shelly Cloud nach Einbruch: Zugangsdaten zurücksetzen, Firmware 4.1.15 einspielen.
-Apple schließt hunderte Lücken mit Version 27.3, für iOS 26 gibt es kein Update.
-Windows 11 25H2/26H2: Bootschleifen nach dem November-Update, Ursache offen.
-BSI warnt vor KI-gestützter Weihnachts-Phishing-Welle mit Paketgebühren und Gewinnen.
-Angriffswelle auf IIS und Exchange: Admin sieht massenhaftes Abtasten alter Exchange-Server.
+VMware: 13 Lücken, drei erlauben den Ausbruch aus virtuellen Maschinen.
+Office Online Server erhält ab 31. Dezember keine Updates mehr.
+Trivago Deals: Phishing-Mails zu Hotelbuchungen nach mutmaßlichem Datenleck.
+Mobilfunk und Netze.
+Telekom: Nur etwa 18 Prozent der möglichen Glasfaseranschlüsse sind aktiv.
+Aldi Talk: Starter-Set mit Unlimited-Tarif bis Silvester für 99 Cent.
 Unterhaltungselektronik.
-TKG-Novelle: Bundeswehr soll Vorrang im UHF-Band bekommen, das auch DVB-T2 nutzt.
-Künstliche Intelligenz.
-ChatGPT steuert den Computer jetzt per Live-Videostream, Pro-Nutzer in Europa ausgenommen.
+Bundestag beschließt TKG-Novelle mit Vorrang für die Bundeswehr im UHF-Band.
 Bitcoin.
-Strategy hält über 26 Milliarden Dollar unrealisierte Verluste, Blocktrainer prüft Kursgrenze.
+Entwickler stellen mit „Hashstone“ eine Alternative zum Waystone-Upgrade vor.
 Details stehen auf der Seite.
