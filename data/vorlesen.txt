@@ -1,15 +1,20 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Montag, 21. Dezember 2026. 8 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Dienstag, 22. Dezember 2026. 12 Meldungen.
 Stadt und Region.
-Traktoranhänger in Gorden-Staupitz von umzäuntem Grundstück gestohlen.
+Herzberg: Vier Autos brennen im Nixweg aus, Pyrotechnik als Auslöser vermutet.
+Kreisverwaltung Elbe-Elster nennt Zeiten für Straßenverkehrsamt und Museen zwischen den Jahren.
 IT-Sicherheit und Störungen.
-VMware: 13 Lücken, drei erlauben den Ausbruch aus virtuellen Maschinen.
-Office Online Server erhält ab 31. Dezember keine Updates mehr.
-Trivago Deals: Phishing-Mails zu Hotelbuchungen nach mutmaßlichem Datenleck.
+Mitel MiCollab wird aktiv angegriffen, Update 10.3 HF1 liegt vor.
+Keycloak-Lücke erlaubt Übernahme beliebiger Konten, Exploit ist öffentlich.
+Ivanti legt alle ITSM-Cloud-Umgebungen nach Sicherheitsvorfall still.
+Gefälschte ELSTER-Mails drohen mit Frist bis Heiligabend.
+Landgericht Paderborn: Keine Ende-zu-Ende-Pflicht bei Rechnungen per E-Mail.
 Mobilfunk und Netze.
-Telekom: Nur etwa 18 Prozent der möglichen Glasfaseranschlüsse sind aktiv.
-Aldi Talk: Starter-Set mit Unlimited-Tarif bis Silvester für 99 Cent.
+Unlimited Mobile erhöht Preise im Telefónica-Netz, freenet Unlimited L kostet dauerhaft 24,99 Euro.
+Bahn muss mit Netzbetreibern über Mobilfunk-Mitnutzung verhandeln, sonst greift die Netzagentur ein.
 Unterhaltungselektronik.
-Bundestag beschließt TKG-Novelle mit Vorrang für die Bundeswehr im UHF-Band.
+Pluto TV streamt DMAX, TLC, HGTV und TELE 5 kostenlos.
+Künstliche Intelligenz.
+Anthropic startet Claude Opus 5.6 und Sonnet 5.6 mit besserem Computer Use.
 Bitcoin.
-Entwickler stellen mit „Hashstone“ eine Alternative zum Waystone-Upgrade vor.
+Adam Back hält eine Bewegung von Satoshis Coins für möglich.
 Details stehen auf der Seite.

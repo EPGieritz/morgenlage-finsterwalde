@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "generated": "2026-12-21T05:40:00+01:00",
+ "date": "2026-12-22",
+ "generated": "2026-12-22T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
@@ -9,21 +9,35 @@
    "items": [
     {
      "tag": "Polizei",
-     "date": "2026-12-20",
-     "hl": "Traktoranhänger in Gorden-Staupitz von umzäuntem Grundstück gestohlen",
+     "date": "2026-12-21",
+     "hl": "Herzberg: Vier Autos brennen im Nixweg aus, Pyrotechnik als Auslöser vermutet",
      "facts": [
-      "Unbekannte nahmen in der Nacht einen Traktoranhänger von einem eingezäunten Grundstück mit.",
-      "Die Meldung ist in der Rubrik Elbe-Elster eingeordnet."
+      "Am frühen Samstagmorgen brannten vier Autos vollständig aus, zwei weitere wurden beschädigt.",
+      "Die Polizeidirektion Süd beziffert den Schaden auf rund zehntausend Euro oder mehr.",
+      "Nach ersten Erkenntnissen löste Pyrotechnik das Feuer aus; die Kriminalpolizei ermittelt."
      ],
+     "caveat": "Ob die Pyrotechnik absichtlich gezündet wurde, ist unklar.",
      "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/gorden/337124/gorden-staupitz-traktoranhaenger-gestohlen.html"
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/herzberg/337254/brand-in-herzberg-sechs-autos-nixweg-pyrotechnik.html"
+    },
+    {
+     "tag": "Termin",
+     "date": "2026-12-21",
+     "hl": "Kreisverwaltung Elbe-Elster nennt Zeiten für Straßenverkehrsamt und Museen zwischen den Jahren",
+     "facts": [
+      "Die Kreisverwaltung ist zwischen den Jahren grundsätzlich zu den regulären Zeiten geöffnet.",
+      "Das Straßenverkehrsamt (Bad Liebenwerda und Finsterwalde) hat am 22. und 29. Dezember von 8 bis 12 und 13 bis 18 Uhr sowie am 28. Dezember von 8 bis 12 Uhr geöffnet.",
+      "Die Kreisvolkshochschule ist vom 24. Dezember bis 3. Januar geschlossen, die Museen nur am 24., 25. und 31. Dezember."
+     ],
+     "src": "Landkreis Elbe-Elster",
+     "url": "https://www.lkee.de/index.php?object=tx,2112.1&ModID=7&FID=2112.6262.1"
     }
    ]
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Kunden, Netze, Ausschreibungen",
+   "dek": "Kunden, Aufträge, Risiken in der Region",
    "items": []
   },
   {
@@ -33,41 +47,70 @@
    "items": [
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-18",
-     "hl": "VMware: 13 Lücken, drei erlauben den Ausbruch aus virtuellen Maschinen",
+     "date": "2026-12-21",
+     "hl": "Mitel MiCollab wird aktiv angegriffen, Update 10.3 HF1 liegt vor",
      "facts": [
-      "Drei kritische Lücken (CVSS 9.3) ermöglichen Codeausführung auf dem Host, setzen aber Admin-Rechte in der VM und je eine bestimmte Konfiguration voraus.",
-      "Betroffen sind unter anderem ESX, vCenter, Workstation und Fusion; Patches liegen vor.",
-      "Angriffe sind laut Bericht bisher nicht bekannt."
+      "Mitel bestätigte am 17. Dezember Angriffe auf MiCollab; die US-Behörde CISA führt die Lücken seit 18. Dezember als aktiv ausgenutzt.",
+      "Betroffen sind acht Schwachstellen, zwei davon kritisch (CVSS 9,9 und 9,0), eine ohne Anmeldung nutzbar.",
+      "Behoben wird das mit MiCollab 10.3 HF1 (10.3.0.105) und MiVB SVI R2.1.0.9-06; zusätzliche Härtung schränkt Funktionen ein."
      ],
-     "why": "Kunden mit eigenem Server auf VMware sollten die Updates einplanen; für vCenter 9.0.x fehlt der Patch noch.",
+     "why": "Kunden mit Mitel-Telefonanlagen sollten umgehend auf das Update gebracht oder vom Internet getrennt werden.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html"
+     "url": "https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html"
     },
     {
-     "tag": "Support-Ende",
+     "tag": "Sicherheitslücke",
      "date": "2026-12-21",
-     "hl": "Office Online Server erhält ab 31. Dezember keine Updates mehr",
+     "hl": "Keycloak-Lücke erlaubt Übernahme beliebiger Konten, Exploit ist öffentlich",
      "facts": [
-      "Microsoft beendet zum Jahresende Fehlerkorrekturen und Support für den Office Online Server.",
-      "Als Weg gilt die Migration zu Microsoft 365 oder einer anderen unterstützten Lösung; bis dahin hilft Microsofts Sicherheitsleitfaden."
+      "Die Lücke CVE-2026-127227 (CVSS 9,6) lässt Angreifer ohne Passwort und Mehrfaktor als beliebiger lokaler Nutzer anmelden, auch als Admin.",
+      "Voraussetzung sind ein Konto bei einem verknüpften externen Identitätsanbieter, der Benutzername des Opfers und aktivierte Passwort-Rücksetzung.",
+      "Behoben in Keycloak 26.8.3; empfohlen wird 26.8.4."
      ],
-     "why": "Kunden mit eigenem Office Online Server brauchen jetzt einen Migrationsplan, das ist ein Beratungsanlass.",
+     "why": "Betrifft Kunden, die Keycloak als Single-Sign-on selbst betreiben, dort ist das Update dringend.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html"
+    },
+    {
+     "tag": "Sicherheitslücke",
+     "date": "2026-12-21",
+     "hl": "Ivanti legt alle ITSM-Cloud-Umgebungen nach Sicherheitsvorfall still",
+     "facts": [
+      "Ivanti hat alle Cloud-Umgebungen des IT-Service-Managements ausgesetzt, nachdem ab dem 17. Dezember verdächtige Aktivitäten auftraten.",
+      "Microsoft beobachtet seit dem 19. Dezember eine Kampagne gegen Ivanti-Dienstprinzipale in Entra-ID-Mandanten.",
+      "Empfohlen wird, Anmeldungen der Dienstprinzipale zu prüfen und möglicherweise betroffene Geheimnisse zu erneuern."
+     ],
+     "why": "Kunden mit Ivanti-ITSM und Entra-Anbindung sollten Zugangsdaten rotieren und Anmeldeprotokolle prüfen.",
+     "caveat": "Die Untersuchung läuft; eine CVE-Nummer nennt die Quelle nicht, Ivanti geht nicht von einer Zero-Day-Lücke aus.",
      "src": "Born's Tech and Windows World",
-     "url": "https://borncity.com/blog/2026/12/21/office-online-server-erreicht-am-31-12-2026-end-of-support/"
+     "url": "https://borncity.com/blog/2026/12/21/angriffe-auf-ivanti-it-service-management-20-21-12-2026/"
     },
     {
      "tag": "Phishing",
-     "date": "2026-12-20",
-     "hl": "Trivago Deals: Phishing-Mails zu Hotelbuchungen nach mutmaßlichem Datenleck",
+     "date": "2026-12-21",
+     "hl": "Gefälschte ELSTER-Mails drohen mit Frist bis Heiligabend",
      "facts": [
-      "Kunden der Buchungsplattform erhalten Phishing-Mails zu Hotelbuchungen.",
-      "Ein IT-Vorfall bei Trivago Deals gilt als wahrscheinliche Ursache."
+      "Die Mails mit dem Betreff „Ihre Steuererstattung ist in Bearbeitung“ fordern persönliche Daten über ein Formular.",
+      "Die Verbraucherzentrale warnt; ELSTER informiert laut Finanzverwaltung nicht per E-Mail über Erstattungen.",
+      "Empfohlen wird, keine Links zu öffnen und die Mail als Spam zu verschieben."
      ],
-     "why": "Mitarbeiter mit Geschäftsreisen sollten Buchungsmails kritisch prüfen.",
-     "caveat": "Ursache laut heise nur offenbar ein Datenleck.",
+     "why": "Mitarbeiter und Kunden mit ELSTER-Zugang sollten gewarnt werden, da Betrüger die Weihnachtszeit nutzen.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/elster-phishing-steuererstattung-betrug/news/108777.html"
+    },
+    {
+     "tag": "Recht",
+     "date": "2026-12-21",
+     "hl": "Landgericht Paderborn: Keine Ende-zu-Ende-Pflicht bei Rechnungen per E-Mail",
+     "facts": [
+      "Das Gericht wies im Februar 2026 die Schadenersatzklage eines Käufers ab, der nach manipulierter Rechnungs-Mail auf ein falsches Konto gezahlt hatte; das Urteil ist rechtskräftig.",
+      "Das Landgericht sah weder nach Zivilrecht noch nach DSGVO eine Pflicht zur Ende-zu-Ende-Verschlüsselung.",
+      "Andere Gerichte entschieden strenger, etwa das Landgericht Frankenthal und das OLG Schleswig."
+     ],
+     "why": "Die Rechtslage bleibt uneinheitlich; Firmen, die Rechnungen per Mail verschicken, sollten Transportverschlüsselung und Kontoänderungs-Prüfung einrichten.",
+     "caveat": "Keine Rechtsberatung; Gerichte urteilen uneinheitlich.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html"
+     "url": "https://www.heise.de/news/Urteil-Keine-Ende-zu-Ende-Pflicht-bei-Rechnungen-11568622.html"
     }
    ]
   },
@@ -77,28 +120,30 @@
    "dek": "Tarife, Netze, Regeln",
    "items": [
     {
-     "tag": "Netz",
-     "date": "2026-12-18",
-     "hl": "Telekom: Nur etwa 18 Prozent der möglichen Glasfaseranschlüsse sind aktiv",
+     "tag": "Tarif",
+     "date": "2026-12-21",
+     "hl": "Unlimited Mobile erhöht Preise im Telefónica-Netz, freenet Unlimited L kostet dauerhaft 24,99 Euro",
      "facts": [
-      "Die Telekom kann 15 Millionen Haushalte und Firmen mit Glasfaser erreichen, 2,5 Millionen mehr als zu Jahresbeginn.",
-      "Für 2027 sind weitere 2,5 Millionen geplant; mehr Mehrfamilienhäuser sollen vollständig angeschlossen werden."
+      "Unlimited Advanced kostet nun 19,99 Euro (plus 2 Euro), Unlimited M 24,99 Euro (zuvor 19,99 Euro), Unlimited L bleibt bei 29,99 Euro.",
+      "Als Alternative nennt teltarif freenet Unlimited L mit 300 MBit/s für dauerhaft 24,99 Euro, monatlich kündbar.",
+      "Vertragsbeginn für das freenet-Angebot ist bis 31. Dezember 2026 wählbar."
      ],
-     "why": "Viele verfügbare Anschlüsse sind ungenutzt, also Beratungspotenzial für Kunden mit Glasfaser vor der Tür.",
+     "why": "Kunden mit Unlimited-Mobile-Tarifen werden nach Alternativen fragen.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/telekom-glasfaser-netzausbau-jahresbilanz/news/108712.html"
+     "url": "https://www.teltarif.de/unlimited-mobile-freenet-300mbits-unlimited/news/108781.html"
     },
     {
-     "tag": "Tarif",
-     "date": "2026-12-20",
-     "hl": "Aldi Talk: Starter-Set mit Unlimited-Tarif bis Silvester für 99 Cent",
+     "tag": "Regulierung",
+     "date": "2026-12-21",
+     "hl": "Bahn muss mit Netzbetreibern über Mobilfunk-Mitnutzung verhandeln, sonst greift die Netzagentur ein",
      "facts": [
-      "Neukunden erhalten vier Wochen den größten Unlimited-Tarif.",
-      "Die Aktion läuft bis Silvester."
+      "Der Bundestag beschloss am 17. Dezember eine TKG-Änderung: Bahnunternehmen müssen über gemeinsame Nutzung von Strecken, Tunneln, Bahnhöfen und Zügen verhandeln.",
+      "Gibt es nach vier Monaten keine Einigung, kann die Bundesnetzagentur die Mitnutzung anordnen.",
+      "Stromnetzbetreiber sollen neue Mobilfunkstandorte vorrangig anschließen."
      ],
-     "why": "Kunden könnten nach dem Angebot fragen.",
+     "why": "Mittelfristig kann das Funklöcher an Bahnstrecken verringern, ein Ausbauplan fehlt jedoch.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/alditalk-unlimited-prepaid-aktion-starterset/news/108545.html"
+     "url": "https://www.teltarif.de/infrastruktur-bahn-zug/news/108785.html"
     }
    ]
   },
@@ -109,15 +154,15 @@
    "items": [
     {
      "tag": "Empfang",
-     "date": "2026-12-17",
-     "hl": "Bundestag beschließt TKG-Novelle mit Vorrang für die Bundeswehr im UHF-Band",
+     "date": "2026-12-21",
+     "hl": "Pluto TV streamt DMAX, TLC, HGTV und TELE 5 kostenlos",
      "facts": [
-      "Betroffen ist der Bereich 470 bis 512 MHz, den auch DVB-T2 HD und drahtlose Mikrofone nutzen.",
-      "Konkrete Einschränkungen für DVB-T2 nennt der Bericht nicht."
+      "Die vier Sender sind ab sofort ohne Registrierung bei Pluto TV in Deutschland, Österreich und der Schweiz verfügbar.",
+      "Hinzu kommen drei VoD-Kanäle mit über 400 Stunden Programm."
      ],
-     "why": "Kunden könnten zur Zukunft von DVB-T2 fragen; es gibt noch keine konkreten Änderungen.",
+     "why": "Kunden mit Smart-TV fragen nach kostenlosen Streaming-Alternativen, wenn Sender im Sat-Empfang wegfallen.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/rundfunk-bundeswehr-frequenzen-tkg/news/108732.html"
+     "url": "https://www.teltarif.de/streaming-fernsehen-pluto-tv-tele5/news/108786.html"
     }
    ]
   },
@@ -125,7 +170,21 @@
    "id": "ki",
    "title": "Künstliche Intelligenz",
    "dek": "Was für kleine Firmen zählt",
-   "items": []
+   "items": [
+    {
+     "tag": "KI",
+     "date": "2026-12-21",
+     "hl": "Anthropic startet Claude Opus 5.6 und Sonnet 5.6 mit besserem Computer Use",
+     "facts": [
+      "Die beiden neuen Modelle bringen laut The Decoder besseres Computer Use und visuelles Verständnis.",
+      "Die Token-Preise bleiben unverändert; Sonnet 5.6 wird zum kostenlosen Standardmodell."
+     ],
+     "why": "Kunden, die Claude nutzen, bekommen automatisch das neue Standardmodell.",
+     "caveat": "Zusammenfassung stützt sich auf die Startseite von The Decoder, der Einzelartikel wurde nicht abgerufen.",
+     "src": "The Decoder",
+     "url": "https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/"
+    }
+   ]
   },
   {
    "id": "btc",
@@ -134,14 +193,14 @@
    "items": [
     {
      "tag": "Bitcoin",
-     "date": "2026-12-20",
-     "hl": "Entwickler stellen mit „Hashstone“ eine Alternative zum Waystone-Upgrade vor",
+     "date": "2026-12-21",
+     "hl": "Adam Back hält eine Bewegung von Satoshis Coins für möglich",
      "facts": [
-      "Das Kryptografie-Upgrade soll Bitcoin gegen Quantencomputer absichern.",
-      "Der Beitrag vergleicht Hashstone mit dem Vorschlag Waystone."
+      "Back schrieb auf X, Satoshi Nakamoto werde seine geschätzt 1,1 Millionen BTC eines Tages bewegen, und räumte ein, das sei Spekulation.",
+      "Polymarket sieht die Wahrscheinlichkeit einer Bewegung bis Ende 2027 bei 25 Prozent."
      ],
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/bitcoin-entwickler-stellen-alternatives-kryptografie-upgrade-hashstone-vor"
+     "url": "https://www.blocktrainer.de/blog/adam-back-glaubt-dass-satoshi-nakamoto-seine-coins-wieder-bewegen-wird"
     }
    ]
   }
