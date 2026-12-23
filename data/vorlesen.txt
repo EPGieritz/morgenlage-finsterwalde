@@ -1,20 +1,14 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Dienstag, 22. Dezember 2026. 12 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Mittwoch, 23. Dezember 2026. 8 Meldungen.
 Stadt und Region.
-Herzberg: Vier Autos brennen im Nixweg aus, Pyrotechnik als Auslöser vermutet.
-Kreisverwaltung Elbe-Elster nennt Zeiten für Straßenverkehrsamt und Museen zwischen den Jahren.
+Dachstuhl eines leerstehenden Hauses in Nehesdorf brennt nachts ab.
 IT-Sicherheit und Störungen.
-Mitel MiCollab wird aktiv angegriffen, Update 10.3 HF1 liegt vor.
-Keycloak-Lücke erlaubt Übernahme beliebiger Konten, Exploit ist öffentlich.
-Ivanti legt alle ITSM-Cloud-Umgebungen nach Sicherheitsvorfall still.
-Gefälschte ELSTER-Mails drohen mit Frist bis Heiligabend.
-Landgericht Paderborn: Keine Ende-zu-Ende-Pflicht bei Rechnungen per E-Mail.
-Mobilfunk und Netze.
-Unlimited Mobile erhöht Preise im Telefónica-Netz, freenet Unlimited L kostet dauerhaft 24,99 Euro.
-Bahn muss mit Netzbetreibern über Mobilfunk-Mitnutzung verhandeln, sonst greift die Netzagentur ein.
+Apple schließt ausgenutzte Lücke im Backup-Dienst mit Version 27.3.1.
+Samba: Kritische Lücke gibt Passwort-Hashes an anonyme Angreifer preis.
+Nextcloud: 2FA lässt sich bei SQLite-Installationen umgehen.
+Afterbuy fährt nach Cyberangriff wieder hoch, Händler müssen Zugänge erneuern.
 Unterhaltungselektronik.
-Pluto TV streamt DMAX, TLC, HGTV und TELE 5 kostenlos.
-Künstliche Intelligenz.
-Anthropic startet Claude Opus 5.6 und Sonnet 5.6 mit besserem Computer Use.
+tagesschau24 endet am 31. Dezember, Nachfolger „tagesschau live“ nur im Stream.
 Bitcoin.
-Adam Back hält eine Bewegung von Satoshis Coins für möglich.
+Anthropic veröffentlicht Claude-Analysen zum geplanten Krypto-Upgrade von Bitcoin.
+EPOQUE: Neues Verfahren soll Bitcoin ohne Soft Fork mehr Privatsphäre bringen.
 Details stehen auf der Seite.

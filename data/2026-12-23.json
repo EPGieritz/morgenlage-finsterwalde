@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T05:40:00+01:00",
+ "sections": [
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": [
+   {"tag": "Polizei", "date": "2026-12-22",
+    "hl": "Dachstuhl eines leerstehenden Hauses in Nehesdorf brennt nachts ab",
+    "facts": ["Der Brand in der Pestalozzistraße wurde am Montagabend gegen 23:25 Uhr gemeldet und erfasste binnen Minuten den gesamten Dachstuhl.", "Feuerwehren aus Finsterwalde, Sonnewalde und dem Amt Elsterland waren mehrere Stunden im Einsatz; Nachbargebäude wurden geschützt.", "Zu Schaden, Verletzten und Ursache nennt die Meldung nichts."],
+    "caveat": "Schadenshöhe und Brandursache sind laut Quelle nicht bekannt.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/finsterwalde/337350/brand-in-finsterwalde-nehesdorf-dachstuhl-leerstehendes-haus.html"}
+  ]},
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Aus Wirtschaft und Region: heute keine neuen Meldungen", "items": []},
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": [
+   {"tag": "Sicherheitslücke", "date": "2026-12-22",
+    "hl": "Apple schließt ausgenutzte Lücke im Backup-Dienst mit Version 27.3.1",
+    "facts": ["Eine manipulierte Datenbank kann im Dienst MobileBackup Code ausführen; Apple spricht von gezielten Angriffen auf wenige Personen.", "Updates 27.3.1 erscheinen für iOS, iPadOS, macOS, watchOS, tvOS und visionOS, dazu Patches für ältere Systeme.", "Ob die älteren Systeme die Backup-Lücke ebenfalls behoben bekommen, ist laut Bericht unklar."],
+    "why": "Firmen-iPhones und -iPads der Kunden sollten zeitnah auf 27.3.1 aktualisiert werden, das ist ein Anlass für Kundenhinweise.",
+    "caveat": "Für ältere Systemversionen ist die Wirkung des Patches unklar.",
+    "src": "heise online",
+    "url": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-22",
+    "hl": "Samba: Kritische Lücke gibt Passwort-Hashes an anonyme Angreifer preis",
+    "facts": ["Betroffen sind laut Samba-Team alle Versionen seit 3.4.0; die Lücke (CVE-2026-125632) hat CVSS 9,8.", "Korrigiert sind die Versionen 4.25.4, 4.24.11 und 4.23.15, die zusätzlich 14 weitere Lücken schließen.", "Als Übergangslösung blockiert die Einstellung „restrict anonymous = 2“ den anonymen Zugriff; Angriffe mit eigenem Konto bleiben möglich."],
+    "why": "Samba steckt in vielen NAS-Geräten und kleinen Dateiservern; bei Kunden Versionen prüfen und Herstellerupdates einspielen.",
+    "caveat": "Aktive Ausnutzung wird bisher nicht berichtet.",
+    "src": "heise online",
+    "url": "https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-22",
+    "hl": "Nextcloud: 2FA lässt sich bei SQLite-Installationen umgehen",
+    "facts": ["Angreifer brauchen Benutzername und Passwort; der Zugriff läuft über WebDAV oder OCS mit Basic-Authentifizierung.", "Behoben ist die Lücke in Nextcloud Server 33.0.11, 34.0.6 und 35.0.3, die Fixes liegen seit 12. November vor; ein Workaround existiert nicht.", "Nach dem Update sollten Admins vorhandene App-Passwörter prüfen und verdächtige widerrufen."],
+    "why": "Kunden mit selbst betriebener Nextcloud sollten aktualisieren; Version 32 erhält keine Updates mehr.",
+    "caveat": "Ob MySQL oder PostgreSQL ebenfalls betroffen sind, ist unklar. Angriffe sind bisher nicht bekannt.",
+    "src": "heise online",
+    "url": "https://www.heise.de/news/Sicherheitsupdates-Angreifer-koennen-2FA-bei-Nextcloud-Server-umgehen-11569054.html"},
+   {"tag": "Störung", "date": "2026-12-22",
+    "hl": "Afterbuy fährt nach Cyberangriff wieder hoch, Händler müssen Zugänge erneuern",
+    "facts": ["Der Anbieter nahm seine Systeme am 17. Dezember vom Netz; Forensiker halten einen Abfluss personenbezogener Daten für wahrscheinlich.", "Alle Nutzer mussten Passwörter zurücksetzen und neue API-Schlüssel erzeugen; Anbindungen etwa an Kaufland, Otto und ManoMano liefen am 22.12. teils noch nicht.", "Händlern wird empfohlen, den Vorfall vorsorglich der Datenschutzaufsicht zu melden."],
+    "why": "Kunden mit Online-Shop über Afterbuy brauchen Hilfe bei Zugangsdaten, Schnittstellen und Meldepflicht.",
+    "caveat": "Umfang und Art der abgeflossenen Daten werden noch untersucht.",
+    "src": "heise online",
+    "url": "https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html"}
+  ]},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": []},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": [
+   {"tag": "Empfang", "date": "2026-12-22",
+    "hl": "tagesschau24 endet am 31. Dezember, Nachfolger „tagesschau live“ nur im Stream",
+    "facts": ["Das lineare Programm wird zum 31. Dezember 2026 eingestellt; „tagesschau live“ startet am 1. Januar 2027.", "Es läuft per Mediathek, Social Media und Plattformen wie Zattoo und waipu.tv.", "Über Satellit, Kabel und Antenne gibt es nur Fenster zu festen Zeiten und bei Eilmeldungen im Programm von Phoenix."],
+    "why": "Kunden mit Antenne oder Sat werden nach dem Senderplatz fragen; Smart-TV mit Mediathek-App ist der Ersatz.",
+    "src": "teltarif",
+    "url": "https://www.teltarif.de/tagesschau24-ard-fernsehen-streaming-nachfolger/news/108821.html"}
+  ]},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": []},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": [
+   {"tag": "Bitcoin", "date": "2026-12-22",
+    "hl": "Anthropic veröffentlicht Claude-Analysen zum geplanten Krypto-Upgrade von Bitcoin",
+    "facts": ["Die Forschungsnotizen auf GitHub untersuchen Sicherheitsbeweise und Verbesserungen, etwa beim Signaturverfahren SHRINCS.", "Sie beruhen auf einem älteren Entwurf, dessen Abschaltmechanismus inzwischen gestrichen wurde.", "Anthropic nennt die Arbeit vorläufig und gibt für die bisherige Kurve secp256k1 keine Entwarnung."],
+    "src": "Blocktrainer",
+    "url": "https://www.blocktrainer.de/blog/anthropic-hilft-bei-bitcoins-kryptografie-upgrade"},
+   {"tag": "Bitcoin", "date": "2026-12-22",
+    "hl": "EPOQUE: Neues Verfahren soll Bitcoin ohne Soft Fork mehr Privatsphäre bringen",
+    "facts": ["Das Forschungsunternehmen Alloc Init braucht deutlich weniger Daten als das Vorgängerverfahren AADP.", "Das zugrunde liegende Beweissystem ist noch quantenanfällig und nicht umfassend geprüft."],
+    "src": "Blocktrainer",
+    "url": "https://www.blocktrainer.de/blog/epoque-mehr-privatsphaere-und-programmierbarkeit-fuer-bitcoin-auch-in-einer-post-quanten-aera"}
+  ]}
+ ]
+}

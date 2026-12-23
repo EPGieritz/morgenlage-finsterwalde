@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "generated": "2026-12-22T05:40:00+01:00",
+ "date": "2026-12-23",
+ "generated": "2026-12-23T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
@@ -9,35 +9,23 @@
    "items": [
     {
      "tag": "Polizei",
-     "date": "2026-12-21",
-     "hl": "Herzberg: Vier Autos brennen im Nixweg aus, Pyrotechnik als Auslöser vermutet",
+     "date": "2026-12-22",
+     "hl": "Dachstuhl eines leerstehenden Hauses in Nehesdorf brennt nachts ab",
      "facts": [
-      "Am frühen Samstagmorgen brannten vier Autos vollständig aus, zwei weitere wurden beschädigt.",
-      "Die Polizeidirektion Süd beziffert den Schaden auf rund zehntausend Euro oder mehr.",
-      "Nach ersten Erkenntnissen löste Pyrotechnik das Feuer aus; die Kriminalpolizei ermittelt."
+      "Der Brand in der Pestalozzistraße wurde am Montagabend gegen 23:25 Uhr gemeldet und erfasste binnen Minuten den gesamten Dachstuhl.",
+      "Feuerwehren aus Finsterwalde, Sonnewalde und dem Amt Elsterland waren mehrere Stunden im Einsatz; Nachbargebäude wurden geschützt.",
+      "Zu Schaden, Verletzten und Ursache nennt die Meldung nichts."
      ],
-     "caveat": "Ob die Pyrotechnik absichtlich gezündet wurde, ist unklar.",
+     "caveat": "Schadenshöhe und Brandursache sind laut Quelle nicht bekannt.",
      "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/herzberg/337254/brand-in-herzberg-sechs-autos-nixweg-pyrotechnik.html"
-    },
-    {
-     "tag": "Termin",
-     "date": "2026-12-21",
-     "hl": "Kreisverwaltung Elbe-Elster nennt Zeiten für Straßenverkehrsamt und Museen zwischen den Jahren",
-     "facts": [
-      "Die Kreisverwaltung ist zwischen den Jahren grundsätzlich zu den regulären Zeiten geöffnet.",
-      "Das Straßenverkehrsamt (Bad Liebenwerda und Finsterwalde) hat am 22. und 29. Dezember von 8 bis 12 und 13 bis 18 Uhr sowie am 28. Dezember von 8 bis 12 Uhr geöffnet.",
-      "Die Kreisvolkshochschule ist vom 24. Dezember bis 3. Januar geschlossen, die Museen nur am 24., 25. und 31. Dezember."
-     ],
-     "src": "Landkreis Elbe-Elster",
-     "url": "https://www.lkee.de/index.php?object=tx,2112.1&ModID=7&FID=2112.6262.1"
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/finsterwalde/337350/brand-in-finsterwalde-nehesdorf-dachstuhl-leerstehendes-haus.html"
     }
    ]
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Kunden, Aufträge, Risiken in der Region",
+   "dek": "Aus Wirtschaft und Region: heute keine neuen Meldungen",
    "items": []
   },
   {
@@ -47,70 +35,59 @@
    "items": [
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-21",
-     "hl": "Mitel MiCollab wird aktiv angegriffen, Update 10.3 HF1 liegt vor",
+     "date": "2026-12-22",
+     "hl": "Apple schließt ausgenutzte Lücke im Backup-Dienst mit Version 27.3.1",
      "facts": [
-      "Mitel bestätigte am 17. Dezember Angriffe auf MiCollab; die US-Behörde CISA führt die Lücken seit 18. Dezember als aktiv ausgenutzt.",
-      "Betroffen sind acht Schwachstellen, zwei davon kritisch (CVSS 9,9 und 9,0), eine ohne Anmeldung nutzbar.",
-      "Behoben wird das mit MiCollab 10.3 HF1 (10.3.0.105) und MiVB SVI R2.1.0.9-06; zusätzliche Härtung schränkt Funktionen ein."
+      "Eine manipulierte Datenbank kann im Dienst MobileBackup Code ausführen; Apple spricht von gezielten Angriffen auf wenige Personen.",
+      "Updates 27.3.1 erscheinen für iOS, iPadOS, macOS, watchOS, tvOS und visionOS, dazu Patches für ältere Systeme.",
+      "Ob die älteren Systeme die Backup-Lücke ebenfalls behoben bekommen, ist laut Bericht unklar."
      ],
-     "why": "Kunden mit Mitel-Telefonanlagen sollten umgehend auf das Update gebracht oder vom Internet getrennt werden.",
+     "why": "Firmen-iPhones und -iPads der Kunden sollten zeitnah auf 27.3.1 aktualisiert werden, das ist ein Anlass für Kundenhinweise.",
+     "caveat": "Für ältere Systemversionen ist die Wirkung des Patches unklar.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html"
+     "url": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html"
     },
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-21",
-     "hl": "Keycloak-Lücke erlaubt Übernahme beliebiger Konten, Exploit ist öffentlich",
+     "date": "2026-12-22",
+     "hl": "Samba: Kritische Lücke gibt Passwort-Hashes an anonyme Angreifer preis",
      "facts": [
-      "Die Lücke CVE-2026-127227 (CVSS 9,6) lässt Angreifer ohne Passwort und Mehrfaktor als beliebiger lokaler Nutzer anmelden, auch als Admin.",
-      "Voraussetzung sind ein Konto bei einem verknüpften externen Identitätsanbieter, der Benutzername des Opfers und aktivierte Passwort-Rücksetzung.",
-      "Behoben in Keycloak 26.8.3; empfohlen wird 26.8.4."
+      "Betroffen sind laut Samba-Team alle Versionen seit 3.4.0; die Lücke (CVE-2026-125632) hat CVSS 9,8.",
+      "Korrigiert sind die Versionen 4.25.4, 4.24.11 und 4.23.15, die zusätzlich 14 weitere Lücken schließen.",
+      "Als Übergangslösung blockiert die Einstellung „restrict anonymous = 2“ den anonymen Zugriff; Angriffe mit eigenem Konto bleiben möglich."
      ],
-     "why": "Betrifft Kunden, die Keycloak als Single-Sign-on selbst betreiben, dort ist das Update dringend.",
+     "why": "Samba steckt in vielen NAS-Geräten und kleinen Dateiservern; bei Kunden Versionen prüfen und Herstellerupdates einspielen.",
+     "caveat": "Aktive Ausnutzung wird bisher nicht berichtet.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html"
+     "url": "https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html"
     },
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-21",
-     "hl": "Ivanti legt alle ITSM-Cloud-Umgebungen nach Sicherheitsvorfall still",
+     "date": "2026-12-22",
+     "hl": "Nextcloud: 2FA lässt sich bei SQLite-Installationen umgehen",
      "facts": [
-      "Ivanti hat alle Cloud-Umgebungen des IT-Service-Managements ausgesetzt, nachdem ab dem 17. Dezember verdächtige Aktivitäten auftraten.",
-      "Microsoft beobachtet seit dem 19. Dezember eine Kampagne gegen Ivanti-Dienstprinzipale in Entra-ID-Mandanten.",
-      "Empfohlen wird, Anmeldungen der Dienstprinzipale zu prüfen und möglicherweise betroffene Geheimnisse zu erneuern."
+      "Angreifer brauchen Benutzername und Passwort; der Zugriff läuft über WebDAV oder OCS mit Basic-Authentifizierung.",
+      "Behoben ist die Lücke in Nextcloud Server 33.0.11, 34.0.6 und 35.0.3, die Fixes liegen seit 12. November vor; ein Workaround existiert nicht.",
+      "Nach dem Update sollten Admins vorhandene App-Passwörter prüfen und verdächtige widerrufen."
      ],
-     "why": "Kunden mit Ivanti-ITSM und Entra-Anbindung sollten Zugangsdaten rotieren und Anmeldeprotokolle prüfen.",
-     "caveat": "Die Untersuchung läuft; eine CVE-Nummer nennt die Quelle nicht, Ivanti geht nicht von einer Zero-Day-Lücke aus.",
-     "src": "Born's Tech and Windows World",
-     "url": "https://borncity.com/blog/2026/12/21/angriffe-auf-ivanti-it-service-management-20-21-12-2026/"
-    },
-    {
-     "tag": "Phishing",
-     "date": "2026-12-21",
-     "hl": "Gefälschte ELSTER-Mails drohen mit Frist bis Heiligabend",
-     "facts": [
-      "Die Mails mit dem Betreff „Ihre Steuererstattung ist in Bearbeitung“ fordern persönliche Daten über ein Formular.",
-      "Die Verbraucherzentrale warnt; ELSTER informiert laut Finanzverwaltung nicht per E-Mail über Erstattungen.",
-      "Empfohlen wird, keine Links zu öffnen und die Mail als Spam zu verschieben."
-     ],
-     "why": "Mitarbeiter und Kunden mit ELSTER-Zugang sollten gewarnt werden, da Betrüger die Weihnachtszeit nutzen.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/elster-phishing-steuererstattung-betrug/news/108777.html"
-    },
-    {
-     "tag": "Recht",
-     "date": "2026-12-21",
-     "hl": "Landgericht Paderborn: Keine Ende-zu-Ende-Pflicht bei Rechnungen per E-Mail",
-     "facts": [
-      "Das Gericht wies im Februar 2026 die Schadenersatzklage eines Käufers ab, der nach manipulierter Rechnungs-Mail auf ein falsches Konto gezahlt hatte; das Urteil ist rechtskräftig.",
-      "Das Landgericht sah weder nach Zivilrecht noch nach DSGVO eine Pflicht zur Ende-zu-Ende-Verschlüsselung.",
-      "Andere Gerichte entschieden strenger, etwa das Landgericht Frankenthal und das OLG Schleswig."
-     ],
-     "why": "Die Rechtslage bleibt uneinheitlich; Firmen, die Rechnungen per Mail verschicken, sollten Transportverschlüsselung und Kontoänderungs-Prüfung einrichten.",
-     "caveat": "Keine Rechtsberatung; Gerichte urteilen uneinheitlich.",
+     "why": "Kunden mit selbst betriebener Nextcloud sollten aktualisieren; Version 32 erhält keine Updates mehr.",
+     "caveat": "Ob MySQL oder PostgreSQL ebenfalls betroffen sind, ist unklar. Angriffe sind bisher nicht bekannt.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/Urteil-Keine-Ende-zu-Ende-Pflicht-bei-Rechnungen-11568622.html"
+     "url": "https://www.heise.de/news/Sicherheitsupdates-Angreifer-koennen-2FA-bei-Nextcloud-Server-umgehen-11569054.html"
+    },
+    {
+     "tag": "Störung",
+     "date": "2026-12-22",
+     "hl": "Afterbuy fährt nach Cyberangriff wieder hoch, Händler müssen Zugänge erneuern",
+     "facts": [
+      "Der Anbieter nahm seine Systeme am 17. Dezember vom Netz; Forensiker halten einen Abfluss personenbezogener Daten für wahrscheinlich.",
+      "Alle Nutzer mussten Passwörter zurücksetzen und neue API-Schlüssel erzeugen; Anbindungen etwa an Kaufland, Otto und ManoMano liefen am 22.12. teils noch nicht.",
+      "Händlern wird empfohlen, den Vorfall vorsorglich der Datenschutzaufsicht zu melden."
+     ],
+     "why": "Kunden mit Online-Shop über Afterbuy brauchen Hilfe bei Zugangsdaten, Schnittstellen und Meldepflicht.",
+     "caveat": "Umfang und Art der abgeflossenen Daten werden noch untersucht.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html"
     }
    ]
   },
@@ -118,34 +95,7 @@
    "id": "mobil",
    "title": "Mobilfunk und Netze",
    "dek": "Tarife, Netze, Regeln",
-   "items": [
-    {
-     "tag": "Tarif",
-     "date": "2026-12-21",
-     "hl": "Unlimited Mobile erhöht Preise im Telefónica-Netz, freenet Unlimited L kostet dauerhaft 24,99 Euro",
-     "facts": [
-      "Unlimited Advanced kostet nun 19,99 Euro (plus 2 Euro), Unlimited M 24,99 Euro (zuvor 19,99 Euro), Unlimited L bleibt bei 29,99 Euro.",
-      "Als Alternative nennt teltarif freenet Unlimited L mit 300 MBit/s für dauerhaft 24,99 Euro, monatlich kündbar.",
-      "Vertragsbeginn für das freenet-Angebot ist bis 31. Dezember 2026 wählbar."
-     ],
-     "why": "Kunden mit Unlimited-Mobile-Tarifen werden nach Alternativen fragen.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/unlimited-mobile-freenet-300mbits-unlimited/news/108781.html"
-    },
-    {
-     "tag": "Regulierung",
-     "date": "2026-12-21",
-     "hl": "Bahn muss mit Netzbetreibern über Mobilfunk-Mitnutzung verhandeln, sonst greift die Netzagentur ein",
-     "facts": [
-      "Der Bundestag beschloss am 17. Dezember eine TKG-Änderung: Bahnunternehmen müssen über gemeinsame Nutzung von Strecken, Tunneln, Bahnhöfen und Zügen verhandeln.",
-      "Gibt es nach vier Monaten keine Einigung, kann die Bundesnetzagentur die Mitnutzung anordnen.",
-      "Stromnetzbetreiber sollen neue Mobilfunkstandorte vorrangig anschließen."
-     ],
-     "why": "Mittelfristig kann das Funklöcher an Bahnstrecken verringern, ein Ausbauplan fehlt jedoch.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/infrastruktur-bahn-zug/news/108785.html"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ce",
@@ -154,15 +104,16 @@
    "items": [
     {
      "tag": "Empfang",
-     "date": "2026-12-21",
-     "hl": "Pluto TV streamt DMAX, TLC, HGTV und TELE 5 kostenlos",
+     "date": "2026-12-22",
+     "hl": "tagesschau24 endet am 31. Dezember, Nachfolger „tagesschau live“ nur im Stream",
      "facts": [
-      "Die vier Sender sind ab sofort ohne Registrierung bei Pluto TV in Deutschland, Österreich und der Schweiz verfügbar.",
-      "Hinzu kommen drei VoD-Kanäle mit über 400 Stunden Programm."
+      "Das lineare Programm wird zum 31. Dezember 2026 eingestellt; „tagesschau live“ startet am 1. Januar 2027.",
+      "Es läuft per Mediathek, Social Media und Plattformen wie Zattoo und waipu.tv.",
+      "Über Satellit, Kabel und Antenne gibt es nur Fenster zu festen Zeiten und bei Eilmeldungen im Programm von Phoenix."
      ],
-     "why": "Kunden mit Smart-TV fragen nach kostenlosen Streaming-Alternativen, wenn Sender im Sat-Empfang wegfallen.",
+     "why": "Kunden mit Antenne oder Sat werden nach dem Senderplatz fragen; Smart-TV mit Mediathek-App ist der Ersatz.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/streaming-fernsehen-pluto-tv-tele5/news/108786.html"
+     "url": "https://www.teltarif.de/tagesschau24-ard-fernsehen-streaming-nachfolger/news/108821.html"
     }
    ]
   },
@@ -170,21 +121,7 @@
    "id": "ki",
    "title": "Künstliche Intelligenz",
    "dek": "Was für kleine Firmen zählt",
-   "items": [
-    {
-     "tag": "KI",
-     "date": "2026-12-21",
-     "hl": "Anthropic startet Claude Opus 5.6 und Sonnet 5.6 mit besserem Computer Use",
-     "facts": [
-      "Die beiden neuen Modelle bringen laut The Decoder besseres Computer Use und visuelles Verständnis.",
-      "Die Token-Preise bleiben unverändert; Sonnet 5.6 wird zum kostenlosen Standardmodell."
-     ],
-     "why": "Kunden, die Claude nutzen, bekommen automatisch das neue Standardmodell.",
-     "caveat": "Zusammenfassung stützt sich auf die Startseite von The Decoder, der Einzelartikel wurde nicht abgerufen.",
-     "src": "The Decoder",
-     "url": "https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/"
-    }
-   ]
+   "items": []
   },
   {
    "id": "btc",
@@ -193,14 +130,26 @@
    "items": [
     {
      "tag": "Bitcoin",
-     "date": "2026-12-21",
-     "hl": "Adam Back hält eine Bewegung von Satoshis Coins für möglich",
+     "date": "2026-12-22",
+     "hl": "Anthropic veröffentlicht Claude-Analysen zum geplanten Krypto-Upgrade von Bitcoin",
      "facts": [
-      "Back schrieb auf X, Satoshi Nakamoto werde seine geschätzt 1,1 Millionen BTC eines Tages bewegen, und räumte ein, das sei Spekulation.",
-      "Polymarket sieht die Wahrscheinlichkeit einer Bewegung bis Ende 2027 bei 25 Prozent."
+      "Die Forschungsnotizen auf GitHub untersuchen Sicherheitsbeweise und Verbesserungen, etwa beim Signaturverfahren SHRINCS.",
+      "Sie beruhen auf einem älteren Entwurf, dessen Abschaltmechanismus inzwischen gestrichen wurde.",
+      "Anthropic nennt die Arbeit vorläufig und gibt für die bisherige Kurve secp256k1 keine Entwarnung."
      ],
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/adam-back-glaubt-dass-satoshi-nakamoto-seine-coins-wieder-bewegen-wird"
+     "url": "https://www.blocktrainer.de/blog/anthropic-hilft-bei-bitcoins-kryptografie-upgrade"
+    },
+    {
+     "tag": "Bitcoin",
+     "date": "2026-12-22",
+     "hl": "EPOQUE: Neues Verfahren soll Bitcoin ohne Soft Fork mehr Privatsphäre bringen",
+     "facts": [
+      "Das Forschungsunternehmen Alloc Init braucht deutlich weniger Daten als das Vorgängerverfahren AADP.",
+      "Das zugrunde liegende Beweissystem ist noch quantenanfällig und nicht umfassend geprüft."
+     ],
+     "src": "Blocktrainer",
+     "url": "https://www.blocktrainer.de/blog/epoque-mehr-privatsphaere-und-programmierbarkeit-fuer-bitcoin-auch-in-einer-post-quanten-aera"
     }
    ]
   }
