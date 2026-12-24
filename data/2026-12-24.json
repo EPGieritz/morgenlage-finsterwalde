@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T05:40:00+01:00",
+ "sections": [
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": [
+   {"tag": "Stadtpolitik", "date": "2026-12-23", "hl": "Finsterwalde erhält über 5,2 Millionen Euro für neue Hortgebäude in Nehesdorf",
+    "facts": ["Der Lausitz-Beauftragte des Landes übergab den Förderbescheid aus der Strukturentwicklung im Lausitzer Braunkohlerevier; die Förderquote beträgt 90 Prozent.", "Geplant sind zwei neue Hortgebäude mit 11 Räumen für mehr als 200 Kinder an der Grundschule Nehesdorf, der Altbau wird zum Funktionsgebäude.", "Fertigstellung ist bis Ende 2029 vorgesehen."],
+    "src": "Niederlausitz aktuell", "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/finsterwalde/337503/millionenfoerderung-fuer-finsterwalde-neue-hortgebaeude-fuer-200-kinder.html"},
+   {"tag": "Kultur", "date": "2026-12-23", "hl": "Landkreis fördert heimatkundliche Projekte ab 2027, Anträge bis 31. Januar",
+    "facts": ["Vereine und Kirchengemeinden können über eine neue Richtlinie Zuschüsse für heimatkundliche Projekte beantragen.", "Die Frist für das erste Halbjahr 2027 endet am 31. Januar."],
+    "src": "Landkreis Elbe-Elster", "url": "https://www.lkee.de/"}
+  ]},
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Kunden, Aufträge, Risiken in der Region", "items": [
+   {"tag": "Förderung", "date": "2026-12-23", "hl": "Strukturmittel: 90 Prozent Förderung für Hortneubau in Finsterwalde bis 2029",
+    "facts": ["Die Stadt erhält über 5,2 Millionen Euro bei rund 5,8 Millionen Euro anerkannten Baukosten.", "Der Bau läuft bis Ende 2029, der Bewilligungszeitraum endet am 31.12.2029."],
+    "why": "Aus dem Neubau können später Ausschreibungen für Netzwerk, Ausstattung und Sicherheitstechnik entstehen; die Vergabe der Stadt im Blick behalten.",
+    "src": "Niederlausitz aktuell", "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/finsterwalde/337503/millionenfoerderung-fuer-finsterwalde-neue-hortgebaeude-fuer-200-kinder.html"}
+  ]},
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": [
+   {"tag": "Sicherheitslücke", "date": "2026-12-23", "hl": "Angreifer übernehmen Starface-Telefonanlagen, ein Patch steht noch aus",
+    "facts": ["Seit dem 20. Dezember wird die Starface-Software angegriffen; die Täter erlangen Root-Zugriff, installieren eine Hintertür und lesen SIP-Zugangsdaten aus.", "Mit den Daten werden auf fremde Kosten Anrufe geführt; Starface kündigte einen Patch an, ein fester Termin fehlt.", "Als Zwischenlösung nennt der Bericht die Weboberfläche nur per VPN erreichbar zu machen und ein kostenloses Schutzpaket von Fluxpunkt."],
+    "why": "Kunden mit Starface-Anlagen sollten sofort Webzugang sperren, SIP-Zugänge beim Provider prüfen und nach Bereinigung Zugangsdaten erneuern; bei Befall gelten Meldepflichten.",
+    "caveat": "Der Angriffsweg wird bewusst nicht öffentlich genannt; Patchtermin unbestätigt.",
+    "src": "heise online", "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-23", "hl": "ServiceNow-Lücke wird aktiv ausgenutzt, auch eine iPhone-Lücke steht auf CISA-Liste",
+    "facts": ["Die kritische ServiceNow-Lücke erlaubt unangemeldeten Angreifern, Code auszuführen; gehostete Instanzen sind gepatcht, Selbstbetreiber müssen Patches einspielen.", "Die zweite ausgenutzte Lücke steckt im Backup-Dienst von iOS und iPadOS und ist in Version 27.3.1 behoben."],
+    "why": "Nur für Kunden mit eigener ServiceNow-Instanz relevant; Firmen-iPhones und iPads sollten auf 27.3.1 aktualisiert werden.",
+    "src": "heise online", "url": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html"},
+   {"tag": "Update", "date": "2026-12-23", "hl": "iPhones mit iOS 26 erhalten offenbar keine Sicherheitsupdates mehr",
+    "facts": ["Die letzte iOS-26-Version für iPhones erschien Anfang November, neuere Fixes gibt es nur für iOS 27.", "Apple hat das Ende nicht bestätigt; alle iOS-26-fähigen Geräte laufen auch mit iOS 27."],
+    "why": "Kunden mit Firmen-iPhones sollten auf iOS 27 wechseln; das ist eine einfache Beratungs- und Servicefrage.",
+    "caveat": "Offizielle Bestätigung von Apple fehlt.",
+    "src": "heise online", "url": "https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html"}
+  ]},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": [
+   {"tag": "Regulierung", "date": "2026-12-23", "hl": "Bundestag beschließt TKG-Novelle für schnelleren Glasfaser- und Mobilfunkausbau",
+    "facts": ["Die Genehmigungsfrist für Glasfaser in öffentlichen Straßen sinkt von drei auf zwei Monate, Mobilfunkstandorte bekommen Vorrang beim Stromanschluss.", "Verbände streiten über Zugangsregeln und das Recht auf vollständigen Ausbau in Mehrfamilienhäusern."],
+    "why": "Schnellerer Ausbau kann Glasfaseranfragen von Geschäfts- und Vermietungskunden erhöhen.",
+    "src": "teltarif.de", "url": "https://www.teltarif.de/tkg-breitbandausbau-mobilfunk-glasfaser/news/108861.html"},
+   {"tag": "Tarif", "date": "2026-12-23", "hl": "freenet schließt neuen Zehnjahresvertrag mit o2, mobilezone Deutschland heißt jetzt freenet Distribution",
+    "facts": ["Die Marken Sparhandy, Deinhandy, Handystar, HIGH und simyo bleiben unverändert.", "Verträge und Konditionen der Partner und Händler bleiben laut Meldung bestehen; konkrete Tarifänderungen wurden nicht angekündigt."],
+    "why": "Für Händler im freenet-Umfeld ändert sich vorerst nichts an Verträgen und Ansprechpartnern.",
+    "src": "teltarif.de", "url": "https://www.teltarif.de/freenet-telefonica-mobilezone-sparhandy-simyo/news/108850.html"},
+   {"tag": "Netz", "date": "2026-12-23", "hl": "Vodafone ermöglicht eSIM-Umzug zwischen iPhone und Android",
+    "facts": ["Der Transfer läuft direkt zwischen zwei Geräten und dauert laut Vodafone wenige Sekunden.", "Start mit ausgewählten Pixel-Modellen und iPhones ab iOS 27.3, Samsung soll folgen; nur für Vertragskunden."],
+    "why": "Erleichtert den Gerätewechsel im Laden und beim Systemwechsel von Kunden.",
+    "src": "teltarif.de", "url": "https://www.teltarif.de/vodafone-esim-iphone-android/news/108831.html"}
+  ]},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": [
+   {"tag": "Empfang", "date": "2026-12-23", "hl": "ARD streicht Radioprogramme, vor allem im DAB+-Angebot",
+    "facts": ["Bis 2027 sinkt die Zahl der terrestrischen ARD-Radiowellen von 70 auf höchstens 53; mehrere Sender enden am 31. Dezember.", "Cosmo verlässt zum 1. Januar 2027 das UKW (rbb) und endet am 31. März; Mausradio verschwindet aus DAB+."],
+    "why": "Kunden mit DAB+-Radios fragen ggf. nach fehlenden Sendern; Streaming-Radios und Apps sind die Alternative.",
+    "src": "teltarif.de", "url": "https://www.teltarif.de/ard-radio-reformstaatsvertrag/news/108857.html"}
+  ]},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": []},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": []}
+ ]
+}

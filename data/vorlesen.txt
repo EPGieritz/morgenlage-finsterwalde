@@ -1,14 +1,17 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Mittwoch, 23. Dezember 2026. 8 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Donnerstag, 24. Dezember 2026. 10 Meldungen.
 Stadt und Region.
-Dachstuhl eines leerstehenden Hauses in Nehesdorf brennt nachts ab.
+Finsterwalde erhält über 5,2 Millionen Euro für neue Hortgebäude in Nehesdorf.
+Landkreis fördert heimatkundliche Projekte ab 2027, Anträge bis 31. Januar.
+Für mein Geschäft.
+Strukturmittel: 90 Prozent Förderung für Hortneubau in Finsterwalde bis 2029.
 IT-Sicherheit und Störungen.
-Apple schließt ausgenutzte Lücke im Backup-Dienst mit Version 27.3.1.
-Samba: Kritische Lücke gibt Passwort-Hashes an anonyme Angreifer preis.
-Nextcloud: 2FA lässt sich bei SQLite-Installationen umgehen.
-Afterbuy fährt nach Cyberangriff wieder hoch, Händler müssen Zugänge erneuern.
+Angreifer übernehmen Starface-Telefonanlagen, ein Patch steht noch aus.
+ServiceNow-Lücke wird aktiv ausgenutzt, auch eine iPhone-Lücke steht auf CISA-Liste.
+iPhones mit iOS 26 erhalten offenbar keine Sicherheitsupdates mehr.
+Mobilfunk und Netze.
+Bundestag beschließt TKG-Novelle für schnelleren Glasfaser- und Mobilfunkausbau.
+freenet schließt neuen Zehnjahresvertrag mit o2, mobilezone Deutschland heißt jetzt freenet Distribution.
+Vodafone ermöglicht eSIM-Umzug zwischen iPhone und Android.
 Unterhaltungselektronik.
-tagesschau24 endet am 31. Dezember, Nachfolger „tagesschau live“ nur im Stream.
-Bitcoin.
-Anthropic veröffentlicht Claude-Analysen zum geplanten Krypto-Upgrade von Bitcoin.
-EPOQUE: Neues Verfahren soll Bitcoin ohne Soft Fork mehr Privatsphäre bringen.
+ARD streicht Radioprogramme, vor allem im DAB+-Angebot.
 Details stehen auf der Seite.
