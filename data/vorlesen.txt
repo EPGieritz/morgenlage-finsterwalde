@@ -1,17 +1,19 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Donnerstag, 24. Dezember 2026. 10 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Freitag, 25. Dezember 2026. 11 Meldungen.
 Stadt und Region.
-Finsterwalde erhält über 5,2 Millionen Euro für neue Hortgebäude in Nehesdorf.
-Landkreis fördert heimatkundliche Projekte ab 2027, Anträge bis 31. Januar.
+LANOMISA spielen am 16. Januar im Weltspiegel Finsterwalde.
+Landkreis Elbe-Elster zieht Jahresbilanz und nennt Zukunftsaufgaben.
 Für mein Geschäft.
-Strukturmittel: 90 Prozent Förderung für Hortneubau in Finsterwalde bis 2029.
+Wonnemar Bad Liebenwerda öffnet am 26. Dezember wieder, Betrieb 2027 offen.
 IT-Sicherheit und Störungen.
-Angreifer übernehmen Starface-Telefonanlagen, ein Patch steht noch aus.
-ServiceNow-Lücke wird aktiv ausgenutzt, auch eine iPhone-Lücke steht auf CISA-Liste.
-iPhones mit iOS 26 erhalten offenbar keine Sicherheitsupdates mehr.
+Windows-Lücke in SMB 3.1.1 erlaubt Fälschen signierter Zugriffe, Patch fehlt noch.
+Cleverreach nach Zero-Day-Angriff: Newsletter-Kunden sollen Zugänge und DKIM-Schlüssel erneuern.
+NoSpamProxy-Cloud gehackt, SEPPMail schaltet GINA-Dienst ab.
+Starface-Telefonanlagen werden angegriffen, Admins sollen Instanzen absichern.
 Mobilfunk und Netze.
-Bundestag beschließt TKG-Novelle für schnelleren Glasfaser- und Mobilfunkausbau.
-freenet schließt neuen Zehnjahresvertrag mit o2, mobilezone Deutschland heißt jetzt freenet Distribution.
-Vodafone ermöglicht eSIM-Umzug zwischen iPhone und Android.
+WhatsApp ergänzt Schutz vor künftigen Quantencomputern für Einzelchats.
 Unterhaltungselektronik.
-ARD streicht Radioprogramme, vor allem im DAB+-Angebot.
+Antennenfernsehen DVB-T2 verliert Haushalte, Bayern baut Sender ab.
+waipu.tv streicht Fitnesskanal Gymondo aus der Senderliste.
+Bitcoin.
+China will Verbot von Bitcoin-Mining auf Geräte und Mining-Pools ausweiten.
 Details stehen auf der Seite.
