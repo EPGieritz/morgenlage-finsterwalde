@@ -1,19 +1,14 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Freitag, 25. Dezember 2026. 11 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Samstag, 26. Dezember 2026. 7 Meldungen.
 Stadt und Region.
-LANOMISA spielen am 16. Januar im Weltspiegel Finsterwalde.
-Landkreis Elbe-Elster zieht Jahresbilanz und nennt Zukunftsaufgaben.
-Für mein Geschäft.
-Wonnemar Bad Liebenwerda öffnet am 26. Dezember wieder, Betrieb 2027 offen.
+Lichterfahrten durch Elbe-Elster brachten über 25.000 Euro ein.
 IT-Sicherheit und Störungen.
-Windows-Lücke in SMB 3.1.1 erlaubt Fälschen signierter Zugriffe, Patch fehlt noch.
-Cleverreach nach Zero-Day-Angriff: Newsletter-Kunden sollen Zugänge und DKIM-Schlüssel erneuern.
-NoSpamProxy-Cloud gehackt, SEPPMail schaltet GINA-Dienst ab.
-Starface-Telefonanlagen werden angegriffen, Admins sollen Instanzen absichern.
+ZeroTier nach Einbruch: Kunden sollen MFA erneuern und Netze neu anlegen.
+Hintertür in anacron betrifft Debian testing, Ubuntu 26.10 und Kali.
 Mobilfunk und Netze.
-WhatsApp ergänzt Schutz vor künftigen Quantencomputern für Einzelchats.
-Unterhaltungselektronik.
-Antennenfernsehen DVB-T2 verliert Haushalte, Bayern baut Sender ab.
-waipu.tv streicht Fitnesskanal Gymondo aus der Senderliste.
+Telekom bringt neue Mobilfunkstandorte in Oranienburg und Zernitz-Lohm in Betrieb.
+Künstliche Intelligenz.
+Gericht untersagt Meta Verkauf von KI-Kamerabrillen in den Niederlanden.
 Bitcoin.
-China will Verbot von Bitcoin-Mining auf Geräte und Mining-Pools ausweiten.
+Bitcoin steigt am 25. Dezember erstmals seit 10. Dezember über 50.000 US-Dollar.
+China plant Verschärfung des Bitcoin-Mining-Verbots, auch ASIC-Hersteller betroffen.
 Details stehen auf der Seite.
