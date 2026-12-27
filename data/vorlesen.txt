@@ -1,14 +1,11 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Samstag, 26. Dezember 2026. 7 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Sonntag, 27. Dezember 2026. 5 Meldungen.
 Stadt und Region.
-Lichterfahrten durch Elbe-Elster brachten über 25.000 Euro ein.
+Erstes Kulturforum Elbe-Elster findet am 27. Februar in Doberlug-Kirchhain statt.
 IT-Sicherheit und Störungen.
-ZeroTier nach Einbruch: Kunden sollen MFA erneuern und Netze neu anlegen.
-Hintertür in anacron betrifft Debian testing, Ubuntu 26.10 und Kali.
-Mobilfunk und Netze.
-Telekom bringt neue Mobilfunkstandorte in Oranienburg und Zernitz-Lohm in Betrieb.
-Künstliche Intelligenz.
-Gericht untersagt Meta Verkauf von KI-Kamerabrillen in den Niederlanden.
+Datenabfluss bei Shop-Dienstleister Yotpo betrifft Kunden von IKEA, Flaconi und weiteren.
+Vodafone warnt: Betrüger nutzen die Feiertage für Phishing und Chef-Betrug.
+Unterhaltungselektronik.
+Zattoo will 2027 mehr Gratis-Sender und bessere Inhaltssuche bieten.
 Bitcoin.
-Bitcoin steigt am 25. Dezember erstmals seit 10. Dezember über 50.000 US-Dollar.
-China plant Verschärfung des Bitcoin-Mining-Verbots, auch ASIC-Hersteller betroffen.
+Analyse der Whitepaper-Dateien liefert neue Hinweise zu Satoshis Arbeitsumgebung.
 Details stehen auf der Seite.
