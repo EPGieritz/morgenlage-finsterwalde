@@ -1,11 +1,9 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Sonntag, 27. Dezember 2026. 5 Meldungen.
-Stadt und Region.
-Erstes Kulturforum Elbe-Elster findet am 27. Februar in Doberlug-Kirchhain statt.
+Guten Morgen. Die Morgenlage für Finsterwalde, Montag, 28. Dezember 2026. 4 Meldungen.
 IT-Sicherheit und Störungen.
-Datenabfluss bei Shop-Dienstleister Yotpo betrifft Kunden von IKEA, Flaconi und weiteren.
-Vodafone warnt: Betrüger nutzen die Feiertage für Phishing und Chef-Betrug.
+IT-Dienstleister Adesso meldet Angriff auf Jira, Confluence und Aurum.
+Paycenter-Störung nach Cyberangriff: Online-Überweisungen noch nicht möglich.
 Unterhaltungselektronik.
-Zattoo will 2027 mehr Gratis-Sender und bessere Inhaltssuche bieten.
+ARD alpha und One enden am 1. Januar, DVB-T2-Plätze werden neu belegt.
 Bitcoin.
-Analyse der Whitepaper-Dateien liefert neue Hinweise zu Satoshis Arbeitsumgebung.
+Anthropic legt Forschungsbeitrag zum geplanten Krypto-Upgrade von Bitcoin vor.
 Details stehen auf der Seite.

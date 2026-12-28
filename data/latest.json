@@ -1,30 +1,17 @@
 {
- "date": "2026-12-27",
- "generated": "2026-12-27T05:40:00+01:00",
+ "date": "2026-12-28",
+ "generated": "2026-12-28T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
    "title": "Stadt und Region",
    "dek": "Was in Finsterwalde gerade passiert",
-   "items": [
-    {
-     "tag": "Kultur",
-     "date": "2026-12-26",
-     "hl": "Erstes Kulturforum Elbe-Elster findet am 27. Februar in Doberlug-Kirchhain statt",
-     "facts": [
-      "Das Kulturamt des Landkreises lädt gemeinsam mit der Sparkassenstiftung „Zukunft Elbe-Elster-Land“ zu einem Netzwerktreffen für Kulturschaffende ein.",
-      "Im Refektorium werden auch die Kulturfördermittelbescheide für 2027 übergeben.",
-      "Anmeldung über ein Online-Formular, Rückfragen beim Kulturamt."
-     ],
-     "src": "Niederlausitz aktuell",
-     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/doberlug-kirchhain/337237/kulturforum-elbe-elster-doberlug-kirchhain-refektorium-27-februar-2027.html"
-    }
-   ]
+   "items": []
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Ruhige Tage zwischen den Feiertagen",
+   "dek": "Ruhiger Tag zwischen den Feiertagen: keine neuen lokalen Meldungen",
    "items": []
   },
   {
@@ -33,31 +20,32 @@
    "dek": "Was Ihre Kunden betreffen kann",
    "items": [
     {
-     "tag": "Datenleck",
-     "date": "2026-12-26",
-     "hl": "Datenabfluss bei Shop-Dienstleister Yotpo betrifft Kunden von IKEA, Flaconi und weiteren",
+     "tag": "Sicherheitsvorfall",
+     "date": "2026-12-27",
+     "hl": "IT-Dienstleister Adesso meldet Angriff auf Jira, Confluence und Aurum",
      "facts": [
-      "Unbefugte griffen auf Daten aus Shops von Yotpo-Kunden zu; der Dienstleister informierte seine Kunden nach eigenen Angaben schon im Dezember.",
-      "Betroffen sind laut Meldung Namen, Lieferadressen, E-Mail-Adressen, Telefonnummern sowie Bestell- und Produktdaten, nicht aber Zahlungsdaten und Passwörter.",
-      "Das Ausmaß ist noch unklar; Yotpo hatte auf eine Anfrage von heise noch nicht geantwortet."
+      "Betroffen sind extern gehostete Projektmanagement-Werkzeuge; auch Kundendaten können berührt sein.",
+      "Auffällige Aktivität fiel am 21. Dezember auf, der Einbruch könnte laut Logs schon am 18. Dezember begonnen haben.",
+      "Betroffene Kunden werden informiert, welche Daten abgeflossen sind, wird noch forensisch geklärt."
      ],
-     "why": "Kunden, die bei den genannten Shops bestellt haben, können vermehrt gezielte Phishing-Mails erhalten; ein Hinweis an Geschäftskunden mit Online-Shops und deren Dienstleistern ist sinnvoll.",
-     "caveat": "Umfang und weitere betroffene Händler sind noch nicht vollständig bekannt.",
+     "why": "Kunden, die mit großen IT-Dienstleistern zusammenarbeiten, sollten nachfragen, ob sie informiert wurden, und Zugangsdaten in gemeinsamen Projekten prüfen.",
+     "caveat": "Umfang des Datenabflusses ist noch unklar.",
      "src": "heise online",
-     "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html"
+     "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html"
     },
     {
-     "tag": "Phishing",
-     "date": "2026-12-26",
-     "hl": "Vodafone warnt: Betrüger nutzen die Feiertage für Phishing und Chef-Betrug",
+     "tag": "Störung",
+     "date": "2026-12-27",
+     "hl": "Paycenter-Störung nach Cyberangriff: Online-Überweisungen noch nicht möglich",
      "facts": [
-      "Vodafone Deutschland verschickt nach eigenen Angaben monatlich knapp zwei Millionen Sicherheitshinweise zu möglicherweise infizierten Geräten an Kundenanschlüssen.",
-      "Genannt werden gefälschte Kontosperr-Mails, Hilferufe vermeintlich Bekannter und falsche Zahlungsanweisungen im Namen des Chefs.",
-      "Empfohlen werden eigene Passwörter je Dienst und die Prüfung ungewöhnlicher Anfragen über einen zweiten Kanal."
+      "Der Zahlungsdienstleister Paycenter war über Weihnachten wegen eines Angriffs auf einen technischen Dienstleister zeitweise nicht erreichbar.",
+      "Kartenzahlung im Geschäft, Geldautomaten und bestehende Daueraufträge funktionieren wieder; neue Überweisungen online noch nicht.",
+      "Paycenter erwartet die Systeme Anfang der kommenden Woche wieder vollständig erreichbar, die BaFin ist eingebunden."
      ],
-     "why": "Zahlungsanweisungen per Mail sollten Kunden vor Ausführung telefonisch bestätigen; zum Jahresbeginn lohnt eine kurze Erinnerung an Geschäftskunden.",
+     "why": "Geschäftskunden mit Paycenter-Spesenkarten sollten wichtige Zahlungen anderweitig absichern und fehlgeschlagene Zahlungen nicht wiederholen.",
+     "caveat": "Ob personenbezogene Daten abgeflossen sind, wird noch untersucht.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/cybersicherheit-vodafone-phishing-feiertage/news/108905.html"
+     "url": "https://www.teltarif.de/paycenter-stoerung-cyberangriff-online-banking/news/108854.html"
     }
    ]
   },
@@ -74,16 +62,16 @@
    "items": [
     {
      "tag": "Empfang",
-     "date": "2026-12-26",
-     "hl": "Zattoo will 2027 mehr Gratis-Sender und bessere Inhaltssuche bieten",
+     "date": "2026-12-27",
+     "hl": "ARD alpha und One enden am 1. Januar, DVB-T2-Plätze werden neu belegt",
      "facts": [
-      "Die kostenlosen, werbefinanzierten Kanäle wuchsen binnen eines Jahres von etwa 60 auf 100.",
-      "In Deutschland überschritt das Angebot im Oktober 250 TV-Programme.",
-      "Preise oder neue Abomodelle nennt die Meldung nicht."
+      "tagesschau24 ist bereits eingestellt; ARD alpha und One folgen zum 1. Januar 2027, Grund ist der neue Medienstaatsvertrag.",
+      "Bei DVB-T2 HD zeigen die Plätze zunächst Hinweistafeln, im rbb-Gebiet bis 19. Januar.",
+      "Auf Satellit (Astra) werden die Frequenzen ab 1. Januar anders belegt, im Kabel entscheiden die Netzbetreiber."
      ],
-     "why": "Kunden mit Fragen zu Antennen- oder Kabelersatz können auf kostenlose Streaming-Angebote verweisen.",
+     "why": "Kunden werden nach fehlenden Sendern und einem Sendersuchlauf fragen.",
      "src": "teltarif",
-     "url": "https://www.teltarif.de/zattoo-streaming-fernsehen-fast-channels/news/108908.html"
+     "url": "https://www.teltarif.de/ard-fernsehen-streaming-satellit-dvb-t2/news/108921.html"
     }
    ]
   },
@@ -100,16 +88,16 @@
    "items": [
     {
      "tag": "Bitcoin",
-     "date": "2026-12-27",
-     "hl": "Analyse der Whitepaper-Dateien liefert neue Hinweise zu Satoshis Arbeitsumgebung",
+     "date": "2026-12-22",
+     "hl": "Anthropic legt Forschungsbeitrag zum geplanten Krypto-Upgrade von Bitcoin vor",
      "facts": [
-      "Conor Grogan reproduzierte nach rund 18 Jahren die digitalen Fingerabdrücke dreier Originalversionen des Whitepapers.",
-      "Die Dateipfade verweisen auf einen Ordner D:\\tmp ohne Benutzernamen; vermutet werden Windows XP und OpenOffice 2.4.",
-      "Die Identität Satoshis bleibt laut Analyse nicht überprüfbar."
+      "Das 17-kapitelige Papier auf GitHub schlägt Verbesserungen wie Sicherheitsbeweise und effizientere Signaturen vor.",
+      "Es nennt auch Schwächen im früheren Schutzmechanismus, der im Vorschlag Waystone entfiel.",
+      "Anthropic nennt die Arbeit vorläufig und erklärt die aktuelle Kurve nicht für sicher."
      ],
-     "caveat": "Die Schlüsse stützen sich auf Zeitstempel und Software-Merkmale und belegen weder das Betriebssystem noch einen gemeinsamen Rechner sicher.",
+     "caveat": "Ältere Meldung (22.12.), als Hintergrund aufgenommen.",
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/satoshis-letzte-spur-fingerabdruck-im-bitcoin-whitepaper-nach-18-jahren-geknackt"
+     "url": "https://www.blocktrainer.de/blog/anthropic-hilft-bei-bitcoins-kryptografie-upgrade"
     }
    ]
   }
