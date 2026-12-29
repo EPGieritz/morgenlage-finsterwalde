@@ -1,9 +1,16 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Montag, 28. Dezember 2026. 4 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Dienstag, 29. Dezember 2026. 9 Meldungen.
 IT-Sicherheit und Störungen.
-IT-Dienstleister Adesso meldet Angriff auf Jira, Confluence und Aurum.
-Paycenter-Störung nach Cyberangriff: Online-Überweisungen noch nicht möglich.
+HaloPSA: Kritische Lücke mit öffentlichem Exploit, selbst gehostete Instanzen gefährdet.
+Kartenterminals in Praxen: ECC-Umstellung, Kulanzfrist der gematik bis 31. März 2027.
+o2: Mailbox-Störung dauert an, Kurzwahl 333 teils ohne Funktion.
+Hornetsecurity-Partner Unifyr hatte Sicherheitsvorfall, Partnerportal offline.
+Mobilfunk und Netze.
+congstar: Prepaid-Jahrespaket bis 12. Januar mit 365 statt 240 GB für 100 Euro.
 Unterhaltungselektronik.
-ARD alpha und One enden am 1. Januar, DVB-T2-Plätze werden neu belegt.
+Wäschetrockner bekommen ab 1. Januar Reparierbarkeitsindex auf dem EU-Energielabel.
+Streaming 2026: 14 Preiserhöhungen bei sechs Diensten, HBO Max folgt zum 1. Januar.
+Künstliche Intelligenz.
+Mistral: Angriff auf Vibe-Sandboxes, Zugangsdaten könnten abgeflossen sein.
 Bitcoin.
-Anthropic legt Forschungsbeitrag zum geplanten Krypto-Upgrade von Bitcoin vor.
+Bitcoin fällt nach US-Schlag gegen Kuba zeitweise um über 5 Prozent.
 Details stehen auf der Seite.

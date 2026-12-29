@@ -1,6 +1,6 @@
 {
- "date": "2026-12-28",
- "generated": "2026-12-28T05:40:00+01:00",
+ "date": "2026-12-29",
+ "generated": "2026-12-29T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
@@ -11,7 +11,7 @@
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Ruhiger Tag zwischen den Feiertagen: keine neuen lokalen Meldungen",
+   "dek": "Ruhige Tage zwischen den Feiertagen, keine neuen regionalen Wirtschaftsmeldungen",
    "items": []
   },
   {
@@ -20,32 +20,58 @@
    "dek": "Was Ihre Kunden betreffen kann",
    "items": [
     {
-     "tag": "Sicherheitsvorfall",
-     "date": "2026-12-27",
-     "hl": "IT-Dienstleister Adesso meldet Angriff auf Jira, Confluence und Aurum",
+     "tag": "Sicherheitslücke",
+     "date": "2026-12-28",
+     "hl": "HaloPSA: Kritische Lücke mit öffentlichem Exploit, selbst gehostete Instanzen gefährdet",
      "facts": [
-      "Betroffen sind extern gehostete Projektmanagement-Werkzeuge; auch Kundendaten können berührt sein.",
-      "Auffällige Aktivität fiel am 21. Dezember auf, der Einbruch könnte laut Logs schon am 18. Dezember begonnen haben.",
-      "Betroffene Kunden werden informiert, welche Daten abgeflossen sind, wird noch forensisch geklärt."
+      "In HaloPSA 2.250.112 lässt sich über die API ohne Anmeldung Code mit Systemrechten ausführen; die Bewertung liegt bei CVSS 9,8.",
+      "Ein funktionierender Exploit wurde am 27. Dezember öffentlich gemacht. Der Hersteller hat seine gehosteten Instanzen gepatcht und stellt Korrekturdateien für selbst gehostete Installationen bereit."
      ],
-     "why": "Kunden, die mit großen IT-Dienstleistern zusammenarbeiten, sollten nachfragen, ob sie informiert wurden, und Zugangsdaten in gemeinsamen Projekten prüfen.",
-     "caveat": "Umfang des Datenabflusses ist noch unklar.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html"
+     "why": "IT-Dienstleister mit eigener HaloPSA-Installation sollten sofort patchen oder die Instanz vom Netz nehmen, weil dort oft Zugangsdaten zu Kundensystemen liegen.",
+     "caveat": "Das Ausmaß eines Angriffs hängt laut Bericht von der Konfiguration ab; die genaue Versionsnummer der Korrektur nennt der Beitrag nicht.",
+     "src": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/28/schwere-sicherheitsluecke-in-halopsa-itsm/"
+    },
+    {
+     "tag": "Update",
+     "date": "2026-12-28",
+     "hl": "Kartenterminals in Praxen: ECC-Umstellung, Kulanzfrist der gematik bis 31. März 2027",
+     "facts": [
+      "Die Telematikinfrastruktur stellt von RSA auf ECC um; dafür müssen die gSMC-KT-Karten in den Kartenterminals ECC-fähig sein (Version 2.1 statt 2.0).",
+      "Offizielle Frist ist der 31. Dezember 2026, die gematik duldet die alten Karten nach dem Bericht bis 31. März 2027.",
+      "Ohne passende Karte drohen Probleme etwa beim Einlesen der Gesundheitskarte und bei KIM."
+     ],
+     "why": "Arztpraxen unter den Kunden sollten jetzt prüfen lassen, ob ihre Kartenterminals eine ECC-fähige gSMC-KT haben, und Ersatz rechtzeitig bestellen.",
+     "caveat": "Ob zusätzlich Konnektor oder Praxisausweise getauscht werden müssen, ist im Beitrag nicht belegt; die Einleitung nennt widersprüchlich ein Fristende 2027.",
+     "src": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/28/ecc-umstellung-bei-smc-kt-karten-kulanzfrist-bis-31-03-2027/"
     },
     {
      "tag": "Störung",
-     "date": "2026-12-27",
-     "hl": "Paycenter-Störung nach Cyberangriff: Online-Überweisungen noch nicht möglich",
+     "date": "2026-12-28",
+     "hl": "o2: Mailbox-Störung dauert an, Kurzwahl 333 teils ohne Funktion",
      "facts": [
-      "Der Zahlungsdienstleister Paycenter war über Weihnachten wegen eines Angriffs auf einen technischen Dienstleister zeitweise nicht erreichbar.",
-      "Kartenzahlung im Geschäft, Geldautomaten und bestehende Daueraufträge funktionieren wieder; neue Überweisungen online noch nicht.",
-      "Paycenter erwartet die Systeme Anfang der kommenden Woche wieder vollständig erreichbar, die BaFin ist eingebunden."
+      "Seit Sonntagabend meldet sich die Mailbox zeitweise nicht oder erst nach 10 bis 16 Sekunden mit einer Nichterreichbarkeits-Ansage.",
+      "Laut Update am Montag um 17 Uhr kamen neue Probleme hinzu: Die 333 klingelt ohne Annahme oder die Leitung ist tot. Bereits gespeicherte Nachrichten sind nach dem Bericht nicht betroffen.",
+      "Eine Ursache nennt o2 bisher nicht."
      ],
-     "why": "Geschäftskunden mit Paycenter-Spesenkarten sollten wichtige Zahlungen anderweitig absichern und fehlgeschlagene Zahlungen nicht wiederholen.",
-     "caveat": "Ob personenbezogene Daten abgeflossen sind, wird noch untersucht.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/paycenter-stoerung-cyberangriff-online-banking/news/108854.html"
+     "why": "Kunden mit o2-Rufumleitung auf die Mailbox verpassen derzeit eventuell Nachrichten; eine Umleitung auf eine andere Nummer kann helfen.",
+     "caveat": "Berichte über einen mehrtägigen Netzausfall an einem einzelnen Ort stammen von einem Forennutzer und sind nicht geprüft.",
+     "src": "teltarif.de",
+     "url": "https://www.teltarif.de/mailbox-o2-stoerung-sporadisch/news/108925.html"
+    },
+    {
+     "tag": "Sicherheitslücke",
+     "date": "2026-12-29",
+     "hl": "Hornetsecurity-Partner Unifyr hatte Sicherheitsvorfall, Partnerportal offline",
+     "facts": [
+      "Beim Partnerunternehmen Unifyr kam es zu einem Sicherheitsvorfall; das Portal wurde vom Netz genommen.",
+      "Hornetsecurity rät Nutzern des Partnerportals vorsorglich, ihre Passwörter zu ändern. Zeitpunkt und Umfang sind noch unklar."
+     ],
+     "why": "Wer als Reseller oder Kunde das Unifyr-Portal nutzt, sollte das Passwort ändern und dort verwendete Passwörter andernorts ersetzen.",
+     "caveat": "Die Angaben sind knapp; der Beitrag nennt keine betroffenen Kundengruppen.",
+     "src": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/29/cybervorfall-bei-hornetsecurity/"
     }
    ]
   },
@@ -53,7 +79,21 @@
    "id": "mobil",
    "title": "Mobilfunk und Netze",
    "dek": "Tarife, Netze, Regeln",
-   "items": []
+   "items": [
+    {
+     "tag": "Tarif",
+     "date": "2026-12-28",
+     "hl": "congstar: Prepaid-Jahrespaket bis 12. Januar mit 365 statt 240 GB für 100 Euro",
+     "facts": [
+      "Das Paket läuft zwölf Monate im Telekom-Netz, mit bis zu 25 MBit/s und 5G-Nutzung.",
+      "Auch Bestandskunden können über die App wechseln; die Aktion endet am 12. Januar 2027."
+     ],
+     "why": "Kunden mit geringem Datenbedarf fragen nach günstigen Zweit- oder Kinder-SIMs; das ist ein Beratungsanlass.",
+     "caveat": "Ein Leser berichtet, dass der Wechsel über die App bei ihm nicht klappte.",
+     "src": "teltarif.de",
+     "url": "https://www.teltarif.de/congstar-prepaid-jahrespaket-aktion-telekomnetz/news/108939.html"
+    }
+   ]
   },
   {
    "id": "ce",
@@ -61,17 +101,29 @@
    "dek": "Markt, Empfang, Handel",
    "items": [
     {
-     "tag": "Empfang",
+     "tag": "Markt",
      "date": "2026-12-27",
-     "hl": "ARD alpha und One enden am 1. Januar, DVB-T2-Plätze werden neu belegt",
+     "hl": "Wäschetrockner bekommen ab 1. Januar Reparierbarkeitsindex auf dem EU-Energielabel",
      "facts": [
-      "tagesschau24 ist bereits eingestellt; ARD alpha und One folgen zum 1. Januar 2027, Grund ist der neue Medienstaatsvertrag.",
-      "Bei DVB-T2 HD zeigen die Plätze zunächst Hinweistafeln, im rbb-Gebiet bis 19. Januar.",
-      "Auf Satellit (Astra) werden die Frequenzen ab 1. Januar anders belegt, im Kabel entscheiden die Netzbetreiber."
+      "Die Skala reicht von A (gut reparierbar) bis E; bewertet werden unter anderem Ausbau der Teile, Werkzeug, Anleitungen und Befestigung.",
+      "Ältere Geräte ohne Index dürfen weiterverkauft werden, im Handel gibt es also beide Labels nebeneinander."
      ],
-     "why": "Kunden werden nach fehlenden Sendern und einem Sendersuchlauf fragen.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/ard-fernsehen-streaming-satellit-dvb-t2/news/108921.html"
+     "why": "Im Ladenverkauf werden Kunden nach der neuen Angabe fragen; Mitarbeiter sollten sie erklären können.",
+     "src": "teltarif.de",
+     "url": "https://www.teltarif.de/waeschetrockner-neue-kennzeichnung-repair-score/news/108920.html"
+    },
+    {
+     "tag": "Markt",
+     "date": "2026-12-28",
+     "hl": "Streaming 2026: 14 Preiserhöhungen bei sechs Diensten, HBO Max folgt zum 1. Januar",
+     "facts": [
+      "Laut Auswertung von mytv24.de stiegen die Abos im Schnitt um 25,8 Prozent, darunter Netflix, MagentaTV und Dyn.",
+      "HBO Max erhöht zum 1. Januar alle drei Abos um 1 Euro."
+     ],
+     "why": "Kunden fragen bei Smart-TV-Beratung zunehmend nach Kosten der Streaming-Dienste.",
+     "caveat": "Der Durchschnitt ist ungewichtet; die tatsächliche Mehrbelastung hängt vom Abo ab.",
+     "src": "teltarif.de",
+     "url": "https://www.teltarif.de/streaming-preiserhoehung-netflix-magentatv-dyn/news/108940.html"
     }
    ]
   },
@@ -79,7 +131,22 @@
    "id": "ki",
    "title": "Künstliche Intelligenz",
    "dek": "Was für kleine Firmen zählt",
-   "items": []
+   "items": [
+    {
+     "tag": "KI",
+     "date": "2026-12-28",
+     "hl": "Mistral: Angriff auf Vibe-Sandboxes, Zugangsdaten könnten abgeflossen sein",
+     "facts": [
+      "Ein Unbekannter hatte Zugriff auf einzelne Sandboxes der Funktionen Vibe Code und Vibe Work; betroffen waren nur im November 2025 angelegte, aktive Umgebungen.",
+      "Mistral informierte Nutzer an Heiligabend und deaktivierte gestohlene Zugangsdaten.",
+      "Empfohlen wird, in Vibe eingegebene API-Schlüssel und Passwörter zu widerrufen und zu ersetzen."
+     ],
+     "why": "Kunden, die KI-Agenten mit Zugangsdaten oder GitHub-Anbindung nutzen, sollten Schlüssel prüfen und rotieren.",
+     "caveat": "Zahl der Betroffenen und abgeflossene Datenmenge sind offen.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html"
+    }
+   ]
   },
   {
    "id": "btc",
@@ -88,16 +155,14 @@
    "items": [
     {
      "tag": "Bitcoin",
-     "date": "2026-12-22",
-     "hl": "Anthropic legt Forschungsbeitrag zum geplanten Krypto-Upgrade von Bitcoin vor",
+     "date": "2026-12-28",
+     "hl": "Bitcoin fällt nach US-Schlag gegen Kuba zeitweise um über 5 Prozent",
      "facts": [
-      "Das 17-kapitelige Papier auf GitHub schlägt Verbesserungen wie Sicherheitsbeweise und effizientere Signaturen vor.",
-      "Es nennt auch Schwächen im früheren Schutzmechanismus, der im Vorschlag Waystone entfiel.",
-      "Anthropic nennt die Arbeit vorläufig und erklärt die aktuelle Kurve nicht für sicher."
+      "Am Morgen lag der Kurs bei rund 47.650 US-Dollar, nachdem er über die Feiertage die 50.000-Dollar-Marke überschritten hatte.",
+      "Laut Arkham Intelligence wurden 34.358 BTC von Mt. Gox bewegt; Hinweise auf Auszahlungen an Kunden gibt es bisher nicht."
      ],
-     "caveat": "Ältere Meldung (22.12.), als Hintergrund aufgenommen.",
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/anthropic-hilft-bei-bitcoins-kryptografie-upgrade"
+     "url": "https://www.blocktrainer.de/blog/usa-mit-praezisionsschlag-gegen-kuba-geopolitische-spannungen-belasten-bitcoin-kurs"
     }
    ]
   }
