@@ -15,7 +15,13 @@ Tagesdatei und lässt das Build-Skript laufen.
 
 1. Datum bestimmen: `TZ=Europe/Berlin date +%F` → das ist HEUTE.
 2. Die letzten 3 Tagesdateien in `data/` lesen, um Wiederholungen zu vermeiden.
-3. Recherchieren (WebSearch und WebFetch), siehe Quellen unten.
+3. Recherchieren, in dieser Reihenfolge:
+   a. `python3 scripts/feeds.py` ausführen und die **ganze** Liste lesen (Ausgabe nicht mit
+      head/tail kürzen). Sie zeigt alle neuen Einträge der Feed-Quellen, nach Rubrik sortiert.
+   b. Die Pflichtseiten ohne Feed einzeln mit WebFetch abrufen (siehe Quellen).
+   c. Aus beidem auswählen und **jeden ausgewählten Artikel selbst mit WebFetch abrufen**.
+      Nie nur nach der Überschrift schreiben.
+   d. Für Rubriken, die noch leer sind, mit WebSearch nachsuchen.
 4. `data/HEUTE.json` im Format unten schreiben.
 5. `python3 scripts/build.py data/HEUTE.json` ausführen. Bei FEHLER korrigieren und wiederholen.
 6. Committen und pushen. Falls kein Branch ausgecheckt ist (losgelöster HEAD), zuerst
@@ -25,8 +31,8 @@ Tagesdatei und lässt das Build-Skript laufen.
    automatisch nach `main` und veröffentlicht die Seite.
 
 Arbeite jede Rubrik einzeln ab und nimm dir dafür Zeit. Prüfe für die lokalen Rubriken
-mindestens niederlausitz-aktuell, lr-online, finsterwalde.de, lkee.de und rbb24; für die
-Fachrubriken mindestens heise, golem, BSI, teltarif und Born's Tech.
+die lokale Liste aus `feeds.py` und alle Pflichtseiten; für jede Fachrubrik die Liste
+ihrer Rubrik. Eine Rubrik darf nur leer bleiben, wenn wirklich nichts Passendes dabei war.
 
 ## Zeitraum und Auswahl
 
@@ -104,12 +110,29 @@ Fachrubriken mindestens heise, golem, BSI, teltarif und Born's Tech.
 
 Reihenfolge der Rubriken in der Datei: city, biz, it, mobil, ce, ki, btc.
 
-## Quellen (zuerst prüfen)
+## Quellen
+
+**Über `scripts/feeds.py` (automatisch, alle auf einmal):**
+- Lokal: Niederlausitz aktuell, Polizei Brandenburg, rbb24, tagesschau Brandenburg,
+  Wirtschaft regional
+- IT: heise Security, BSI, CERT-Bund, Borns IT-Blog, Security-Insider, Deskmodder,
+  Watchlist Internet, Mimikama (die letzten beiden: Betrugsmaschen; österreichische Fälle nur,
+  wenn sie auch Deutschland betreffen)
+- Mobilfunk: teltarif, inside digital
+- Unterhaltungselektronik: Digital Fernsehen, CE-Markt, ChannelPartner, Caschys Blog,
+  ComputerBase, Smarthome Assistent, Produktwarnung (nur Elektro-Rückrufe)
+- KI: The Decoder, t3n, Golem
+- Bitcoin: Blocktrainer
+
+**Pflichtseiten ohne Feed (jeden Tag mit WebFetch):**
+- https://www.finsterwalde.de/ und https://www.lkee.de/
+- https://www.ihk.de/cottbus/ und https://www.hwk-cottbus.de/
+- https://www.bundesnetzagentur.de/ und https://www.verbraucherzentrale.de/ (Phishing-Radar)
+
+**Weitere Quellen, nach Bedarf:**
 
 - niederlausitz-aktuell.de (Rubrik Elbe-Elster/Finsterwalde)
-- lr-online.de (Lausitzer Rundschau, Finsterwalde/Elbe-Elster; Plus-Artikel nur mit
-  dem, was frei lesbar ist)
-- finsterwalde.de (Aktuelles, Amtsblatt), lkee.de (Pressemitteilungen des Landkreises)
+- finsterwalde.de (Amtsblatt), lkee.de (Pressemitteilungen des Landkreises)
 - rbb24.de (Südbrandenburg), wochenkurier.info
 - ihk.de/cottbus (Presse), hwk-cottbus.de
 - polizei.brandenburg.de (Polizeidirektion Süd)
