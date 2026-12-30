@@ -48,5 +48,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: .
-      - id: deploy
+      - name: Seite veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # GitHub findet das eben hochgeladene Paket gelegentlich erst nach ein paar Sekunden.
+      - name: Kurz warten
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - name: Zweiter Versuch
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
