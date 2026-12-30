@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T05:40:00+01:00",
+ "sections": [
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": [
+   {"tag": "Stadtpolitik", "date": "2026-12-29",
+    "hl": "Herzberg stimmt am 14. Januar erneut über die Ratskeller-Pacht ab",
+    "facts": ["Die Stadtverordneten beraten in einer Sondersitzung am 14. Januar 2027 um 19 Uhr im Bürgerzentrum.", "Der bisherige Betrieb des Ratskellers endet am 31. Dezember; Pachtbeginn für den neuen Betreiber war für den 1. Juli 2027 geplant.", "Ausgeschrieben waren mindestens 600 Euro Pacht netto im Monat bei zehn Jahren Laufzeit."],
+    "caveat": "Warum eine zweite Abstimmung nötig ist und wer Pächter werden soll, geht aus der Meldung nicht hervor.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/herzberg/337822/ratskeller-herzberg-verpachtung-sondersitzung-januar-2027.html"},
+   {"tag": "Polizei", "date": "2026-12-28",
+    "hl": "Vandalismus auf dem Schulgelände in Massen über die Feiertage",
+    "facts": ["Unbekannte beschädigten auf dem Gelände an der Finsterwalder Straße vier Holz-Tipis und ein Fahrrad.", "Der Schaden liegt nach Polizeiangaben bei rund 1.000 Euro.", "Die Polizei ermittelt wegen Sachbeschädigung und Hausfriedensbruchs."],
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/massen/337830/spielhaeuser-beschaedigt-vandalismus-auf-schulgelaende-in-massen.html"}
+  ]},
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Kunden, Risiken und Chancen in der Region", "items": [
+   {"tag": "Konjunktur", "date": "2026-12-29",
+    "hl": "Lausitz-Strukturstärkung bringt bisher 2.300 Arbeitsplätze, Mittel fast vollständig gebunden",
+    "facts": ["Von den 10,3 Milliarden Euro für Brandenburg sind laut Staatskanzlei fast alle Mittel Projekten zugeordnet.", "Das Landesprogramm hat 95 qualifizierte Projekte mit über 2,8 Milliarden Euro Investitionen; 55 sind in Umsetzung.", "Das zweite Hallenschiff im ICE-Werk Cottbus soll im Februar 2027 öffnen, die Belegschaft wächst dann von 700 auf 1.200."],
+    "why": "Neue Ansiedlungen und Projekte in der Lausitz sind mögliche Anlässe für IT-, Netzwerk- und Kameraprojekte bei Unternehmen im Umland.",
+    "caveat": "Eine Aufschlüsselung der Arbeitsplätze nach Landkreis fehlt in der Meldung.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/brandenburg/338126/strukturstaerkung-lausitz-bilanz-2026-arbeitsplaetze-projekte-bahnwerk-cottbus.html"}
+  ]},
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": [
+   {"tag": "Sicherheitslücke", "date": "2026-12-29",
+    "hl": "CleverReach gehackt: Kundendaten und DKIM-Schlüssel abgeflossen",
+    "facts": ["Angreifer nutzten in der Nacht zum 22. Dezember eine unbekannte Lücke beim Newsletter-Dienstleister; der Angriff war nach etwa 50 Minuten gestoppt.", "Betroffen sein können Adressen, Telefonnummern, bcrypt-Passwort-Hashes sowie DKIM-Schlüssel und OAuth-Tokens.", "Kunden sollen Passwörter ändern, neue DKIM-Schlüssel anlegen und API-Anbindungen prüfen."],
+    "why": "Kunden, die Newsletter über CleverReach versenden, sollten auf Passwortwechsel, neue DKIM-Schlüssel und erhöhte Phishing-Gefahr hingewiesen werden.",
+    "caveat": "Welche Organisationen betroffen sind, ist nicht vollständig veröffentlicht; ob Daten verbreitet wurden, ist unbekannt.",
+    "src": "heise online",
+    "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html"},
+   {"tag": "Störung", "date": "2026-12-30",
+    "hl": "IONOS sperrt offenbar E-Mail-Versand einzelner Postfächer nach Login-Versuchen",
+    "facts": ["Ein Leser berichtet von Sperren für drei Postfächer am 28. Dezember; das Passwort wurde zurückgesetzt.", "Nach Setzen eines neuen Passworts im Kundenbereich ist der Versand wieder möglich.", "Weitere Postfächer in denselben Verträgen waren nicht betroffen."],
+    "why": "Meldet sich ein Kunde mit plötzlich gesperrtem Mailversand, zuerst die IONOS-Sperrmail und das Passwort prüfen und auf mögliche Fremdzugriffe achten.",
+    "caveat": "Bisher Einzelberichte; eine Stellungnahme von IONOS und die Ursache fehlen.",
+    "src": "Born's Tech and Windows World",
+    "url": "https://borncity.com/blog/2026/12/30/ionos-vertrag-ploetzlich-sperre-beim-e-mail-versand/"},
+   {"tag": "Störung", "date": "2026-12-29",
+    "hl": "o2-Mailbox-Störung: Dienstleister meldet Workaround nach fast zwei Tagen",
+    "facts": ["Betroffen waren auch Aldi Talk, Fonic und Blau; Anrufer hörten teils nur Stille oder eine Fehlansage.", "o2 spricht von einer technischen Störung und beobachtet die Systeme weiter.", "Postpaid-Kunden können die Rufumleitung auf die Mailbox mit ##002# abschalten."],
+    "why": "Kunden mit o2-Anschlüssen können die Rufumleitung abschalten, damit Anrufer nicht ins Leere laufen.",
+    "src": "teltarif",
+    "url": "https://www.teltarif.de/stoerung-mailbox-dauerstoerung-o2-sparkurs/news/108958.html"}
+  ]},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": [
+   {"tag": "Netz", "date": "2026-12-28",
+    "hl": "Vodafone meldet 11.700 Netzprojekte und 1.150 neue Mobilfunkstandorte 2026",
+    "facts": ["Über 9.600 Mobilfunk- und rund 2.100 Festnetzprojekte wurden abgeschlossen.", "Die vermarktbaren Glasfaseranschlüsse stiegen von 11,4 auf 16 Millionen, davon 2,1 Millionen über OXG.", "Vodafone betont, dass nicht alle davon selbst gebaut, sondern teils von Partnern genutzt werden."],
+    "why": "Bei Kundenfragen zur Glasfaser-Verfügbarkeit gilt: vermarktbar heißt nicht automatisch gebaut, die Adressprüfung bleibt nötig.",
+    "src": "teltarif",
+    "url": "https://www.teltarif.de/vodafone-netzausbau-mobilfunk-glasfaser/news/108937.html"}
+  ]},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": []},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": []},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": [
+   {"tag": "Bitcoin", "date": "2026-12-29",
+    "hl": "Kasachstan: Erste Bitcoin aus strategischem Mining fließen in die Staatsreserve",
+    "facts": ["Vize-Premier Madiyev bestätigte erstmals ausdrücklich Bitcoin; das erste Projekt läuft seit 12. September mit 90 MW.", "Teilnehmer geben 10 Prozent der geminten Werte nach Stromkosten an den Astana Hub Fund ab.", "Kasachstans Anteil an der globalen Hashrate liegt laut Hashrate Index bei rund 1,6 Prozent."],
+    "caveat": "Welches Unternehmen mint und wie viel Bitcoin bisher übertragen wurde, ist nicht bekannt.",
+    "src": "Blocktrainer",
+    "url": "https://www.blocktrainer.de/blog/kasachstan-erste-bitcoin-aus-strategischem-mining-fliessen-in-staatsreserve"}
+  ]}
+ ]
+}

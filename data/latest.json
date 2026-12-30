@@ -1,18 +1,59 @@
 {
- "date": "2026-12-29",
- "generated": "2026-12-29T05:40:00+01:00",
+ "date": "2026-12-30",
+ "generated": "2026-12-30T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
    "title": "Stadt und Region",
    "dek": "Was in Finsterwalde gerade passiert",
-   "items": []
+   "items": [
+    {
+     "tag": "Stadtpolitik",
+     "date": "2026-12-29",
+     "hl": "Herzberg stimmt am 14. Januar erneut über die Ratskeller-Pacht ab",
+     "facts": [
+      "Die Stadtverordneten beraten in einer Sondersitzung am 14. Januar 2027 um 19 Uhr im Bürgerzentrum.",
+      "Der bisherige Betrieb des Ratskellers endet am 31. Dezember; Pachtbeginn für den neuen Betreiber war für den 1. Juli 2027 geplant.",
+      "Ausgeschrieben waren mindestens 600 Euro Pacht netto im Monat bei zehn Jahren Laufzeit."
+     ],
+     "caveat": "Warum eine zweite Abstimmung nötig ist und wer Pächter werden soll, geht aus der Meldung nicht hervor.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/herzberg/337822/ratskeller-herzberg-verpachtung-sondersitzung-januar-2027.html"
+    },
+    {
+     "tag": "Polizei",
+     "date": "2026-12-28",
+     "hl": "Vandalismus auf dem Schulgelände in Massen über die Feiertage",
+     "facts": [
+      "Unbekannte beschädigten auf dem Gelände an der Finsterwalder Straße vier Holz-Tipis und ein Fahrrad.",
+      "Der Schaden liegt nach Polizeiangaben bei rund 1.000 Euro.",
+      "Die Polizei ermittelt wegen Sachbeschädigung und Hausfriedensbruchs."
+     ],
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/massen/337830/spielhaeuser-beschaedigt-vandalismus-auf-schulgelaende-in-massen.html"
+    }
+   ]
   },
   {
    "id": "biz",
    "title": "Für mein Geschäft",
-   "dek": "Ruhige Tage zwischen den Feiertagen, keine neuen regionalen Wirtschaftsmeldungen",
-   "items": []
+   "dek": "Kunden, Risiken und Chancen in der Region",
+   "items": [
+    {
+     "tag": "Konjunktur",
+     "date": "2026-12-29",
+     "hl": "Lausitz-Strukturstärkung bringt bisher 2.300 Arbeitsplätze, Mittel fast vollständig gebunden",
+     "facts": [
+      "Von den 10,3 Milliarden Euro für Brandenburg sind laut Staatskanzlei fast alle Mittel Projekten zugeordnet.",
+      "Das Landesprogramm hat 95 qualifizierte Projekte mit über 2,8 Milliarden Euro Investitionen; 55 sind in Umsetzung.",
+      "Das zweite Hallenschiff im ICE-Werk Cottbus soll im Februar 2027 öffnen, die Belegschaft wächst dann von 700 auf 1.200."
+     ],
+     "why": "Neue Ansiedlungen und Projekte in der Lausitz sind mögliche Anlässe für IT-, Netzwerk- und Kameraprojekte bei Unternehmen im Umland.",
+     "caveat": "Eine Aufschlüsselung der Arbeitsplätze nach Landkreis fehlt in der Meldung.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/brandenburg/338126/strukturstaerkung-lausitz-bilanz-2026-arbeitsplaetze-projekte-bahnwerk-cottbus.html"
+    }
+   ]
   },
   {
    "id": "it",
@@ -21,57 +62,44 @@
    "items": [
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-28",
-     "hl": "HaloPSA: Kritische Lücke mit öffentlichem Exploit, selbst gehostete Instanzen gefährdet",
+     "date": "2026-12-29",
+     "hl": "CleverReach gehackt: Kundendaten und DKIM-Schlüssel abgeflossen",
      "facts": [
-      "In HaloPSA 2.250.112 lässt sich über die API ohne Anmeldung Code mit Systemrechten ausführen; die Bewertung liegt bei CVSS 9,8.",
-      "Ein funktionierender Exploit wurde am 27. Dezember öffentlich gemacht. Der Hersteller hat seine gehosteten Instanzen gepatcht und stellt Korrekturdateien für selbst gehostete Installationen bereit."
+      "Angreifer nutzten in der Nacht zum 22. Dezember eine unbekannte Lücke beim Newsletter-Dienstleister; der Angriff war nach etwa 50 Minuten gestoppt.",
+      "Betroffen sein können Adressen, Telefonnummern, bcrypt-Passwort-Hashes sowie DKIM-Schlüssel und OAuth-Tokens.",
+      "Kunden sollen Passwörter ändern, neue DKIM-Schlüssel anlegen und API-Anbindungen prüfen."
      ],
-     "why": "IT-Dienstleister mit eigener HaloPSA-Installation sollten sofort patchen oder die Instanz vom Netz nehmen, weil dort oft Zugangsdaten zu Kundensystemen liegen.",
-     "caveat": "Das Ausmaß eines Angriffs hängt laut Bericht von der Konfiguration ab; die genaue Versionsnummer der Korrektur nennt der Beitrag nicht.",
-     "src": "Borns IT- und Windows-Blog",
-     "url": "https://borncity.com/blog/2026/12/28/schwere-sicherheitsluecke-in-halopsa-itsm/"
-    },
-    {
-     "tag": "Update",
-     "date": "2026-12-28",
-     "hl": "Kartenterminals in Praxen: ECC-Umstellung, Kulanzfrist der gematik bis 31. März 2027",
-     "facts": [
-      "Die Telematikinfrastruktur stellt von RSA auf ECC um; dafür müssen die gSMC-KT-Karten in den Kartenterminals ECC-fähig sein (Version 2.1 statt 2.0).",
-      "Offizielle Frist ist der 31. Dezember 2026, die gematik duldet die alten Karten nach dem Bericht bis 31. März 2027.",
-      "Ohne passende Karte drohen Probleme etwa beim Einlesen der Gesundheitskarte und bei KIM."
-     ],
-     "why": "Arztpraxen unter den Kunden sollten jetzt prüfen lassen, ob ihre Kartenterminals eine ECC-fähige gSMC-KT haben, und Ersatz rechtzeitig bestellen.",
-     "caveat": "Ob zusätzlich Konnektor oder Praxisausweise getauscht werden müssen, ist im Beitrag nicht belegt; die Einleitung nennt widersprüchlich ein Fristende 2027.",
-     "src": "Borns IT- und Windows-Blog",
-     "url": "https://borncity.com/blog/2026/12/28/ecc-umstellung-bei-smc-kt-karten-kulanzfrist-bis-31-03-2027/"
+     "why": "Kunden, die Newsletter über CleverReach versenden, sollten auf Passwortwechsel, neue DKIM-Schlüssel und erhöhte Phishing-Gefahr hingewiesen werden.",
+     "caveat": "Welche Organisationen betroffen sind, ist nicht vollständig veröffentlicht; ob Daten verbreitet wurden, ist unbekannt.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html"
     },
     {
      "tag": "Störung",
-     "date": "2026-12-28",
-     "hl": "o2: Mailbox-Störung dauert an, Kurzwahl 333 teils ohne Funktion",
+     "date": "2026-12-30",
+     "hl": "IONOS sperrt offenbar E-Mail-Versand einzelner Postfächer nach Login-Versuchen",
      "facts": [
-      "Seit Sonntagabend meldet sich die Mailbox zeitweise nicht oder erst nach 10 bis 16 Sekunden mit einer Nichterreichbarkeits-Ansage.",
-      "Laut Update am Montag um 17 Uhr kamen neue Probleme hinzu: Die 333 klingelt ohne Annahme oder die Leitung ist tot. Bereits gespeicherte Nachrichten sind nach dem Bericht nicht betroffen.",
-      "Eine Ursache nennt o2 bisher nicht."
+      "Ein Leser berichtet von Sperren für drei Postfächer am 28. Dezember; das Passwort wurde zurückgesetzt.",
+      "Nach Setzen eines neuen Passworts im Kundenbereich ist der Versand wieder möglich.",
+      "Weitere Postfächer in denselben Verträgen waren nicht betroffen."
      ],
-     "why": "Kunden mit o2-Rufumleitung auf die Mailbox verpassen derzeit eventuell Nachrichten; eine Umleitung auf eine andere Nummer kann helfen.",
-     "caveat": "Berichte über einen mehrtägigen Netzausfall an einem einzelnen Ort stammen von einem Forennutzer und sind nicht geprüft.",
-     "src": "teltarif.de",
-     "url": "https://www.teltarif.de/mailbox-o2-stoerung-sporadisch/news/108925.html"
+     "why": "Meldet sich ein Kunde mit plötzlich gesperrtem Mailversand, zuerst die IONOS-Sperrmail und das Passwort prüfen und auf mögliche Fremdzugriffe achten.",
+     "caveat": "Bisher Einzelberichte; eine Stellungnahme von IONOS und die Ursache fehlen.",
+     "src": "Born's Tech and Windows World",
+     "url": "https://borncity.com/blog/2026/12/30/ionos-vertrag-ploetzlich-sperre-beim-e-mail-versand/"
     },
     {
-     "tag": "Sicherheitslücke",
+     "tag": "Störung",
      "date": "2026-12-29",
-     "hl": "Hornetsecurity-Partner Unifyr hatte Sicherheitsvorfall, Partnerportal offline",
+     "hl": "o2-Mailbox-Störung: Dienstleister meldet Workaround nach fast zwei Tagen",
      "facts": [
-      "Beim Partnerunternehmen Unifyr kam es zu einem Sicherheitsvorfall; das Portal wurde vom Netz genommen.",
-      "Hornetsecurity rät Nutzern des Partnerportals vorsorglich, ihre Passwörter zu ändern. Zeitpunkt und Umfang sind noch unklar."
+      "Betroffen waren auch Aldi Talk, Fonic und Blau; Anrufer hörten teils nur Stille oder eine Fehlansage.",
+      "o2 spricht von einer technischen Störung und beobachtet die Systeme weiter.",
+      "Postpaid-Kunden können die Rufumleitung auf die Mailbox mit ##002# abschalten."
      ],
-     "why": "Wer als Reseller oder Kunde das Unifyr-Portal nutzt, sollte das Passwort ändern und dort verwendete Passwörter andernorts ersetzen.",
-     "caveat": "Die Angaben sind knapp; der Beitrag nennt keine betroffenen Kundengruppen.",
-     "src": "Borns IT- und Windows-Blog",
-     "url": "https://borncity.com/blog/2026/12/29/cybervorfall-bei-hornetsecurity/"
+     "why": "Kunden mit o2-Anschlüssen können die Rufumleitung abschalten, damit Anrufer nicht ins Leere laufen.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/stoerung-mailbox-dauerstoerung-o2-sparkurs/news/108958.html"
     }
    ]
   },
@@ -81,17 +109,17 @@
    "dek": "Tarife, Netze, Regeln",
    "items": [
     {
-     "tag": "Tarif",
+     "tag": "Netz",
      "date": "2026-12-28",
-     "hl": "congstar: Prepaid-Jahrespaket bis 12. Januar mit 365 statt 240 GB für 100 Euro",
+     "hl": "Vodafone meldet 11.700 Netzprojekte und 1.150 neue Mobilfunkstandorte 2026",
      "facts": [
-      "Das Paket läuft zwölf Monate im Telekom-Netz, mit bis zu 25 MBit/s und 5G-Nutzung.",
-      "Auch Bestandskunden können über die App wechseln; die Aktion endet am 12. Januar 2027."
+      "Über 9.600 Mobilfunk- und rund 2.100 Festnetzprojekte wurden abgeschlossen.",
+      "Die vermarktbaren Glasfaseranschlüsse stiegen von 11,4 auf 16 Millionen, davon 2,1 Millionen über OXG.",
+      "Vodafone betont, dass nicht alle davon selbst gebaut, sondern teils von Partnern genutzt werden."
      ],
-     "why": "Kunden mit geringem Datenbedarf fragen nach günstigen Zweit- oder Kinder-SIMs; das ist ein Beratungsanlass.",
-     "caveat": "Ein Leser berichtet, dass der Wechsel über die App bei ihm nicht klappte.",
-     "src": "teltarif.de",
-     "url": "https://www.teltarif.de/congstar-prepaid-jahrespaket-aktion-telekomnetz/news/108939.html"
+     "why": "Bei Kundenfragen zur Glasfaser-Verfügbarkeit gilt: vermarktbar heißt nicht automatisch gebaut, die Adressprüfung bleibt nötig.",
+     "src": "teltarif",
+     "url": "https://www.teltarif.de/vodafone-netzausbau-mobilfunk-glasfaser/news/108937.html"
     }
    ]
   },
@@ -99,54 +127,13 @@
    "id": "ce",
    "title": "Unterhaltungselektronik",
    "dek": "Markt, Empfang, Handel",
-   "items": [
-    {
-     "tag": "Markt",
-     "date": "2026-12-27",
-     "hl": "Wäschetrockner bekommen ab 1. Januar Reparierbarkeitsindex auf dem EU-Energielabel",
-     "facts": [
-      "Die Skala reicht von A (gut reparierbar) bis E; bewertet werden unter anderem Ausbau der Teile, Werkzeug, Anleitungen und Befestigung.",
-      "Ältere Geräte ohne Index dürfen weiterverkauft werden, im Handel gibt es also beide Labels nebeneinander."
-     ],
-     "why": "Im Ladenverkauf werden Kunden nach der neuen Angabe fragen; Mitarbeiter sollten sie erklären können.",
-     "src": "teltarif.de",
-     "url": "https://www.teltarif.de/waeschetrockner-neue-kennzeichnung-repair-score/news/108920.html"
-    },
-    {
-     "tag": "Markt",
-     "date": "2026-12-28",
-     "hl": "Streaming 2026: 14 Preiserhöhungen bei sechs Diensten, HBO Max folgt zum 1. Januar",
-     "facts": [
-      "Laut Auswertung von mytv24.de stiegen die Abos im Schnitt um 25,8 Prozent, darunter Netflix, MagentaTV und Dyn.",
-      "HBO Max erhöht zum 1. Januar alle drei Abos um 1 Euro."
-     ],
-     "why": "Kunden fragen bei Smart-TV-Beratung zunehmend nach Kosten der Streaming-Dienste.",
-     "caveat": "Der Durchschnitt ist ungewichtet; die tatsächliche Mehrbelastung hängt vom Abo ab.",
-     "src": "teltarif.de",
-     "url": "https://www.teltarif.de/streaming-preiserhoehung-netflix-magentatv-dyn/news/108940.html"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ki",
    "title": "Künstliche Intelligenz",
    "dek": "Was für kleine Firmen zählt",
-   "items": [
-    {
-     "tag": "KI",
-     "date": "2026-12-28",
-     "hl": "Mistral: Angriff auf Vibe-Sandboxes, Zugangsdaten könnten abgeflossen sein",
-     "facts": [
-      "Ein Unbekannter hatte Zugriff auf einzelne Sandboxes der Funktionen Vibe Code und Vibe Work; betroffen waren nur im November 2025 angelegte, aktive Umgebungen.",
-      "Mistral informierte Nutzer an Heiligabend und deaktivierte gestohlene Zugangsdaten.",
-      "Empfohlen wird, in Vibe eingegebene API-Schlüssel und Passwörter zu widerrufen und zu ersetzen."
-     ],
-     "why": "Kunden, die KI-Agenten mit Zugangsdaten oder GitHub-Anbindung nutzen, sollten Schlüssel prüfen und rotieren.",
-     "caveat": "Zahl der Betroffenen und abgeflossene Datenmenge sind offen.",
-     "src": "heise online",
-     "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html"
-    }
-   ]
+   "items": []
   },
   {
    "id": "btc",
@@ -155,14 +142,16 @@
    "items": [
     {
      "tag": "Bitcoin",
-     "date": "2026-12-28",
-     "hl": "Bitcoin fällt nach US-Schlag gegen Kuba zeitweise um über 5 Prozent",
+     "date": "2026-12-29",
+     "hl": "Kasachstan: Erste Bitcoin aus strategischem Mining fließen in die Staatsreserve",
      "facts": [
-      "Am Morgen lag der Kurs bei rund 47.650 US-Dollar, nachdem er über die Feiertage die 50.000-Dollar-Marke überschritten hatte.",
-      "Laut Arkham Intelligence wurden 34.358 BTC von Mt. Gox bewegt; Hinweise auf Auszahlungen an Kunden gibt es bisher nicht."
+      "Vize-Premier Madiyev bestätigte erstmals ausdrücklich Bitcoin; das erste Projekt läuft seit 12. September mit 90 MW.",
+      "Teilnehmer geben 10 Prozent der geminten Werte nach Stromkosten an den Astana Hub Fund ab.",
+      "Kasachstans Anteil an der globalen Hashrate liegt laut Hashrate Index bei rund 1,6 Prozent."
      ],
+     "caveat": "Welches Unternehmen mint und wie viel Bitcoin bisher übertragen wurde, ist nicht bekannt.",
      "src": "Blocktrainer",
-     "url": "https://www.blocktrainer.de/blog/usa-mit-praezisionsschlag-gegen-kuba-geopolitische-spannungen-belasten-bitcoin-kurs"
+     "url": "https://www.blocktrainer.de/blog/kasachstan-erste-bitcoin-aus-strategischem-mining-fliessen-in-staatsreserve"
     }
    ]
   }
