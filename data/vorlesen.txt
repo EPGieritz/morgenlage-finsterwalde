@@ -1,15 +1,29 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Mittwoch, 30. Dezember 2026. 8 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Mittwoch, 30. Dezember 2026. 20 Meldungen.
 Stadt und Region.
-Herzberg stimmt am 14. Januar erneut über die Ratskeller-Pacht ab.
-Vandalismus auf dem Schulgelände in Massen über die Feiertage.
+Wonnemar Bad Liebenwerda soll zum 31. März 2027 schließen.
+Polizei fahndet nach EC-Karten-Dieb mit Abhebungen in Finsterwalde und Mühlberg.
+Deutschlandticket-Abo bei der Bahn nur noch bis 31. Dezember reaktivierbar.
 Für mein Geschäft.
-Lausitz-Strukturstärkung bringt bisher 2.300 Arbeitsplätze, Mittel fast vollständig gebunden.
+Streit um Lausitztherme: Gehälter verspätet, Stadt sieht Rückzahlungsrisiko über 14 Mio. Euro.
+Mittelstand-Digital Zentrum Spreeland endet, Nachfolger Zentrum Ost startet am 1. Januar.
 IT-Sicherheit und Störungen.
-CleverReach gehackt: Kundendaten und DKIM-Schlüssel abgeflossen.
-IONOS sperrt offenbar E-Mail-Versand einzelner Postfächer nach Login-Versuchen.
-o2-Mailbox-Störung: Dienstleister meldet Workaround nach fast zwei Tagen.
+Ubiquiti UniFi OS: drei kritische Lücken, Update 6.1.13 verfügbar.
+LibreOffice: 13 Schwachstellen, Server mit automatischer Dokumentvorschau gefährdet.
+o2-Mailbox-Störung hält an und betrifft nun mehr Kunden, auch Discounter-Marken.
+gematik meldet unbefugten Zugriff auf interne IT, Telematikinfrastruktur nicht betroffen.
+Gefälschte ELSTER-Mail verspricht 3.215 Euro Steuererstattung.
+Sparkasse stellt S-ID-Check-App zum 31. Januar 2027 ein.
 Mobilfunk und Netze.
-Vodafone meldet 11.700 Netzprojekte und 1.150 neue Mobilfunkstandorte 2026.
+o2 baut 2026 über 1.300 neue Mobilfunkstandorte, doppelt so viele wie 2025.
+Unterhaltungselektronik.
+MediaMarkt und Saturn schenken vom 1. bis 6. Januar die Mehrwertsteuer.
+Recht auf Reparatur: Jeder Zweite weiß laut Bitkom nicht genau, was es bedeutet.
+Künstliche Intelligenz.
+Anthropic speichert Daten von Claude Opus 5.6 auch bei Zero-Data-Retention-Verträgen 30 Tage.
+Angreifer stiehlt Code von Gemini-4-Modellen aus Googles Testumgebung.
+Südkorea erlaubt Behörden, Anrufe von KI-Agenten abzubrechen.
 Bitcoin.
-Kasachstan: Erste Bitcoin aus strategischem Mining fließen in die Staatsreserve.
+Mining-Difficulty verzeichnet erstmals einen Jahresrückgang.
+Analyse ordnet Satoshi rund 20.800 weitere ungenutzte Bitcoin zu.
+Kasachstan bestätigt Bitcoin aus staatlichem Mining in der Krypto-Reserve.
 Details stehen auf der Seite.
