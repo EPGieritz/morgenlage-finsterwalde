@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31T05:40:00+01:00",
+ "sections": [
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": [
+   {"tag": "Stadtpolitik", "date": "2026-12-29",
+    "hl": "Herzberg stimmt am 14. Januar erneut über die Ratskeller-Verpachtung ab",
+    "facts": ["Der bisherige Betrieb im Ratskeller endet laut Stadt am 31. Dezember 2026; die Stadtverordneten tagen am 14. Januar 2027 um 19 Uhr in einer Sondersitzung.", "Gefordert sind mindestens 600 Euro Pacht netto im Monat bei zehn Jahren Laufzeit; Pachtbeginn soll voraussichtlich der 1. Juli 2027 sein.", "Möbel und Küchentechnik muss der neue Pächter weitgehend selbst mitbringen."],
+    "caveat": "Warum erneut abgestimmt wird und wer als Pächter vorgesehen ist, geht aus der Tagesordnung nicht hervor.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/herzberg/337822/ratskeller-herzberg-verpachtung-sondersitzung-januar-2027.html"},
+   {"tag": "Termin", "date": "2026-12-30",
+    "hl": "Elbe-Elster plant zu Silvester keine zusätzlichen Feuerwerksverbote",
+    "facts": ["Der Landkreis erlässt keine kreisweite Allgemeinverfügung und kennt nach eigenen Angaben keine Pläne einzelner Kommunen.", "Böller und Raketen der Kategorie F2 dürfen nur am 31. Dezember und 1. Januar und nur von Volljährigen gezündet werden.", "In der Nähe von Kirchen, Krankenhäusern sowie Kinder- und Altersheimen ist das Abbrennen untersagt."],
+    "caveat": "Der Artikel nennt Finsterwalde nicht ausdrücklich; die Verbote in Lehde, Fürstenwalde und Frankfurt (Oder) betreffen die Region nicht.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/oberspreewald-lausitz/337357/feuerwerk-in-der-lausitz-silvester-2026-verbote-regeln.html"}
+  ]},
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Kunden, Risiken, Netze, Förderung", "items": [
+   {"tag": "Konjunktur", "date": "2026-12-29",
+    "hl": "Strukturstärkung Lausitz: Erste Förderperiode bringt bisher über 2.300 Arbeitsplätze",
+    "facts": ["Für den brandenburgischen Teil stehen 10,3 Milliarden Euro bereit, fast alle Mittel sind laut Staatskanzlei an Projekte gebunden.", "Genannte Vorhaben sind unter anderem die zweite Halle des ICE-Werks Cottbus im Februar 2027 und das Rechenzentrum von Schwarz Digits in Lübbenau.", "In Holzdorf entstehen zusätzliche Kita- und Hortplätze in Herzberg und Schönewalde für den wachsenden Bundeswehrstandort."],
+    "why": "Neue Standorte, Beschäftigte und Bauprojekte in der Lausitz bedeuten mittelfristig Bedarf an Netzen, Kameratechnik und IT, auch im Raum Elbe-Elster.",
+    "caveat": "Die Mitteilung nennt weder die Verteilung der Stellen auf die Landkreise noch die bereits ausgezahlte Summe.",
+    "src": "Niederlausitz aktuell",
+    "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/brandenburg/338126/strukturstaerkung-lausitz-bilanz-2026-arbeitsplaetze-projekte-bahnwerk-cottbus.html"}
+  ]},
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": [
+   {"tag": "Sicherheitslücke", "date": "2026-12-30",
+    "hl": "mailcow: Notfallupdate gegen aktiv angegriffene SOGo-Lücke",
+    "facts": ["Ein Path-Traversal-Fehler in SOGo erlaubt laut Bericht ohne Anmeldung das Lesen von Dateien im Container und damit den Zugriff auf Postfächer.", "Den Entwicklern liegen Berichte über aktive Angriffe vor; das Update 2026-12b erschien am 28. Dezember.", "SOGo ist in mailcow standardmäßig aktiviert."],
+    "why": "Kunden mit eigenem mailcow-Server sollten sofort auf 2026-12b aktualisiert werden, bei Verdacht auf Zugriff sind Passwörter zu wechseln.",
+    "src": "Borns IT-Blog",
+    "url": "https://borncity.com/blog/2026/12/30/mailcow-2026-12b-kritisches-sicherheitsupdate-in-sogo/"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-30",
+    "hl": "ConfusedTCP: Linux-Kernel-Lücke trifft Server mit offenem TCP-Port",
+    "facts": ["Die Lücke (CVSS 8.1) kann laut Bericht zum Absturz oder zur Codeausführung führen, im Labor wurde beides gezeigt.", "Debian und weitere Distributionen liefern erste Kernel-Updates, einige Zweige haben noch keinen Fix.", "Hinweise auf Ausnutzung im Netz nennt der Beitrag nicht."],
+    "why": "Für Kunden mit Linux-Servern, NAS oder gehosteten Diensten Updates einplanen und bei fehlendem Patch die im Beitrag genannte Übergangsmaßnahme prüfen.",
+    "caveat": "Die Zeitangaben zur Dauer der Lücke widersprechen sich im Beitrag.",
+    "src": "Borns IT-Blog",
+    "url": "https://borncity.com/blog/2026/12/30/confusedtcp-linux-tcp-ip-luecke-cve-2026-157840/"},
+   {"tag": "Störung", "date": "2026-12-29",
+    "hl": "netcup und Firstcolo: Virtuelle Server müssen vollständig neu gestartet werden",
+    "facts": ["Anlass ist ein QEMU-Update gegen eine Lücke im vhost-net-Pfad, die laut Bericht zu Denial-of-Service oder Host-Codeausführung führen kann.", "Ein normaler Reboot genügt nicht; die Server müssen heruntergefahren und über das Control Panel neu gestartet werden.", "Betroffen sind auch STARFACE-Cloud-Telefonanlagen, die nachts kurz nicht erreichbar sind."],
+    "why": "Kunden mit Cloud-Telefonanlage oder VServer bei diesen Anbietern auf die kurze Ausfallzeit und die Frist in der Anbieter-Mail hinweisen.",
+    "src": "Borns IT-Blog",
+    "url": "https://borncity.com/blog/2026/12/29/starface-vserver-reboot-bei-netcup-und-firstkolo-erforderlich/"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-30",
+    "hl": "ASUS-Touchpad-Treiber: Lücke bei alten Notebooks bleibt ohne Patch",
+    "facts": ["Ein lokaler Nutzer kann über den Installer-Baustein ASGCoInstaller Systemrechte erlangen (CVSS 7,3).", "Der Treiber ist abgekündigt; ASUS rät von der Weiternutzung der betroffenen älteren Modelle ab.", "Ein Entfernungs-Tool existiert, danach funktioniert der Touchpad-Treiber aber nicht mehr."],
+    "why": "Bei Geschäftskunden mit alten ASUS-Notebooks das Entfernungs-Tool einsetzen oder Ersatzgeräte anbieten.",
+    "src": "Borns IT-Blog",
+    "url": "https://borncity.com/blog/2026/12/30/asus-warnt-vor-touchpad-driver-schwachstelle-cve-2026-137719-geraete-aussortieren/"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-29",
+    "hl": "TPM-Schwäche: Windows-Hello-PIN auf Testgeräten in 40 Stunden geknackt",
+    "facts": ["Forscher umgingen den Schutz gegen wiederholte PIN-Eingaben bei Firmware-TPMs; eine vierstellige PIN fiel von 69 Tagen auf 40 Stunden.", "Voraussetzung sind physischer Zugriff und eigens gebaute Hardware.", "AMD und Winbond wurden informiert, hatten aber keinen Fix angekündigt."],
+    "why": "Bei Notebooks mit sensiblen Daten längere BitLocker-PINs oder Passwörter statt kurzer PINs empfehlen.",
+    "caveat": "Wie viele Geräte betroffen sind, ist unklar.",
+    "src": "ComputerBase",
+    "url": "https://www.computerbase.de/news/apps/tpm-schwachstellen-windows-hello-pin-in-40-stunden-geknackt.101023/"}
+  ]},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": [
+   {"tag": "Regulierung", "date": "2026-12-16",
+    "hl": "Bundesnetzagentur legt Entwurf zur Neuentscheidung der 5G-Frequenzvergabe vor",
+    "facts": ["Es geht um die Bereiche 2 GHz und 3,6 GHz; Auktionsergebnis, Versorgungsauflagen und MVNO-Verhandlungspflicht sollen unverändert bleiben.", "Neu sind Verhandlungspflichten zu nationalem Roaming und Infrastrukturkooperation.", "Anhörung am 7. Januar 2027, Stellungnahmen bis 29. Januar, Entscheidung für Mai 2027 angestrebt."],
+    "why": "Roaming- und Kooperationsregeln können später Netzabdeckung und Tarifangebote in ländlichen Gebieten beeinflussen.",
+    "caveat": "Ältere Hintergrundmeldung; die Pressemitteilung selbst war nur als Teaser abrufbar, Details stammen von der Startseite der Behörde.",
+    "src": "Bundesnetzagentur",
+    "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_5G.html"}
+  ]},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": [
+   {"tag": "Empfang", "date": "2026-12-29",
+    "hl": "ARD schaltet zum Jahreswechsel sechs DAB+-Radiosender ab",
+    "facts": ["Zum 31. Dezember enden NDR Schlager, NDR Blue, NDR Info Spezial, MDR Schlagerwelt, MDR Tweens und WDR Event.", "Die ARD Schlagerwelt startet am 1. Januar nur im Internet, etwa über ARD Sounds.", "Auch als Webradio sind die abgeschalteten Sender danach nicht mehr verfügbar."],
+    "why": "Kunden mit DAB+-Radios und Autoradios fragen womöglich nach Ersatz; Streaming-Alternativen sind dann Thema.",
+    "src": "inside digital",
+    "url": "https://www.inside-digital.de/news/schon-silvester-ard-schaltet-sechs-radiosender-bei-wdr-mdr-und-ndr-ab"},
+   {"tag": "Markt", "date": "2026-12-30",
+    "hl": "TCL will eigene OLED-Fernseher anbieten, Sony-Bravia-Übernahme ab April 2027",
+    "facts": ["Ein TCL-Ingenieur bestätigte laut Bericht japanischen Medien die OLED-TV-Pläne, nannte aber keinen Starttermin.", "Für 2027 liegt der Fokus nach Einschätzung des Artikels weiter auf LCD mit Mini-LED.", "Über ein Joint Venture übernimmt TCL ab April 2027 die Verantwortung für die Marke Sony Bravia."],
+    "caveat": "Der Starttermin für OLED-TVs ist offen; ob Bravia weiter OLED-Modelle führt, ist ungeklärt.",
+    "src": "Caschys Blog",
+    "url": "https://stadt-bremerhaven.de/tcl-bestaetigt-plaene-fuer-oled-tvs/"}
+  ]},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": [
+   {"tag": "KI", "date": "2026-12-30",
+    "hl": "Claude Desktop: Hinweise auf weitere Geräte-Fingerprinting-Verfahren",
+    "facts": ["Bei einem Test auf einem Teil der Konten wurden laut Bericht 153 Systemabfragen mit 136 Datenfeldern erfasst; Anthropic nennt als Ziel das Aufspüren von Kontenfarmen und gibt an, Chats seien nicht gelesen worden und der Test sei beendet.", "Ein Reddit-Nutzer will zwei weitere Verfahren gefunden haben, die Hard- und Softwaremerkmale abfragen.", "Der Artikel nennt mögliche Aufmerksamkeit europäischer Datenschutzbehörden."],
+    "why": "Kunden, die Claude Desktop nutzen, könnten nach Datenschutz und Datenabfluss fragen; eine Prüfung der Einstellungen und der Datenschutzbewertung ist sinnvoll.",
+    "caveat": "Die zusätzlichen Verfahren beruhen auf Angaben eines Nutzers und sind nicht unabhängig bestätigt.",
+    "src": "ComputerBase",
+    "url": "https://www.computerbase.de/news/apps/claude-desktop-hinweise-auf-zwei-weitere-fingerprinting-verfahren-bei-anthropic.101045/"}
+  ]},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": [
+   {"tag": "Bitcoin", "date": "2026-12-30",
+    "hl": "US-Behörden nennen Kryptografie-Verfahren, die zügig ersetzt werden sollen",
+    "facts": ["Genannt werden unter anderem DSA, veraltete Diffie-Hellman-Gruppen und pairing-basierte Kryptografie; Bitcoins Kurve secp256k1 gilt als weniger dringlich.", "Die Entwickler des Upgrades „Waystone“ haben ihren Vorschlag überarbeitet und drei Entwurfsdokumente veröffentlicht.", "Konkrete Fristen nennt der Artikel nicht."],
+    "src": "Blocktrainer",
+    "url": "https://www.blocktrainer.de/blog/us-regierung-konkretisiert-kryptografie-warnung-bitcoin-upgrade-nimmt-gestalt-an"}
+  ]}
+ ]
+}

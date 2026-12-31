@@ -1,29 +1,22 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Mittwoch, 30. Dezember 2026. 20 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Donnerstag, 31. Dezember 2026. 13 Meldungen.
 Stadt und Region.
-Wonnemar Bad Liebenwerda soll zum 31. März 2027 schließen.
-Polizei fahndet nach EC-Karten-Dieb mit Abhebungen in Finsterwalde und Mühlberg.
-Deutschlandticket-Abo bei der Bahn nur noch bis 31. Dezember reaktivierbar.
+Herzberg stimmt am 14. Januar erneut über die Ratskeller-Verpachtung ab.
+Elbe-Elster plant zu Silvester keine zusätzlichen Feuerwerksverbote.
 Für mein Geschäft.
-Streit um Lausitztherme: Gehälter verspätet, Stadt sieht Rückzahlungsrisiko über 14 Mio. Euro.
-Mittelstand-Digital Zentrum Spreeland endet, Nachfolger Zentrum Ost startet am 1. Januar.
+Strukturstärkung Lausitz: Erste Förderperiode bringt bisher über 2.300 Arbeitsplätze.
 IT-Sicherheit und Störungen.
-Ubiquiti UniFi OS: drei kritische Lücken, Update 6.1.13 verfügbar.
-LibreOffice: 13 Schwachstellen, Server mit automatischer Dokumentvorschau gefährdet.
-o2-Mailbox-Störung hält an und betrifft nun mehr Kunden, auch Discounter-Marken.
-gematik meldet unbefugten Zugriff auf interne IT, Telematikinfrastruktur nicht betroffen.
-Gefälschte ELSTER-Mail verspricht 3.215 Euro Steuererstattung.
-Sparkasse stellt S-ID-Check-App zum 31. Januar 2027 ein.
+mailcow: Notfallupdate gegen aktiv angegriffene SOGo-Lücke.
+ConfusedTCP: Linux-Kernel-Lücke trifft Server mit offenem TCP-Port.
+netcup und Firstcolo: Virtuelle Server müssen vollständig neu gestartet werden.
+ASUS-Touchpad-Treiber: Lücke bei alten Notebooks bleibt ohne Patch.
+TPM-Schwäche: Windows-Hello-PIN auf Testgeräten in 40 Stunden geknackt.
 Mobilfunk und Netze.
-o2 baut 2026 über 1.300 neue Mobilfunkstandorte, doppelt so viele wie 2025.
+Bundesnetzagentur legt Entwurf zur Neuentscheidung der 5G-Frequenzvergabe vor.
 Unterhaltungselektronik.
-MediaMarkt und Saturn schenken vom 1. bis 6. Januar die Mehrwertsteuer.
-Recht auf Reparatur: Jeder Zweite weiß laut Bitkom nicht genau, was es bedeutet.
+ARD schaltet zum Jahreswechsel sechs DAB+-Radiosender ab.
+TCL will eigene OLED-Fernseher anbieten, Sony-Bravia-Übernahme ab April 2027.
 Künstliche Intelligenz.
-Anthropic speichert Daten von Claude Opus 5.6 auch bei Zero-Data-Retention-Verträgen 30 Tage.
-Angreifer stiehlt Code von Gemini-4-Modellen aus Googles Testumgebung.
-Südkorea erlaubt Behörden, Anrufe von KI-Agenten abzubrechen.
+Claude Desktop: Hinweise auf weitere Geräte-Fingerprinting-Verfahren.
 Bitcoin.
-Mining-Difficulty verzeichnet erstmals einen Jahresrückgang.
-Analyse ordnet Satoshi rund 20.800 weitere ungenutzte Bitcoin zu.
-Kasachstan bestätigt Bitcoin aus staatlichem Mining in der Krypto-Reserve.
+US-Behörden nennen Kryptografie-Verfahren, die zügig ersetzt werden sollen.
 Details stehen auf der Seite.
