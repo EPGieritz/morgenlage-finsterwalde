@@ -1,22 +1,14 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Donnerstag, 31. Dezember 2026. 13 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Freitag, 1. Januar 2027. 8 Meldungen.
 Stadt und Region.
-Herzberg stimmt am 14. Januar erneut über die Ratskeller-Verpachtung ab.
-Elbe-Elster plant zu Silvester keine zusätzlichen Feuerwerksverbote.
-Für mein Geschäft.
-Strukturstärkung Lausitz: Erste Förderperiode bringt bisher über 2.300 Arbeitsplätze.
+Neujahrskonzert in der Kulturweberei am 3. Januar um 17 Uhr.
+Finsterwalde erhält über 5,2 Millionen Euro Förderung für neuen Hort in Nehesdorf.
 IT-Sicherheit und Störungen.
-mailcow: Notfallupdate gegen aktiv angegriffene SOGo-Lücke.
-ConfusedTCP: Linux-Kernel-Lücke trifft Server mit offenem TCP-Port.
-netcup und Firstcolo: Virtuelle Server müssen vollständig neu gestartet werden.
-ASUS-Touchpad-Treiber: Lücke bei alten Notebooks bleibt ohne Patch.
-TPM-Schwäche: Windows-Hello-PIN auf Testgeräten in 40 Stunden geknackt.
+Gefälschte ELSTER-Mails mit angeblicher Steuererstattung über 5.000 Euro im Umlauf.
+ASUS nimmt Rat zum Aussortieren alter Notebooks zurück und bietet Bereinigungstool.
 Mobilfunk und Netze.
-Bundesnetzagentur legt Entwurf zur Neuentscheidung der 5G-Frequenzvergabe vor.
+Lidl Connect endet, Vodafone übernimmt die Kunden unter eigenem Namen.
+EU-Roaming: Ab 1. Januar mehr Datenvolumen im Ausland, niedrigerer Aufschlag.
 Unterhaltungselektronik.
-ARD schaltet zum Jahreswechsel sechs DAB+-Radiosender ab.
-TCL will eigene OLED-Fernseher anbieten, Sony-Bravia-Übernahme ab April 2027.
-Künstliche Intelligenz.
-Claude Desktop: Hinweise auf weitere Geräte-Fingerprinting-Verfahren.
-Bitcoin.
-US-Behörden nennen Kryptografie-Verfahren, die zügig ersetzt werden sollen.
+ProSiebenSat.1 schaltet Videotext auf allen sieben Sendern Anfang 2027 ab.
+RCT Power insolvent: Portal seit Dezember offline, Forderungsfrist bis 27. Januar.
 Details stehen auf der Seite.

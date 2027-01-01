@@ -1,0 +1,49 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T05:40:00+01:00",
+ "sections": [
+  {"id": "city", "title": "Stadt und Region", "dek": "Was in Finsterwalde gerade passiert", "items": [
+   {"tag": "Kultur", "date": "2026-12-24", "hl": "Neujahrskonzert in der Kulturweberei am 3. Januar um 17 Uhr",
+    "facts": ["Die Stadt nennt das Neujahrskonzert für Sonntag, den 3. Januar 2027, 17 Uhr in der Kulturweberei.", "Am 4. Januar läuft im Kino Weltspiegel ein Konzertfilm."],
+    "src": "Stadt Finsterwalde", "url": "https://www.finsterwalde.de/"},
+   {"tag": "Stadtpolitik", "date": "2026-12-23", "hl": "Finsterwalde erhält über 5,2 Millionen Euro Förderung für neuen Hort in Nehesdorf",
+    "facts": ["Die Stadt meldet einen Förderbescheid von mehr als 5,2 Millionen Euro für einen Hortneubau an der Grundschule Nehesdorf.", "Die Meldung ist vom 23. Dezember und damit älter als 48 Stunden."],
+    "caveat": "Hintergrundmeldung; Bauzeit und Vergabe stehen auf der Startseite nicht.",
+    "src": "Stadt Finsterwalde", "url": "https://www.finsterwalde.de/"}
+  ]},
+  {"id": "biz", "title": "Für mein Geschäft", "dek": "Aufträge, Kunden, Risiken in der Region", "items": []},
+  {"id": "it", "title": "IT-Sicherheit und Störungen", "dek": "Was Ihre Kunden betreffen kann", "items": [
+   {"tag": "Phishing", "date": "2026-12-31", "hl": "Gefälschte ELSTER-Mails mit angeblicher Steuererstattung über 5.000 Euro im Umlauf",
+    "facts": ["Die Mail behauptet, der Steuerbescheid 2026 liege als Dokument bereit, und verspricht eine Erstattung von über 5.000 Euro.", "Der Absender sitzt auf einer Hochschuldomain in Marokko, der Link führt über Weiterleitungen auf eine Seite, die nicht zu ELSTER gehört.", "Die Mails kursieren laut Borns IT-Blog seit Wochen."],
+    "why": "Kunden mit Steuerthemen klicken eher; kurzer Hinweis an Geschäftskunden, ELSTER nur über das Portal direkt zu öffnen, nie über Mail-Links.",
+    "src": "Borns IT-Blog", "url": "https://borncity.com/blog/2027/01/01/elster-phishing-mit-steuererklaerung-wieder-im-anflug-dez-2026/"},
+   {"tag": "Sicherheitslücke", "date": "2026-12-31", "hl": "ASUS nimmt Rat zum Aussortieren alter Notebooks zurück und bietet Bereinigungstool",
+    "facts": ["ASUS empfiehlt nun ein kleines Tool, das die betroffenen Dateien des Touchpad-Treibers entfernt; das Touchpad funktioniert danach normal.", "Für die Treiberversionen gibt es keinen neuen Treiber mehr.", "Die Lücke ist laut Bericht nicht direkt über das Internet ausnutzbar, Angreifer brauchen lokalen Zugriff."],
+    "why": "Bei Kunden mit älteren ASUS-Notebooks das Tool einspielen, statt Geräte vorschnell zu ersetzen.",
+    "src": "Caschys Blog", "url": "https://stadt-bremerhaven.de/asus-alte-notebooks-muessen-wegen-touchpad-luecke-doch-nicht-in-rente/"}
+  ]},
+  {"id": "mobil", "title": "Mobilfunk und Netze", "dek": "Tarife, Netze, Regeln", "items": [
+   {"tag": "Tarif", "date": "2027-01-01", "hl": "Lidl Connect endet, Vodafone übernimmt die Kunden unter eigenem Namen",
+    "facts": ["Die Partnerschaft zwischen Lidl und Vodafone lief am 31. Dezember 2026 aus.", "Laufende Verträge gehen automatisch weiter, Preise und Leistungen bleiben gleich; Prepaid-Guthaben bleibt gültig.", "Der Kundenservice wechselt zu Vodafone."],
+    "why": "Kunden mit Lidl-Connect-Karte werden nachfragen; Handlungsbedarf besteht laut Bericht nicht.",
+    "src": "teltarif", "url": "https://www.teltarif.de/nr0/lidl-connect-ende-vodafone/news/109002.html"},
+   {"tag": "Regulierung", "date": "2026-12-31", "hl": "EU-Roaming: Ab 1. Januar mehr Datenvolumen im Ausland, niedrigerer Aufschlag",
+    "facts": ["Die Mindestgrenze der Fair-Use-Menge steigt bei einem Tarif mit 20 Euro netto von rund 30,6 auf rund 33,6 GB.", "Über der Grenze darf ein GB höchstens 1,19 Euro brutto kosten, bisher 1,31 Euro.", "Grund ist der gesenkte Großhandelspreis zwischen den Netzbetreibern."],
+    "why": "Hilfreich für die Beratung von Kunden mit Auslandsreisen und Geschäftskunden mit Vielnutzern.",
+    "src": "Caschys Blog", "url": "https://stadt-bremerhaven.de/eu-roaming-ab-januar-gibt-es-mehr-datenvolumen-im-ausland/"}
+  ]},
+  {"id": "ce", "title": "Unterhaltungselektronik", "dek": "Markt, Empfang, Handel", "items": [
+   {"tag": "Empfang", "date": "2026-12-31", "hl": "ProSiebenSat.1 schaltet Videotext auf allen sieben Sendern Anfang 2027 ab",
+    "facts": ["Betroffen sind Sat.1, ProSieben, Kabel Eins, sixx, Sat.1 Gold, ProSieben Maxx und Kabel Eins Doku.", "Einen genauen Termin gibt es nicht; der Sender nennt geringe Nutzung als Grund.", "Untertitel bleiben, müssen aber über TV oder Receiver eingeschaltet werden. ARD und ZDF behalten Videotext vorerst."],
+    "why": "Kunden fragen nach dem Videotext-Ende, vor allem ältere TV-Nutzer.",
+    "src": "Digital Fernsehen", "url": "https://www.digitalfernsehen.de/news/inhalte/fernsehen/videotext-vor-dem-aus-diese-sieben-tv-sender-schalten-ihr-angebot-zum-jahreswechsel-ab-1193892/"},
+   {"tag": "Markt", "date": "2026-12-31", "hl": "RCT Power insolvent: Portal seit Dezember offline, Forderungsfrist bis 27. Januar",
+    "facts": ["Forderungen sind schriftlich beim Insolvenzverwalter anzumelden, laut Bericht bis 27. Januar 2027.", "Die Anlagen laufen weiter, das Online-Portal ist seit Anfang Dezember nicht verfügbar.", "Ersatzteile werden knapper, ob Firmware-Updates weitergehen, ist offen."],
+    "caveat": "Die Frist richtet sich nach dem Eröffnungsbeschluss des Gerichts und sollte dort geprüft werden.",
+    "why": "Betrifft Kunden mit Speichern und Wechselrichtern dieses Herstellers, die ein Händler oder Installateur betreut hat.",
+    "src": "Smarthome Assistent", "url": "https://www.smarthomeassistent.de/rct-power-insolvent-frist-portal-home-assistant/"}
+  ]},
+  {"id": "ki", "title": "Künstliche Intelligenz", "dek": "Was für kleine Firmen zählt", "items": []},
+  {"id": "btc", "title": "Bitcoin", "dek": "Nachrichten von Blocktrainer", "items": []}
+ ]
+}
