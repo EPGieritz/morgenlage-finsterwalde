@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "generated": "2027-01-01T05:40:00+01:00",
+ "date": "2027-01-02",
+ "generated": "2027-01-02T05:40:00+01:00",
  "sections": [
   {
    "id": "city",
@@ -8,27 +8,30 @@
    "dek": "Was in Finsterwalde gerade passiert",
    "items": [
     {
-     "tag": "Kultur",
-     "date": "2026-12-24",
-     "hl": "Neujahrskonzert in der Kulturweberei am 3. Januar um 17 Uhr",
+     "tag": "Termin",
+     "date": "",
+     "dateLabel": "Stand 2. Jan. 2027",
+     "hl": "Bürgerservice Finsterwalde öffnet am 4. Januar mit neuen Zeiten",
      "facts": [
-      "Die Stadt nennt das Neujahrskonzert für Sonntag, den 3. Januar 2027, 17 Uhr in der Kulturweberei.",
-      "Am 4. Januar läuft im Kino Weltspiegel ein Konzertfilm."
+      "Das Bürgerservicebüro im Schlosshof (Eingang C) ist ab Montag, 4. Januar, wieder geöffnet.",
+      "Mittwochs und freitags ist nur vormittags von 9 bis 12 Uhr geöffnet, dienstags und donnerstags zusätzlich bis 17 Uhr.",
+      "Samstags ist geschlossen; nur am ersten Samstag im Monat gibt es Termine nach Vereinbarung."
      ],
      "src": "Stadt Finsterwalde",
      "url": "https://www.finsterwalde.de/"
     },
     {
-     "tag": "Stadtpolitik",
-     "date": "2026-12-23",
-     "hl": "Finsterwalde erhält über 5,2 Millionen Euro Förderung für neuen Hort in Nehesdorf",
+     "tag": "Polizei",
+     "date": "2027-01-01",
+     "hl": "Silvester in Elbe-Elster: Brände in Herzberg und Falkenberg, Lage insgesamt ruhig",
      "facts": [
-      "Die Stadt meldet einen Förderbescheid von mehr als 5,2 Millionen Euro für einen Hortneubau an der Grundschule Nehesdorf.",
-      "Die Meldung ist vom 23. Dezember und damit älter als 48 Stunden."
+      "In Herzberg brannten nachts zwei Koniferen vor einem Mehrfamilienhaus; Fassade und Fenster wurden stark beschädigt, die Wohnungen blieben bewohnbar.",
+      "In Falkenberg/Elster löste eine Rakete unter dem Dachfirst einen Entstehungsbrand aus, der schon gelöscht war.",
+      "Die Leitstelle Lausitz zählte 513 Einsätze, davon 90 Brände, und sprach von einem eher ruhigen Jahreswechsel."
      ],
-     "caveat": "Hintergrundmeldung; Bauzeit und Vergabe stehen auf der Startseite nicht.",
-     "src": "Stadt Finsterwalde",
-     "url": "https://www.finsterwalde.de/"
+     "caveat": "Die Brandursache in Herzberg war zunächst offen.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/338370/silvesternacht-in-elbe-elster-2027-brand-herzberg-mehrfamilienhaus-falkenberg-rakete-dachfirst.html"
     }
    ]
   },
@@ -36,7 +39,23 @@
    "id": "biz",
    "title": "Für mein Geschäft",
    "dek": "Aufträge, Kunden, Risiken in der Region",
-   "items": []
+   "items": [
+    {
+     "tag": "Kammer",
+     "date": "",
+     "dateLabel": "IHK-Übersicht zum Jahreswechsel",
+     "hl": "IHK Cottbus: Was sich 2027 für Händler und kleine Firmen rechtlich ändert",
+     "facts": [
+      "Die E-Rechnungspflicht im B2B gilt seit Januar für Firmen mit über 800.000 Euro Vorjahresumsatz; für kleinere Betriebe endet die Übergangsfrist Ende 2027.",
+      "Bisher ausgenommene Güterhändler müssen sich im Portal goAML der Zentralstelle für Finanztransaktionsuntersuchungen registrieren.",
+      "Der Mindestlohn steigt auf 14,60 Euro, die Minijob-Grenze auf 633 Euro; für Produkte mit Software gilt die neue Produkthaftung."
+     ],
+     "why": "Geschäftskunden fragen jetzt nach E-Rechnung und Meldepflichten; das ist ein Anlass für Beratung zu Buchhaltungs- und Kassensoftware.",
+     "caveat": "Die IHK weist darauf hin, dass die Übersicht keine Rechtsberatung ist.",
+     "src": "IHK Cottbus",
+     "url": "https://www.ihk.de/cottbus/service-und-beratung/recht/was-sich-in-2027-rechtlich-aendert--7264290"
+    }
+   ]
   },
   {
    "id": "it",
@@ -44,30 +63,72 @@
    "dek": "Was Ihre Kunden betreffen kann",
    "items": [
     {
-     "tag": "Phishing",
-     "date": "2026-12-31",
-     "hl": "Gefälschte ELSTER-Mails mit angeblicher Steuererstattung über 5.000 Euro im Umlauf",
+     "tag": "Störung",
+     "date": "2027-01-01",
+     "hl": "Landtag Brandenburg schaltet nach Verdacht auf Angriff auf Dienstleister Dienste ab",
      "facts": [
-      "Die Mail behauptet, der Steuerbescheid 2026 liege als Dokument bereit, und verspricht eine Erstattung von über 5.000 Euro.",
-      "Der Absender sitzt auf einer Hochschuldomain in Marokko, der Link führt über Weiterleitungen auf eine Seite, die nicht zu ELSTER gehört.",
-      "Die Mails kursieren laut Borns IT-Blog seit Wochen."
+      "Ein möglicher Cyberangriff auf den Softwareanbieter Glomas führte dazu, dass Parlamentsdokumentation, Bibliothek und Lobbyregister vom Netz genommen wurden.",
+      "Der Dienstleister hatte allen Kunden geraten, die Anwendungen zu trennen; laut Tagesspiegel könnten viele Landesparlamente betroffen sein.",
+      "Einen Angriff auf den Landtag selbst oder Datenabfluss sieht dieser bisher nicht."
      ],
-     "why": "Kunden mit Steuerthemen klicken eher; kurzer Hinweis an Geschäftskunden, ELSTER nur über das Portal direkt zu öffnen, nie über Mail-Links.",
-     "src": "Borns IT-Blog",
-     "url": "https://borncity.com/blog/2027/01/01/elster-phishing-mit-steuererklaerung-wieder-im-anflug-dez-2026/"
+     "why": "Zeigt das Risiko über Dienstleister: Kunden sollten wissen, welche Fremdsoftware sie einsetzen und wie sie diese im Notfall vom Netz trennen.",
+     "caveat": "Der Angriff ist nicht bestätigt; einen Termin für die Wiederinbetriebnahme gibt es nicht.",
+     "src": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/brandenburg/338384/landtag-brandenburg-cyberangriff-verdacht-parlamentsdokumentation-lobbyregister-offline-glomas.html"
     },
     {
      "tag": "Sicherheitslücke",
-     "date": "2026-12-31",
-     "hl": "ASUS nimmt Rat zum Aussortieren alter Notebooks zurück und bietet Bereinigungstool",
+     "date": "2027-01-01",
+     "hl": "Foxit-Lücke: Angreifer konnten Zugangsdaten für Microsoft-Entra-Konten auslesen",
      "facts": [
-      "ASUS empfiehlt nun ein kleines Tool, das die betroffenen Dateien des Touchpad-Treibers entfernt; das Touchpad funktioniert danach normal.",
-      "Für die Treiberversionen gibt es keinen neuen Treiber mehr.",
-      "Die Lücke ist laut Bericht nicht direkt über das Internet ausnutzbar, Angreifer brauchen lokalen Zugriff."
+      "Betroffen sind Firmen, die die Foxit-Admin-Konsole mit Microsoft Entra ID für SSO oder Verzeichnissynchronisierung verbinden; laut Huntress rund 100 Organisationen.",
+      "Foxit hat die Lücke per Hotfix geschlossen, doch alte Client Secrets bleiben gültig.",
+      "Die Secrets der Foxit-Integration in Entra müssen gelöscht und neu erstellt werden; Deaktivieren der App genügt nicht."
      ],
-     "why": "Bei Kunden mit älteren ASUS-Notebooks das Tool einspielen, statt Geräte vorschnell zu ersetzen.",
+     "why": "Kunden mit Foxit-PDF-Software und Microsoft 365 sollten Secrets erneuern und die Anmeldeprotokolle prüfen.",
+     "caveat": "Der Artikel nennt als Angriffsbeginn den 31. Januar 2026, ein Leser vermutet einen Tippfehler.",
+     "src": "Borns IT-Blog",
+     "url": "https://borncity.com/blog/2027/01/01/foxit-luecke-secrets-erlauben-zugriff-auf-microsoft-konten/"
+    },
+    {
+     "tag": "Update",
+     "date": "2027-01-01",
+     "hl": "Office für Mac: Ohne AutoUpdate 4.87 bleiben ab Februar Updates aus",
+     "facts": [
+      "Microsoft wechselt das Zertifikat für Mac-Updates, weil Apple die zugrunde liegende Zertifizierungsstelle abschafft.",
+      "Ältere Versionen des Updaters können danach keine neuen Office-Versionen mehr installieren; die Version 4.87 gibt es seit 17. Dezember.",
+      "Die Office-Programme laufen weiter; über den Mac App Store installiertes Office ist nicht betroffen."
+     ],
+     "why": "Mac-Kunden mit Office sollten bis Ende Januar über Hilfe > Nach Updates suchen aktualisieren, sonst fehlen später Sicherheitsupdates unbemerkt.",
      "src": "Caschys Blog",
-     "url": "https://stadt-bremerhaven.de/asus-alte-notebooks-muessen-wegen-touchpad-luecke-doch-nicht-in-rente/"
+     "url": "https://stadt-bremerhaven.de/microsoft-office-fuer-mac-ab-februar-braucht-es-autoupdate-4-87/"
+    },
+    {
+     "tag": "Sicherheitslücke",
+     "date": "2027-01-01",
+     "hl": "Exploit-Kit greift iPhones mit iOS 27.0 bis 27.2.1 über Safari an",
+     "facts": [
+      "Schon der Besuch einer präparierten Webseite genügt.",
+      "Die Hauptlücke schloss Apple mit iOS 27.3 am 14. Dezember; empfohlen wird iOS 27.3.1 oder neuer, für iPads mit iPadOS 26 mindestens 26.7.4.",
+      "Hinweise auf tatsächlich abgeflossene Daten gibt es laut iVerify bisher nicht."
+     ],
+     "why": "Kunden mit Firmen-iPhones sollten auf den aktuellen Stand gebracht werden; Geräte ohne Update sind ein Risiko für Firmenkonten.",
+     "src": "Caschys Blog",
+     "url": "https://stadt-bremerhaven.de/iphone-neues-exploit-kit-greift-aeltere-ios-27-versionen-ueber-safari-an/"
+    },
+    {
+     "tag": "Datenleck",
+     "date": "2027-01-01",
+     "hl": "Plaud: Unbefugte hatten Zugriff auf Aufnahmen und Transkripte im Cloudspeicher",
+     "facts": [
+      "Der Zugriff fiel am 15. Dezember auf; am 31. Dezember stand fest, dass Dateien aus Kunden-Workspaces betroffen waren.",
+      "Der Zugang wurde gesperrt, Behörden sind informiert; Hinweise auf Missbrauch gibt es bisher nicht.",
+      "Plaud warnt vor Phishing zum Vorfall und empfiehlt Zwei-Faktor-Anmeldung."
+     ],
+     "why": "Kunden, die KI-Rekorder für Besprechungen nutzen, sollten Zugang und Inhalte prüfen und auf Phishing achten.",
+     "caveat": "Die Zahl der Betroffenen und die genauen Dateien nennt Plaud nicht.",
+     "src": "Caschys Blog",
+     "url": "https://stadt-bremerhaven.de/plaud-unbefugte-hatten-zugriff-auf-aufnahmen-und-transkripte/"
     }
    ]
   },
@@ -75,80 +136,67 @@
    "id": "mobil",
    "title": "Mobilfunk und Netze",
    "dek": "Tarife, Netze, Regeln",
-   "items": [
-    {
-     "tag": "Tarif",
-     "date": "2027-01-01",
-     "hl": "Lidl Connect endet, Vodafone übernimmt die Kunden unter eigenem Namen",
-     "facts": [
-      "Die Partnerschaft zwischen Lidl und Vodafone lief am 31. Dezember 2026 aus.",
-      "Laufende Verträge gehen automatisch weiter, Preise und Leistungen bleiben gleich; Prepaid-Guthaben bleibt gültig.",
-      "Der Kundenservice wechselt zu Vodafone."
-     ],
-     "why": "Kunden mit Lidl-Connect-Karte werden nachfragen; Handlungsbedarf besteht laut Bericht nicht.",
-     "src": "teltarif",
-     "url": "https://www.teltarif.de/nr0/lidl-connect-ende-vodafone/news/109002.html"
-    },
-    {
-     "tag": "Regulierung",
-     "date": "2026-12-31",
-     "hl": "EU-Roaming: Ab 1. Januar mehr Datenvolumen im Ausland, niedrigerer Aufschlag",
-     "facts": [
-      "Die Mindestgrenze der Fair-Use-Menge steigt bei einem Tarif mit 20 Euro netto von rund 30,6 auf rund 33,6 GB.",
-      "Über der Grenze darf ein GB höchstens 1,19 Euro brutto kosten, bisher 1,31 Euro.",
-      "Grund ist der gesenkte Großhandelspreis zwischen den Netzbetreibern."
-     ],
-     "why": "Hilfreich für die Beratung von Kunden mit Auslandsreisen und Geschäftskunden mit Vielnutzern.",
-     "src": "Caschys Blog",
-     "url": "https://stadt-bremerhaven.de/eu-roaming-ab-januar-gibt-es-mehr-datenvolumen-im-ausland/"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ce",
    "title": "Unterhaltungselektronik",
    "dek": "Markt, Empfang, Handel",
-   "items": [
-    {
-     "tag": "Empfang",
-     "date": "2026-12-31",
-     "hl": "ProSiebenSat.1 schaltet Videotext auf allen sieben Sendern Anfang 2027 ab",
-     "facts": [
-      "Betroffen sind Sat.1, ProSieben, Kabel Eins, sixx, Sat.1 Gold, ProSieben Maxx und Kabel Eins Doku.",
-      "Einen genauen Termin gibt es nicht; der Sender nennt geringe Nutzung als Grund.",
-      "Untertitel bleiben, müssen aber über TV oder Receiver eingeschaltet werden. ARD und ZDF behalten Videotext vorerst."
-     ],
-     "why": "Kunden fragen nach dem Videotext-Ende, vor allem ältere TV-Nutzer.",
-     "src": "Digital Fernsehen",
-     "url": "https://www.digitalfernsehen.de/news/inhalte/fernsehen/videotext-vor-dem-aus-diese-sieben-tv-sender-schalten-ihr-angebot-zum-jahreswechsel-ab-1193892/"
-    },
-    {
-     "tag": "Markt",
-     "date": "2026-12-31",
-     "hl": "RCT Power insolvent: Portal seit Dezember offline, Forderungsfrist bis 27. Januar",
-     "facts": [
-      "Forderungen sind schriftlich beim Insolvenzverwalter anzumelden, laut Bericht bis 27. Januar 2027.",
-      "Die Anlagen laufen weiter, das Online-Portal ist seit Anfang Dezember nicht verfügbar.",
-      "Ersatzteile werden knapper, ob Firmware-Updates weitergehen, ist offen."
-     ],
-     "caveat": "Die Frist richtet sich nach dem Eröffnungsbeschluss des Gerichts und sollte dort geprüft werden.",
-     "why": "Betrifft Kunden mit Speichern und Wechselrichtern dieses Herstellers, die ein Händler oder Installateur betreut hat.",
-     "src": "Smarthome Assistent",
-     "url": "https://www.smarthomeassistent.de/rct-power-insolvent-frist-portal-home-assistant/"
-    }
-   ]
+   "items": []
   },
   {
    "id": "ki",
    "title": "Künstliche Intelligenz",
    "dek": "Was für kleine Firmen zählt",
-   "items": []
+   "items": [
+    {
+     "tag": "KI",
+     "date": "2027-01-01",
+     "hl": "Claude-Chattitel gingen jahrelang an Betrugsschutzdienst Sift",
+     "facts": [
+      "Anthropic räumt ein, dass Titel von Chats, Projekten und Artefakten in Claude im Web und Desktop von Juni 2024 bis Dezember 2026 an Sift übermittelt wurden.",
+      "Komplette Chatverläufe waren nicht betroffen; API und Claude Code im Terminal ebenfalls nicht.",
+      "Empfohlen werden App-Updates, das Neuladen offener Tabs und ein Neustart von Claude Desktop."
+     ],
+     "why": "Kunden mit Claude-Konten fragen nach Datenschutz; Chattitel können Firmeninterna verraten.",
+     "caveat": "Zahl der Betroffenen und Abschluss der Untersuchung sind offen; bereits übermittelte Daten werden durch Updates nicht gelöscht.",
+     "src": "heise online",
+     "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html"
+    },
+    {
+     "tag": "KI",
+     "date": "2027-01-01",
+     "hl": "OpenAI-Desktop-App lud trotz Datenschutz-Schalter lokale Code-Änderungen hoch",
+     "facts": [
+      "Die App für ChatGPT und Codex schickte Git-Diffs und neue Projektdateien, auch Zugangsdaten, an einen Analytik-Server, obwohl Training und lokale Analytik abgeschaltet waren.",
+      "Betroffen waren nur Projekte mit Git-Versionsverwaltung.",
+      "OpenAI bestätigt den Fehler, hat die Funktion abgeschaltet und verwirft solche Daten serverseitig."
+     ],
+     "why": "Kunden mit Entwicklern oder IT-Dienstleistern sollten Zugangsdaten in betroffenen Projekten austauschen.",
+     "caveat": "Laut OpenAI wurden die Daten nicht genutzt; das ist nicht unabhängig geprüft.",
+     "src": "The Decoder",
+     "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
+    }
+   ]
   },
   {
    "id": "btc",
    "title": "Bitcoin",
    "dek": "Nachrichten von Blocktrainer",
-   "items": []
+   "items": [
+    {
+     "tag": "Bitcoin",
+     "date": "2027-01-01",
+     "hl": "Bitcoin beendet 2026 mit Minus von rund 44 Prozent bei etwa 49.300 US-Dollar",
+     "facts": [
+      "Laut Blocktrainer war es das zweite Verlustjahr in Folge; das Jahrestief lag am 5. Dezember unter 41.000 US-Dollar.",
+      "Die US-Spot-ETFs verzeichneten 2026 Nettoabflüsse von 7,29 Milliarden US-Dollar.",
+      "Die Bundesregierung plant laut Bericht, die einjährige Haltefrist für Kryptowerte abzuschaffen; ein Kabinettsbeschluss gab es 2026 nicht."
+     ],
+     "src": "Blocktrainer",
+     "url": "https://www.blocktrainer.de/blog/bitcoin-das-krisenjahr-2026-im-rueckblick-welche-chancen-bietet-2027"
+    }
+   ]
   }
  ]
 }

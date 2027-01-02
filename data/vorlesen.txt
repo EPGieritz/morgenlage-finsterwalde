@@ -1,14 +1,18 @@
-Guten Morgen. Die Morgenlage für Finsterwalde, Freitag, 1. Januar 2027. 8 Meldungen.
+Guten Morgen. Die Morgenlage für Finsterwalde, Samstag, 2. Januar 2027. 11 Meldungen.
 Stadt und Region.
-Neujahrskonzert in der Kulturweberei am 3. Januar um 17 Uhr.
-Finsterwalde erhält über 5,2 Millionen Euro Förderung für neuen Hort in Nehesdorf.
+Bürgerservice Finsterwalde öffnet am 4. Januar mit neuen Zeiten.
+Silvester in Elbe-Elster: Brände in Herzberg und Falkenberg, Lage insgesamt ruhig.
+Für mein Geschäft.
+IHK Cottbus: Was sich 2027 für Händler und kleine Firmen rechtlich ändert.
 IT-Sicherheit und Störungen.
-Gefälschte ELSTER-Mails mit angeblicher Steuererstattung über 5.000 Euro im Umlauf.
-ASUS nimmt Rat zum Aussortieren alter Notebooks zurück und bietet Bereinigungstool.
-Mobilfunk und Netze.
-Lidl Connect endet, Vodafone übernimmt die Kunden unter eigenem Namen.
-EU-Roaming: Ab 1. Januar mehr Datenvolumen im Ausland, niedrigerer Aufschlag.
-Unterhaltungselektronik.
-ProSiebenSat.1 schaltet Videotext auf allen sieben Sendern Anfang 2027 ab.
-RCT Power insolvent: Portal seit Dezember offline, Forderungsfrist bis 27. Januar.
+Landtag Brandenburg schaltet nach Verdacht auf Angriff auf Dienstleister Dienste ab.
+Foxit-Lücke: Angreifer konnten Zugangsdaten für Microsoft-Entra-Konten auslesen.
+Office für Mac: Ohne AutoUpdate 4.87 bleiben ab Februar Updates aus.
+Exploit-Kit greift iPhones mit iOS 27.0 bis 27.2.1 über Safari an.
+Plaud: Unbefugte hatten Zugriff auf Aufnahmen und Transkripte im Cloudspeicher.
+Künstliche Intelligenz.
+Claude-Chattitel gingen jahrelang an Betrugsschutzdienst Sift.
+OpenAI-Desktop-App lud trotz Datenschutz-Schalter lokale Code-Änderungen hoch.
+Bitcoin.
+Bitcoin beendet 2026 mit Minus von rund 44 Prozent bei etwa 49.300 US-Dollar.
 Details stehen auf der Seite.
